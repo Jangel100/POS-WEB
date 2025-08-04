@@ -1,0 +1,14 @@
+2023-11-22 11:07:44 descarga pdf idCotizacion: 1
+2023-11-22 11:10:07 Error al descargar pdf idcotizacion: 1ERROR: No se pudo conectar con la base de datos.
+2023-11-22 15:41:35 Inicia Creación de Transaccion para insertar una cotizacion
+2023-11-22 15:41:43 descarga pdf idCotizacion: 2
+2023-11-22 15:42:00 Error al descargar pdf idcotizacion: 2ERROR: No se pudo conectar con la base de datos.
+2023-11-22 15:46:17 descarga pdf idCotizacion: 2
+2023-11-22 15:47:44 descarga pdf idCotizacion: 2
+2023-11-22 15:51:03 descarga pdf idCotizacion: 2
+2023-11-22 15:55:58 Error al descargar pdf idcotizacion: 2ERROR: No se pudo conectar con la base de datos.
+2023-11-22 16:32:30 descarga pdf idCotizacion: 2
+2023-11-22 16:34:48 Error al descargar pdf idcotizacion: 2ERROR: No se pudo conectar con la base de datos.
+2023-11-22 16:35:04 descarga pdf idCotizacion: 1
+2023-11-22 18:33:28 Error al descargar pdf idcotizacion: 1ERROR: No se pudo conectar con la base de datos.
+2023-11-22 18:33:49 descarga pdf idCotizacion: 2

@@ -1,0 +1,4 @@
+2024-06-27 13:19:19 Inicia Creación de Transaccion para insertar una cotizacion
+2024-06-27 13:19:25 descarga pdf idCotizacion: 11
+2024-06-27 13:22:44 Inicia Creación de Transaccion para insertar una cotizacion
+2024-06-27 13:23:09 descarga pdf idCotizacion: 12

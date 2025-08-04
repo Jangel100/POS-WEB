@@ -1,0 +1,1284 @@
+2025-02-20 09:31:29 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:31:29 Entra Controlador:CustomAuthorizeAttribute- (string.IsNullOrEmpty(SessionPersister.TypeRole):
+2025-02-20 09:31:38 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 09:31:38 1
+2025-02-20 09:31:38 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:31:38 UserID=1Se Generan los listados de Menus
+2025-02-20 09:31:39 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 09:31:39 1
+2025-02-20 09:31:40 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:31:40 UserID=1Se Generan los listados de Menus
+2025-02-20 09:31:42 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:31:42 UserID=1Se Generan los listados de Menus
+2025-02-20 09:31:44 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:31:44 UserID=1Se Generan los listados de Menus
+2025-02-20 09:31:46 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:31:46 UserID=1Se Generan los listados de Menus
+2025-02-20 09:31:48 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:31:48 UserID=1Se Generan los listados de Menus
+2025-02-20 09:31:52 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:31:52 UserID=1Se Generan los listados de Menus
+2025-02-20 09:31:53 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:31:53 UserID=1Se Generan los listados de Menus
+2025-02-20 09:32:00 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:32:00 UserID=1Se Generan los listados de Menus
+2025-02-20 09:32:05 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:32:05 UserID=1Se Generan los listados de Menus
+2025-02-20 09:32:05 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:32:05 UserID=1Se Generan los listados de Menus
+2025-02-20 09:32:43 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:32:43 UserID=1Se Generan los listados de Menus
+2025-02-20 09:32:47 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:32:47 UserID=1Se Generan los listados de Menus
+2025-02-20 09:32:47 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:32:47 UserID=1Se Generan los listados de Menus
+2025-02-20 09:33:03 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:33:03 UserID=1Se Generan los listados de Menus
+2025-02-20 09:33:07 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:33:07 UserID=1Se Generan los listados de Menus
+2025-02-20 09:33:07 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:33:07 UserID=1Se Generan los listados de Menus
+2025-02-20 09:34:12 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:34:12 UserID=1Se Generan los listados de Menus
+2025-02-20 09:34:16 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:34:16 UserID=1Se Generan los listados de Menus
+2025-02-20 09:34:16 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:34:16 UserID=1Se Generan los listados de Menus
+2025-02-20 09:35:08 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:35:08 UserID=1Se Generan los listados de Menus
+2025-02-20 09:35:12 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:35:12 UserID=1Se Generan los listados de Menus
+2025-02-20 09:35:12 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:35:12 UserID=1Se Generan los listados de Menus
+2025-02-20 09:35:31 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:35:31 Entra Controlador:CustomAuthorizeAttribute- (string.IsNullOrEmpty(SessionPersister.TypeRole):
+2025-02-20 09:37:08 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 09:37:08 1
+2025-02-20 09:37:09 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:37:09 UserID=1Se Generan los listados de Menus
+2025-02-20 09:37:09 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 09:37:09 1
+2025-02-20 09:37:09 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:37:09 UserID=1Se Generan los listados de Menus
+2025-02-20 09:37:25 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:37:25 UserID=1Se Generan los listados de Menus
+2025-02-20 09:37:27 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:37:27 UserID=1Se Generan los listados de Menus
+2025-02-20 09:37:29 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:37:29 UserID=1Se Generan los listados de Menus
+2025-02-20 09:37:32 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:37:32 UserID=1Se Generan los listados de Menus
+2025-02-20 09:37:48 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:37:48 UserID=1Se Generan los listados de Menus
+2025-02-20 09:37:52 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:37:52 UserID=1Se Generan los listados de Menus
+2025-02-20 09:38:16 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:38:16 UserID=1Se Generan los listados de Menus
+2025-02-20 09:38:18 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:38:18 UserID=1Se Generan los listados de Menus
+2025-02-20 09:38:20 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:38:20 UserID=1Se Generan los listados de Menus
+2025-02-20 09:39:29 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:39:29 UserID=1Se Generan los listados de Menus
+2025-02-20 09:39:32 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:39:32 UserID=1Se Generan los listados de Menus
+2025-02-20 09:39:34 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:39:34 UserID=1Se Generan los listados de Menus
+2025-02-20 09:39:36 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:39:36 UserID=1Se Generan los listados de Menus
+2025-02-20 09:39:38 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:39:38 UserID=1Se Generan los listados de Menus
+2025-02-20 09:39:49 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:39:49 UserID=1Se Generan los listados de Menus
+2025-02-20 09:39:54 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:39:54 UserID=1Se Generan los listados de Menus
+2025-02-20 09:39:54 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:39:54 UserID=1Se Generan los listados de Menus
+2025-02-20 09:40:11 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:40:11 UserID=1Se Generan los listados de Menus
+2025-02-20 09:40:13 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:40:13 UserID=1Se Generan los listados de Menus
+2025-02-20 09:40:16 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:40:16 UserID=1Se Generan los listados de Menus
+2025-02-20 09:40:37 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:40:37 UserID=1Se Generan los listados de Menus
+2025-02-20 09:40:41 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:40:41 UserID=1Se Generan los listados de Menus
+2025-02-20 09:40:42 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:40:42 UserID=1Se Generan los listados de Menus
+2025-02-20 09:41:09 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:41:09 UserID=1Se Generan los listados de Menus
+2025-02-20 09:41:13 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:41:13 UserID=1Se Generan los listados de Menus
+2025-02-20 09:41:14 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:41:14 UserID=1Se Generan los listados de Menus
+2025-02-20 09:41:15 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:41:15 UserID=1Se Generan los listados de Menus
+2025-02-20 09:41:16 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:41:16 UserID=1Se Generan los listados de Menus
+2025-02-20 09:41:52 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:41:52 UserID=1Se Generan los listados de Menus
+2025-02-20 09:41:55 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:41:55 UserID=1Se Generan los listados de Menus
+2025-02-20 09:41:56 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:41:56 UserID=1Se Generan los listados de Menus
+2025-02-20 09:42:06 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:42:06 UserID=1Se Generan los listados de Menus
+2025-02-20 09:42:10 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:42:10 UserID=1Se Generan los listados de Menus
+2025-02-20 09:42:10 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:42:10 UserID=1Se Generan los listados de Menus
+2025-02-20 09:44:02 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:44:02 UserID=1Se Generan los listados de Menus
+2025-02-20 09:44:05 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:44:05 UserID=1Se Generan los listados de Menus
+2025-02-20 09:44:07 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:44:07 UserID=1Se Generan los listados de Menus
+2025-02-20 09:44:10 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:44:10 UserID=1Se Generan los listados de Menus
+2025-02-20 09:44:12 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:44:12 UserID=1Se Generan los listados de Menus
+2025-02-20 09:44:47 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:44:47 UserID=1Se Generan los listados de Menus
+2025-02-20 09:45:24 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:45:24 UserID=1Se Generan los listados de Menus
+2025-02-20 09:45:36 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:45:36 UserID=1Se Generan los listados de Menus
+2025-02-20 09:45:40 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:45:40 UserID=1Se Generan los listados de Menus
+2025-02-20 09:45:42 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:45:42 UserID=1Se Generan los listados de Menus
+2025-02-20 09:45:44 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:45:44 UserID=1Se Generan los listados de Menus
+2025-02-20 09:45:46 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:45:46 UserID=1Se Generan los listados de Menus
+2025-02-20 09:46:07 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:46:07 UserID=1Se Generan los listados de Menus
+2025-02-20 09:46:10 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:46:10 UserID=1Se Generan los listados de Menus
+2025-02-20 09:46:11 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:46:11 UserID=1Se Generan los listados de Menus
+2025-02-20 09:46:13 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:46:13 UserID=1Se Generan los listados de Menus
+2025-02-20 09:46:15 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:46:15 UserID=1Se Generan los listados de Menus
+2025-02-20 09:46:26 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:46:26 UserID=1Se Generan los listados de Menus
+2025-02-20 09:46:29 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:46:29 UserID=1Se Generan los listados de Menus
+2025-02-20 09:46:29 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:46:29 UserID=1Se Generan los listados de Menus
+2025-02-20 09:46:57 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:46:57 UserID=1Se Generan los listados de Menus
+2025-02-20 09:47:01 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:47:01 UserID=1Se Generan los listados de Menus
+2025-02-20 09:47:01 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:47:01 UserID=1Se Generan los listados de Menus
+2025-02-20 09:47:57 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:47:57 UserID=1Se Generan los listados de Menus
+2025-02-20 09:48:01 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:48:01 UserID=1Se Generan los listados de Menus
+2025-02-20 09:48:01 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:48:01 UserID=1Se Generan los listados de Menus
+2025-02-20 09:50:07 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:50:07 UserID=1Se Generan los listados de Menus
+2025-02-20 09:50:10 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:50:10 UserID=1Se Generan los listados de Menus
+2025-02-20 09:50:11 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:50:11 UserID=1Se Generan los listados de Menus
+2025-02-20 09:51:26 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:51:26 UserID=1Se Generan los listados de Menus
+2025-02-20 09:51:31 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:51:31 UserID=1Se Generan los listados de Menus
+2025-02-20 09:51:31 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:51:31 UserID=1Se Generan los listados de Menus
+2025-02-20 09:51:50 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:51:50 UserID=1Se Generan los listados de Menus
+2025-02-20 09:51:54 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:51:54 UserID=1Se Generan los listados de Menus
+2025-02-20 09:51:55 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:51:55 UserID=1Se Generan los listados de Menus
+2025-02-20 09:52:50 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:52:50 UserID=1Se Generan los listados de Menus
+2025-02-20 09:52:55 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:52:55 UserID=1Se Generan los listados de Menus
+2025-02-20 09:52:56 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:52:56 UserID=1Se Generan los listados de Menus
+2025-02-20 09:53:13 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:53:13 UserID=1Se Generan los listados de Menus
+2025-02-20 09:53:17 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:53:17 UserID=1Se Generan los listados de Menus
+2025-02-20 09:53:18 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:53:18 UserID=1Se Generan los listados de Menus
+2025-02-20 09:54:17 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:54:17 UserID=1Se Generan los listados de Menus
+2025-02-20 09:54:18 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:54:18 UserID=1Se Generan los listados de Menus
+2025-02-20 09:54:19 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:54:19 UserID=1Se Generan los listados de Menus
+2025-02-20 09:54:34 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:54:34 Entra Controlador:CustomAuthorizeAttribute- (string.IsNullOrEmpty(SessionPersister.TypeRole):
+2025-02-20 09:54:40 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 09:54:40 1
+2025-02-20 09:54:40 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:54:40 UserID=1Se Generan los listados de Menus
+2025-02-20 09:54:41 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 09:54:41 1
+2025-02-20 09:54:41 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:54:41 UserID=1Se Generan los listados de Menus
+2025-02-20 09:54:51 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:54:51 UserID=1Se Generan los listados de Menus
+2025-02-20 09:54:55 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:54:55 UserID=1Se Generan los listados de Menus
+2025-02-20 09:54:56 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:54:56 UserID=1Se Generan los listados de Menus
+2025-02-20 09:54:58 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:54:58 UserID=1Se Generan los listados de Menus
+2025-02-20 09:55:18 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:55:18 UserID=1Se Generan los listados de Menus
+2025-02-20 09:55:22 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:55:22 UserID=1Se Generan los listados de Menus
+2025-02-20 09:57:01 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:57:01 UserID=1Se Generan los listados de Menus
+2025-02-20 09:57:03 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:57:03 UserID=1Se Generan los listados de Menus
+2025-02-20 09:57:04 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:57:04 UserID=1Se Generan los listados de Menus
+2025-02-20 09:58:55 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:58:55 UserID=1Se Generan los listados de Menus
+2025-02-20 09:58:58 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:58:58 UserID=1Se Generan los listados de Menus
+2025-02-20 09:59:00 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:59:00 UserID=1Se Generan los listados de Menus
+2025-02-20 09:59:01 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:59:01 UserID=1Se Generan los listados de Menus
+2025-02-20 09:59:03 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:59:03 UserID=1Se Generan los listados de Menus
+2025-02-20 09:59:11 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 09:59:11 1
+2025-02-20 09:59:11 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:59:11 UserID=1Se Generan los listados de Menus
+2025-02-20 09:59:12 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 09:59:12 1
+2025-02-20 09:59:12 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:59:12 UserID=1Se Generan los listados de Menus
+2025-02-20 09:59:13 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:59:13 UserID=1Se Generan los listados de Menus
+2025-02-20 09:59:15 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:59:15 UserID=1Se Generan los listados de Menus
+2025-02-20 09:59:16 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:59:16 UserID=1Se Generan los listados de Menus
+2025-02-20 09:59:58 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 09:59:58 UserID=1Se Generan los listados de Menus
+2025-02-20 10:00:02 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:00:02 UserID=1Se Generan los listados de Menus
+2025-02-20 10:02:41 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:02:41 UserID=1Se Generan los listados de Menus
+2025-02-20 10:02:43 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:02:43 UserID=1Se Generan los listados de Menus
+2025-02-20 10:02:45 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:02:45 UserID=1Se Generan los listados de Menus
+2025-02-20 10:03:25 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:03:25 UserID=1Se Generan los listados de Menus
+2025-02-20 10:03:29 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:03:29 UserID=1Se Generan los listados de Menus
+2025-02-20 10:08:15 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:08:15 UserID=1Se Generan los listados de Menus
+2025-02-20 10:08:17 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:08:17 UserID=1Se Generan los listados de Menus
+2025-02-20 10:08:20 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:08:20 UserID=1Se Generan los listados de Menus
+2025-02-20 10:12:29 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:12:29 UserID=1Se Generan los listados de Menus
+2025-02-20 10:12:54 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:12:54 UserID=1Se Generan los listados de Menus
+2025-02-20 10:12:55 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:12:55 UserID=1Se Generan los listados de Menus
+2025-02-20 10:13:45 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:13:45 UserID=1Se Generan los listados de Menus
+2025-02-20 10:13:47 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:13:47 UserID=1Se Generan los listados de Menus
+2025-02-20 10:13:49 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:13:49 UserID=1Se Generan los listados de Menus
+2025-02-20 10:13:51 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:13:51 UserID=1Se Generan los listados de Menus
+2025-02-20 10:13:54 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:13:54 UserID=1Se Generan los listados de Menus
+2025-02-20 10:14:38 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:14:38 UserID=1Se Generan los listados de Menus
+2025-02-20 10:14:41 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:14:41 UserID=1Se Generan los listados de Menus
+2025-02-20 10:14:53 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:14:53 UserID=1Se Generan los listados de Menus
+2025-02-20 10:14:56 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:14:56 UserID=1Se Generan los listados de Menus
+2025-02-20 10:14:58 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:14:58 UserID=1Se Generan los listados de Menus
+2025-02-20 10:15:16 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:15:16 UserID=1Se Generan los listados de Menus
+2025-02-20 10:15:20 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:15:20 UserID=1Se Generan los listados de Menus
+2025-02-20 10:15:21 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:15:21 UserID=1Se Generan los listados de Menus
+2025-02-20 10:18:23 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:18:23 UserID=1Se Generan los listados de Menus
+2025-02-20 10:18:27 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:18:27 UserID=1Se Generan los listados de Menus
+2025-02-20 10:18:27 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:18:27 UserID=1Se Generan los listados de Menus
+2025-02-20 10:18:41 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:18:41 UserID=1Se Generan los listados de Menus
+2025-02-20 10:18:45 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:18:45 UserID=1Se Generan los listados de Menus
+2025-02-20 10:18:46 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:18:46 UserID=1Se Generan los listados de Menus
+2025-02-20 10:19:00 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:19:00 UserID=1Se Generan los listados de Menus
+2025-02-20 10:19:04 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:19:04 UserID=1Se Generan los listados de Menus
+2025-02-20 10:19:05 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:19:05 UserID=1Se Generan los listados de Menus
+2025-02-20 10:19:42 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:19:42 UserID=1Se Generan los listados de Menus
+2025-02-20 10:19:46 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:19:46 UserID=1Se Generan los listados de Menus
+2025-02-20 10:19:47 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:19:47 UserID=1Se Generan los listados de Menus
+2025-02-20 10:19:58 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:19:58 UserID=1Se Generan los listados de Menus
+2025-02-20 10:20:02 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:20:02 UserID=1Se Generan los listados de Menus
+2025-02-20 10:20:02 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:20:02 UserID=1Se Generan los listados de Menus
+2025-02-20 10:20:16 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:20:16 UserID=1Se Generan los listados de Menus
+2025-02-20 10:20:20 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:20:20 UserID=1Se Generan los listados de Menus
+2025-02-20 10:20:21 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 10:20:21 UserID=1Se Generan los listados de Menus
+2025-02-20 11:42:06 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:42:06 Entra Controlador:CustomAuthorizeAttribute- (string.IsNullOrEmpty(SessionPersister.TypeRole):
+2025-02-20 11:42:12 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 11:42:12 1
+2025-02-20 11:42:12 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:42:12 UserID=1Se Generan los listados de Menus
+2025-02-20 11:42:13 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 11:42:13 1
+2025-02-20 11:42:14 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:42:14 UserID=1Se Generan los listados de Menus
+2025-02-20 11:42:15 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:42:15 UserID=1Se Generan los listados de Menus
+2025-02-20 11:42:17 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:42:17 UserID=1Se Generan los listados de Menus
+2025-02-20 11:42:20 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:42:20 UserID=1Se Generan los listados de Menus
+2025-02-20 11:42:21 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:42:21 UserID=1Se Generan los listados de Menus
+2025-02-20 11:42:24 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:42:24 UserID=1Se Generan los listados de Menus
+2025-02-20 11:43:22 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:43:22 UserID=1Se Generan los listados de Menus
+2025-02-20 11:43:34 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:43:34 UserID=1Se Generan los listados de Menus
+2025-02-20 11:43:38 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:43:38 UserID=1Se Generan los listados de Menus
+2025-02-20 11:43:39 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:43:39 UserID=1Se Generan los listados de Menus
+2025-02-20 11:44:13 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:44:13 UserID=1Se Generan los listados de Menus
+2025-02-20 11:44:17 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:44:17 UserID=1Se Generan los listados de Menus
+2025-02-20 11:44:18 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:44:18 UserID=1Se Generan los listados de Menus
+2025-02-20 11:44:54 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:44:54 Entra Controlador:CustomAuthorizeAttribute- (string.IsNullOrEmpty(SessionPersister.TypeRole):
+2025-02-20 11:45:02 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 11:45:02 1
+2025-02-20 11:45:02 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:45:03 UserID=1Se Generan los listados de Menus
+2025-02-20 11:45:03 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 11:45:03 1
+2025-02-20 11:45:03 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:45:03 UserID=1Se Generan los listados de Menus
+2025-02-20 11:45:23 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:45:23 UserID=1Se Generan los listados de Menus
+2025-02-20 11:45:24 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:45:24 UserID=1Se Generan los listados de Menus
+2025-02-20 11:45:26 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:45:26 UserID=1Se Generan los listados de Menus
+2025-02-20 11:45:28 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:45:28 UserID=1Se Generan los listados de Menus
+2025-02-20 11:46:23 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:46:23 UserID=1Se Generan los listados de Menus
+2025-02-20 11:46:35 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:46:35 Entra Controlador:CustomAuthorizeAttribute- (string.IsNullOrEmpty(SessionPersister.TypeRole):
+2025-02-20 11:46:43 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 11:46:43 1
+2025-02-20 11:46:43 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:46:43 UserID=1Se Generan los listados de Menus
+2025-02-20 11:46:43 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 11:46:43 1
+2025-02-20 11:46:43 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:46:43 UserID=1Se Generan los listados de Menus
+2025-02-20 11:46:49 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:46:49 UserID=1Se Generan los listados de Menus
+2025-02-20 11:46:54 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:46:54 UserID=1Se Generan los listados de Menus
+2025-02-20 11:46:56 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:46:56 UserID=1Se Generan los listados de Menus
+2025-02-20 11:46:58 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:46:58 UserID=1Se Generan los listados de Menus
+2025-02-20 11:47:13 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:47:13 UserID=1Se Generan los listados de Menus
+2025-02-20 11:47:20 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:47:20 UserID=1Se Generan los listados de Menus
+2025-02-20 11:47:22 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:47:22 UserID=1Se Generan los listados de Menus
+2025-02-20 11:47:24 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:47:24 UserID=1Se Generan los listados de Menus
+2025-02-20 11:47:27 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:47:27 UserID=1Se Generan los listados de Menus
+2025-02-20 11:50:39 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 11:50:39 1
+2025-02-20 11:50:39 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:50:40 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 11:50:40 1
+2025-02-20 11:50:40 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:50:40 UserID=1Se Generan los listados de Menus
+2025-02-20 11:50:40 UserID=1Se Generan los listados de Menus
+2025-02-20 11:50:48 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:50:48 UserID=1Se Generan los listados de Menus
+2025-02-20 11:51:05 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:51:05 UserID=1Se Generan los listados de Menus
+2025-02-20 11:51:07 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:51:07 UserID=1Se Generan los listados de Menus
+2025-02-20 11:51:09 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:51:09 UserID=1Se Generan los listados de Menus
+2025-02-20 11:51:11 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:51:11 UserID=1Se Generan los listados de Menus
+2025-02-20 11:51:14 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:51:14 UserID=1Se Generan los listados de Menus
+2025-02-20 11:51:17 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:51:17 UserID=1Se Generan los listados de Menus
+2025-02-20 11:51:19 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:51:19 UserID=1Se Generan los listados de Menus
+2025-02-20 11:51:21 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:51:21 UserID=1Se Generan los listados de Menus
+2025-02-20 11:51:51 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:51:51 UserID=1Se Generan los listados de Menus
+2025-02-20 11:51:57 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:51:57 UserID=1Se Generan los listados de Menus
+2025-02-20 11:51:57 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:51:57 UserID=1Se Generan los listados de Menus
+2025-02-20 11:53:33 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:53:33 UserID=1Se Generan los listados de Menus
+2025-02-20 11:53:37 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:53:37 UserID=1Se Generan los listados de Menus
+2025-02-20 11:53:38 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:53:38 UserID=1Se Generan los listados de Menus
+2025-02-20 11:53:52 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:53:52 UserID=1Se Generan los listados de Menus
+2025-02-20 11:53:54 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:53:54 UserID=1Se Generan los listados de Menus
+2025-02-20 11:53:56 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:53:56 UserID=1Se Generan los listados de Menus
+2025-02-20 11:53:58 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:53:58 UserID=1Se Generan los listados de Menus
+2025-02-20 11:54:00 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:54:00 UserID=1Se Generan los listados de Menus
+2025-02-20 11:54:56 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:54:56 UserID=1Se Generan los listados de Menus
+2025-02-20 11:54:59 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:54:59 UserID=1Se Generan los listados de Menus
+2025-02-20 11:55:01 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:55:01 UserID=1Se Generan los listados de Menus
+2025-02-20 11:55:03 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:55:03 UserID=1Se Generan los listados de Menus
+2025-02-20 11:55:05 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:55:05 UserID=1Se Generan los listados de Menus
+2025-02-20 11:56:10 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:56:10 UserID=1Se Generan los listados de Menus
+2025-02-20 11:56:14 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:56:14 UserID=1Se Generan los listados de Menus
+2025-02-20 11:56:14 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:56:14 UserID=1Se Generan los listados de Menus
+2025-02-20 11:56:24 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:56:24 UserID=1Se Generan los listados de Menus
+2025-02-20 11:56:25 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:56:25 UserID=1Se Generan los listados de Menus
+2025-02-20 11:56:27 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:56:27 UserID=1Se Generan los listados de Menus
+2025-02-20 11:56:29 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:56:29 UserID=1Se Generan los listados de Menus
+2025-02-20 11:56:31 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:56:31 UserID=1Se Generan los listados de Menus
+2025-02-20 11:56:44 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:56:44 UserID=1Se Generan los listados de Menus
+2025-02-20 11:56:47 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:56:47 UserID=1Se Generan los listados de Menus
+2025-02-20 11:56:49 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:56:49 UserID=1Se Generan los listados de Menus
+2025-02-20 11:56:51 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:56:51 UserID=1Se Generan los listados de Menus
+2025-02-20 11:56:53 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:56:53 UserID=1Se Generan los listados de Menus
+2025-02-20 11:57:23 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:57:23 UserID=1Se Generan los listados de Menus
+2025-02-20 11:57:25 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:57:25 UserID=1Se Generan los listados de Menus
+2025-02-20 11:57:27 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:57:27 UserID=1Se Generan los listados de Menus
+2025-02-20 11:57:30 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:57:30 UserID=1Se Generan los listados de Menus
+2025-02-20 11:57:32 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:57:32 UserID=1Se Generan los listados de Menus
+2025-02-20 11:58:08 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:58:08 UserID=1Se Generan los listados de Menus
+2025-02-20 11:58:10 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:58:10 UserID=1Se Generan los listados de Menus
+2025-02-20 11:58:19 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:58:19 Entra Controlador:CustomAuthorizeAttribute- (string.IsNullOrEmpty(SessionPersister.TypeRole):
+2025-02-20 11:59:33 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 11:59:33 1
+2025-02-20 11:59:33 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:59:33 UserID=1Se Generan los listados de Menus
+2025-02-20 11:59:34 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 11:59:34 1
+2025-02-20 11:59:34 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:59:34 UserID=1Se Generan los listados de Menus
+2025-02-20 11:59:45 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:59:45 UserID=1Se Generan los listados de Menus
+2025-02-20 11:59:51 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:59:51 UserID=1Se Generan los listados de Menus
+2025-02-20 11:59:53 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:59:53 UserID=1Se Generan los listados de Menus
+2025-02-20 11:59:55 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 11:59:55 UserID=1Se Generan los listados de Menus
+2025-02-20 12:00:03 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:00:03 UserID=1Se Generan los listados de Menus
+2025-02-20 12:00:07 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:00:07 UserID=1Se Generan los listados de Menus
+2025-02-20 12:00:08 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:00:08 UserID=1Se Generan los listados de Menus
+2025-02-20 12:00:10 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:00:10 UserID=1Se Generan los listados de Menus
+2025-02-20 12:00:12 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:00:12 UserID=1Se Generan los listados de Menus
+2025-02-20 12:00:14 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:00:14 UserID=1Se Generan los listados de Menus
+2025-02-20 12:01:00 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:01:00 UserID=1Se Generan los listados de Menus
+2025-02-20 12:01:02 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:01:02 UserID=1Se Generan los listados de Menus
+2025-02-20 12:01:05 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:01:05 UserID=1Se Generan los listados de Menus
+2025-02-20 12:01:55 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:01:55 UserID=1Se Generan los listados de Menus
+2025-02-20 12:01:57 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:01:57 UserID=1Se Generan los listados de Menus
+2025-02-20 12:01:59 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:01:59 UserID=1Se Generan los listados de Menus
+2025-02-20 12:02:01 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:02:01 UserID=1Se Generan los listados de Menus
+2025-02-20 12:02:03 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:02:03 UserID=1Se Generan los listados de Menus
+2025-02-20 12:02:31 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:02:31 UserID=1Se Generan los listados de Menus
+2025-02-20 12:02:33 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:02:33 UserID=1Se Generan los listados de Menus
+2025-02-20 12:02:34 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:02:34 UserID=1Se Generan los listados de Menus
+2025-02-20 12:02:36 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:02:36 UserID=1Se Generan los listados de Menus
+2025-02-20 12:02:38 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:02:38 UserID=1Se Generan los listados de Menus
+2025-02-20 12:03:01 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:03:01 UserID=1Se Generan los listados de Menus
+2025-02-20 12:03:07 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:03:07 UserID=1Se Generan los listados de Menus
+2025-02-20 12:03:14 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 12:03:14 1
+2025-02-20 12:03:14 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:03:14 UserID=1Se Generan los listados de Menus
+2025-02-20 12:03:30 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 12:03:30 1
+2025-02-20 12:03:30 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:03:30 UserID=1Se Generan los listados de Menus
+2025-02-20 12:03:50 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 12:03:50 1
+2025-02-20 12:03:50 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:03:50 UserID=1Se Generan los listados de Menus
+2025-02-20 12:03:52 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 12:03:52 1
+2025-02-20 12:03:52 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:03:52 UserID=1Se Generan los listados de Menus
+2025-02-20 12:03:54 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:03:54 UserID=1Se Generan los listados de Menus
+2025-02-20 12:03:56 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:03:56 UserID=1Se Generan los listados de Menus
+2025-02-20 12:03:58 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:03:58 UserID=1Se Generan los listados de Menus
+2025-02-20 12:06:08 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:06:08 UserID=1Se Generan los listados de Menus
+2025-02-20 12:06:11 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:06:11 UserID=1Se Generan los listados de Menus
+2025-02-20 12:06:12 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:06:12 UserID=1Se Generan los listados de Menus
+2025-02-20 12:06:14 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:06:14 UserID=1Se Generan los listados de Menus
+2025-02-20 12:06:17 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:06:17 UserID=1Se Generan los listados de Menus
+2025-02-20 12:07:18 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:07:18 UserID=1Se Generan los listados de Menus
+2025-02-20 12:07:19 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:07:19 UserID=1Se Generan los listados de Menus
+2025-02-20 12:07:20 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:07:20 UserID=1Se Generan los listados de Menus
+2025-02-20 12:07:29 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:07:29 UserID=1Se Generan los listados de Menus
+2025-02-20 12:11:12 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:11:12 UserID=1Se Generan los listados de Menus
+2025-02-20 12:11:14 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:11:14 UserID=1Se Generan los listados de Menus
+2025-02-20 12:11:15 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:11:15 UserID=1Se Generan los listados de Menus
+2025-02-20 12:11:17 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:11:17 UserID=1Se Generan los listados de Menus
+2025-02-20 12:11:19 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:11:19 UserID=1Se Generan los listados de Menus
+2025-02-20 12:11:57 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:11:57 UserID=1Se Generan los listados de Menus
+2025-02-20 12:12:00 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:12:00 UserID=1Se Generan los listados de Menus
+2025-02-20 12:12:03 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:12:03 UserID=1Se Generan los listados de Menus
+2025-02-20 12:12:05 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:12:05 UserID=1Se Generan los listados de Menus
+2025-02-20 12:12:07 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:12:07 UserID=1Se Generan los listados de Menus
+2025-02-20 12:13:09 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:13:09 UserID=1Se Generan los listados de Menus
+2025-02-20 12:13:10 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:13:10 UserID=1Se Generan los listados de Menus
+2025-02-20 12:13:12 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:13:12 UserID=1Se Generan los listados de Menus
+2025-02-20 12:13:14 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:13:14 UserID=1Se Generan los listados de Menus
+2025-02-20 12:13:16 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:13:16 UserID=1Se Generan los listados de Menus
+2025-02-20 12:17:30 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:17:30 UserID=1Se Generan los listados de Menus
+2025-02-20 12:17:32 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:17:32 UserID=1Se Generan los listados de Menus
+2025-02-20 12:17:33 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:17:33 UserID=1Se Generan los listados de Menus
+2025-02-20 12:17:35 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:17:35 UserID=1Se Generan los listados de Menus
+2025-02-20 12:17:37 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:17:37 UserID=1Se Generan los listados de Menus
+2025-02-20 12:17:57 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:17:57 UserID=1Se Generan los listados de Menus
+2025-02-20 12:17:59 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:17:59 UserID=1Se Generan los listados de Menus
+2025-02-20 12:18:01 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:18:01 UserID=1Se Generan los listados de Menus
+2025-02-20 12:18:03 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:18:03 UserID=1Se Generan los listados de Menus
+2025-02-20 12:18:05 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:18:05 UserID=1Se Generan los listados de Menus
+2025-02-20 12:18:32 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:18:32 UserID=1Se Generan los listados de Menus
+2025-02-20 12:18:34 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:18:34 UserID=1Se Generan los listados de Menus
+2025-02-20 12:18:35 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:18:35 UserID=1Se Generan los listados de Menus
+2025-02-20 12:18:38 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:18:38 UserID=1Se Generan los listados de Menus
+2025-02-20 12:18:39 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:18:39 UserID=1Se Generan los listados de Menus
+2025-02-20 12:19:38 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:19:38 UserID=1Se Generan los listados de Menus
+2025-02-20 12:19:40 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:19:40 UserID=1Se Generan los listados de Menus
+2025-02-20 12:19:56 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:19:56 UserID=1Se Generan los listados de Menus
+2025-02-20 12:20:00 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:20:00 UserID=1Se Generan los listados de Menus
+2025-02-20 12:20:02 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:20:02 UserID=1Se Generan los listados de Menus
+2025-02-20 12:20:13 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:20:13 UserID=1Se Generan los listados de Menus
+2025-02-20 12:20:18 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:20:18 UserID=1Se Generan los listados de Menus
+2025-02-20 12:20:18 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:20:18 UserID=1Se Generan los listados de Menus
+2025-02-20 12:23:15 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:23:15 UserID=1Se Generan los listados de Menus
+2025-02-20 12:23:17 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:23:17 UserID=1Se Generan los listados de Menus
+2025-02-20 12:23:18 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:23:18 UserID=1Se Generan los listados de Menus
+2025-02-20 12:23:20 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:23:20 UserID=1Se Generan los listados de Menus
+2025-02-20 12:23:23 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:23:23 UserID=1Se Generan los listados de Menus
+2025-02-20 12:23:53 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:23:53 Entra Controlador:CustomAuthorizeAttribute- (string.IsNullOrEmpty(SessionPersister.TypeRole):
+2025-02-20 12:24:01 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 12:24:01 1
+2025-02-20 12:24:01 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:24:01 UserID=1Se Generan los listados de Menus
+2025-02-20 12:24:02 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 12:24:02 1
+2025-02-20 12:24:02 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:24:02 UserID=1Se Generan los listados de Menus
+2025-02-20 12:24:12 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:24:12 UserID=1Se Generan los listados de Menus
+2025-02-20 12:24:37 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:24:37 UserID=1Se Generan los listados de Menus
+2025-02-20 12:24:38 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:24:38 UserID=1Se Generan los listados de Menus
+2025-02-20 12:24:40 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:24:40 UserID=1Se Generan los listados de Menus
+2025-02-20 12:25:15 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:25:15 UserID=1Se Generan los listados de Menus
+2025-02-20 12:25:17 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:25:17 UserID=1Se Generan los listados de Menus
+2025-02-20 12:25:19 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:25:19 UserID=1Se Generan los listados de Menus
+2025-02-20 12:25:21 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:25:21 UserID=1Se Generan los listados de Menus
+2025-02-20 12:25:23 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:25:23 UserID=1Se Generan los listados de Menus
+2025-02-20 12:25:31 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:25:31 UserID=1Se Generan los listados de Menus
+2025-02-20 12:25:34 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:25:34 UserID=1Se Generan los listados de Menus
+2025-02-20 12:25:36 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:25:36 UserID=1Se Generan los listados de Menus
+2025-02-20 12:25:38 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:25:38 UserID=1Se Generan los listados de Menus
+2025-02-20 12:25:41 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:25:41 UserID=1Se Generan los listados de Menus
+2025-02-20 12:26:13 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:26:13 UserID=1Se Generan los listados de Menus
+2025-02-20 12:26:15 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:26:15 UserID=1Se Generan los listados de Menus
+2025-02-20 12:26:18 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:26:18 UserID=1Se Generan los listados de Menus
+2025-02-20 12:26:20 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:26:20 UserID=1Se Generan los listados de Menus
+2025-02-20 12:26:22 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:26:22 UserID=1Se Generan los listados de Menus
+2025-02-20 12:26:30 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:26:30 UserID=1Se Generan los listados de Menus
+2025-02-20 12:26:33 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:26:33 UserID=1Se Generan los listados de Menus
+2025-02-20 12:26:35 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:26:35 UserID=1Se Generan los listados de Menus
+2025-02-20 12:26:37 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:26:37 UserID=1Se Generan los listados de Menus
+2025-02-20 12:26:39 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:26:39 UserID=1Se Generan los listados de Menus
+2025-02-20 12:27:11 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:27:11 UserID=1Se Generan los listados de Menus
+2025-02-20 12:27:13 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:27:13 UserID=1Se Generan los listados de Menus
+2025-02-20 12:27:18 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:27:18 UserID=1Se Generan los listados de Menus
+2025-02-20 12:27:20 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:27:20 UserID=1Se Generan los listados de Menus
+2025-02-20 12:27:22 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:27:22 UserID=1Se Generan los listados de Menus
+2025-02-20 12:31:12 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:31:12 UserID=1Se Generan los listados de Menus
+2025-02-20 12:31:13 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:31:13 UserID=1Se Generan los listados de Menus
+2025-02-20 12:31:25 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:31:25 UserID=1Se Generan los listados de Menus
+2025-02-20 12:31:27 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:31:27 UserID=1Se Generan los listados de Menus
+2025-02-20 12:31:29 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:31:29 UserID=1Se Generan los listados de Menus
+2025-02-20 12:32:57 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:32:57 UserID=1Se Generan los listados de Menus
+2025-02-20 12:33:40 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 12:33:40 UserID=1Se Generan los listados de Menus
+2025-02-20 14:03:29 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 14:03:29 Entra Controlador:CustomAuthorizeAttribute- (string.IsNullOrEmpty(SessionPersister.TypeRole):
+2025-02-20 14:03:38 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 14:03:38 1
+2025-02-20 14:03:38 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 14:03:38 UserID=1Se Generan los listados de Menus
+2025-02-20 14:03:39 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 14:03:39 1
+2025-02-20 14:03:42 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 14:03:42 UserID=1Se Generan los listados de Menus
+2025-02-20 14:03:44 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 14:03:44 UserID=1Se Generan los listados de Menus
+2025-02-20 14:03:47 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 14:03:47 UserID=1Se Generan los listados de Menus
+2025-02-20 14:03:51 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 14:03:51 UserID=1Se Generan los listados de Menus
+2025-02-20 14:59:52 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 14:59:52 1
+2025-02-20 14:59:53 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 14:59:54 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 14:59:55 1
+2025-02-20 14:59:55 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 14:59:55 UserID=1Se Generan los listados de Menus
+2025-02-20 14:59:56 UserID=1Se Generan los listados de Menus
+2025-02-20 15:00:22 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:00:22 UserID=1Se Generan los listados de Menus
+2025-02-20 15:00:29 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:00:29 UserID=1Se Generan los listados de Menus
+2025-02-20 15:00:33 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:00:33 UserID=1Se Generan los listados de Menus
+2025-02-20 15:00:43 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:00:43 UserID=1Se Generan los listados de Menus
+2025-02-20 15:00:47 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:00:47 UserID=1Se Generan los listados de Menus
+2025-02-20 15:03:36 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:03:40 Entra Controlador:CustomAuthorizeAttribute- (string.IsNullOrEmpty(SessionPersister.TypeRole):
+2025-02-20 15:04:19 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 15:04:19 1
+2025-02-20 15:04:20 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:04:20 UserID=1Se Generan los listados de Menus
+2025-02-20 15:04:20 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 15:04:20 1
+2025-02-20 15:04:20 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:04:20 UserID=1Se Generan los listados de Menus
+2025-02-20 15:04:42 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:04:42 UserID=1Se Generan los listados de Menus
+2025-02-20 15:04:44 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:04:44 UserID=1Se Generan los listados de Menus
+2025-02-20 15:04:46 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:04:46 UserID=1Se Generan los listados de Menus
+2025-02-20 15:04:48 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:04:48 UserID=1Se Generan los listados de Menus
+2025-02-20 15:04:52 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:04:52 UserID=1Se Generan los listados de Menus
+2025-02-20 15:05:04 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:05:04 UserID=1Se Generan los listados de Menus
+2025-02-20 15:05:07 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:05:07 UserID=1Se Generan los listados de Menus
+2025-02-20 15:05:57 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:05:57 UserID=1Se Generan los listados de Menus
+2025-02-20 15:06:03 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:06:03 UserID=1Se Generan los listados de Menus
+2025-02-20 15:06:11 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:06:11 UserID=1Se Generan los listados de Menus
+2025-02-20 15:06:17 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:06:17 UserID=1Se Generan los listados de Menus
+2025-02-20 15:06:22 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:06:22 UserID=1Se Generan los listados de Menus
+2025-02-20 15:06:28 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:06:28 UserID=1Se Generan los listados de Menus
+2025-02-20 15:07:02 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:07:02 UserID=1Se Generan los listados de Menus
+2025-02-20 15:07:17 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:07:17 UserID=1Se Generan los listados de Menus
+2025-02-20 15:07:18 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:07:18 UserID=1Se Generan los listados de Menus
+2025-02-20 15:07:34 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:07:34 UserID=1Se Generan los listados de Menus
+2025-02-20 15:07:39 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:07:39 UserID=1Se Generan los listados de Menus
+2025-02-20 15:07:41 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:07:41 UserID=1Se Generan los listados de Menus
+2025-02-20 15:07:42 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:07:42 UserID=1Se Generan los listados de Menus
+2025-02-20 15:07:46 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:07:46 UserID=1Se Generan los listados de Menus
+2025-02-20 15:07:48 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:07:48 UserID=1Se Generan los listados de Menus
+2025-02-20 15:09:49 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:09:49 UserID=1Se Generan los listados de Menus
+2025-02-20 15:10:40 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:10:40 UserID=1Se Generan los listados de Menus
+2025-02-20 15:10:46 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:10:46 UserID=1Se Generan los listados de Menus
+2025-02-20 15:11:18 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:11:18 UserID=1Se Generan los listados de Menus
+2025-02-20 15:11:32 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:11:32 UserID=1Se Generan los listados de Menus
+2025-02-20 15:11:34 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:11:34 UserID=1Se Generan los listados de Menus
+2025-02-20 15:11:36 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:11:36 UserID=1Se Generan los listados de Menus
+2025-02-20 15:11:40 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:11:40 UserID=1Se Generan los listados de Menus
+2025-02-20 15:11:40 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:11:40 UserID=1Se Generan los listados de Menus
+2025-02-20 15:11:46 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:11:46 UserID=1Se Generan los listados de Menus
+2025-02-20 15:11:49 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:11:49 UserID=1Se Generan los listados de Menus
+2025-02-20 15:11:50 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:11:50 UserID=1Se Generan los listados de Menus
+2025-02-20 15:11:52 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:11:52 UserID=1Se Generan los listados de Menus
+2025-02-20 15:11:53 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:11:53 UserID=1Se Generan los listados de Menus
+2025-02-20 15:11:56 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 15:11:56 UserID=1Se Generan los listados de Menus
+2025-02-20 16:43:52 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 16:43:52 Entra Controlador:CustomAuthorizeAttribute- (string.IsNullOrEmpty(SessionPersister.TypeRole):
+2025-02-20 16:44:03 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 16:44:03 1
+2025-02-20 16:44:03 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 16:44:03 UserID=1Se Generan los listados de Menus
+2025-02-20 16:44:04 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 16:44:04 1
+2025-02-20 16:44:04 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 16:44:04 UserID=1Se Generan los listados de Menus
+2025-02-20 16:44:09 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 16:44:09 UserID=1Se Generan los listados de Menus
+2025-02-20 16:44:12 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 16:44:12 UserID=1Se Generan los listados de Menus
+2025-02-20 16:44:14 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 16:44:14 UserID=1Se Generan los listados de Menus
+2025-02-20 16:45:55 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 16:45:55 UserID=1Se Generan los listados de Menus
+2025-02-20 16:46:04 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 16:46:04 UserID=1Se Generan los listados de Menus
+2025-02-20 16:46:04 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 16:46:04 UserID=1Se Generan los listados de Menus
+2025-02-20 17:04:15 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:04:15 UserID=1Se Generan los listados de Menus
+2025-02-20 17:04:19 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:04:19 UserID=1Se Generan los listados de Menus
+2025-02-20 17:04:19 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:04:19 UserID=1Se Generan los listados de Menus
+2025-02-20 17:05:43 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 17:05:43 2957
+2025-02-20 17:05:43 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:05:43 UserID=2957Se Generan los listados de Menus
+2025-02-20 17:05:44 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 17:05:44 2957
+2025-02-20 17:05:45 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:05:45 UserID=2957Se Generan los listados de Menus
+2025-02-20 17:05:49 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:05:49 UserID=2957Se Generan los listados de Menus
+2025-02-20 17:05:51 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:05:51 UserID=2957Se Generan los listados de Menus
+2025-02-20 17:05:52 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:05:52 UserID=2957Se Generan los listados de Menus
+2025-02-20 17:05:59 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:05:59 UserID=2957Se Generan los listados de Menus
+2025-02-20 17:06:08 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:06:08 UserID=2957Se Generan los listados de Menus
+2025-02-20 17:06:08 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:06:08 UserID=2957Se Generan los listados de Menus
+2025-02-20 17:06:13 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:06:13 UserID=2957Se Generan los listados de Menus
+2025-02-20 17:06:15 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:06:15 UserID=2957Se Generan los listados de Menus
+2025-02-20 17:06:16 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:06:16 UserID=2957Se Generan los listados de Menus
+2025-02-20 17:06:18 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:06:18 UserID=2957Se Generan los listados de Menus
+2025-02-20 17:06:19 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:06:19 UserID=2957Se Generan los listados de Menus
+2025-02-20 17:06:22 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:06:22 UserID=2957Se Generan los listados de Menus
+2025-02-20 17:06:41 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:06:41 UserID=2957Se Generan los listados de Menus
+2025-02-20 17:06:47 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:06:47 UserID=2957Se Generan los listados de Menus
+2025-02-20 17:06:50 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:06:50 UserID=2957Se Generan los listados de Menus
+2025-02-20 17:07:59 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 17:07:59 1
+2025-02-20 17:07:59 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:07:59 UserID=1Se Generan los listados de Menus
+2025-02-20 17:08:00 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 17:08:00 1
+2025-02-20 17:08:01 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:08:01 UserID=1Se Generan los listados de Menus
+2025-02-20 17:08:04 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:08:04 UserID=1Se Generan los listados de Menus
+2025-02-20 17:08:07 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:08:07 UserID=1Se Generan los listados de Menus
+2025-02-20 17:08:09 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:08:09 UserID=1Se Generan los listados de Menus
+2025-02-20 17:08:11 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:08:11 UserID=1Se Generan los listados de Menus
+2025-02-20 17:08:15 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:08:15 UserID=1Se Generan los listados de Menus
+2025-02-20 17:08:15 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:08:15 UserID=1Se Generan los listados de Menus
+2025-02-20 17:09:26 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 17:09:26 1
+2025-02-20 17:09:26 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 17:09:26 1
+2025-02-20 17:09:26 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:09:26 UserID=1Se Generan los listados de Menus
+2025-02-20 17:09:26 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:09:26 UserID=1Se Generan los listados de Menus
+2025-02-20 17:09:27 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:09:27 UserID=1Se Generan los listados de Menus
+2025-02-20 17:09:33 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:09:33 UserID=1Se Generan los listados de Menus
+2025-02-20 17:09:35 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:09:35 UserID=1Se Generan los listados de Menus
+2025-02-20 17:09:36 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:09:36 UserID=1Se Generan los listados de Menus
+2025-02-20 17:10:39 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:10:39 UserID=1Se Generan los listados de Menus
+2025-02-20 17:10:42 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:10:42 UserID=1Se Generan los listados de Menus
+2025-02-20 17:10:43 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:10:43 UserID=1Se Generan los listados de Menus
+2025-02-20 17:12:33 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:12:33 UserID=1Se Generan los listados de Menus
+2025-02-20 17:12:36 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:12:36 UserID=1Se Generan los listados de Menus
+2025-02-20 17:12:37 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:12:37 UserID=1Se Generan los listados de Menus
+2025-02-20 17:13:48 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:13:48 UserID=1Se Generan los listados de Menus
+2025-02-20 17:13:52 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:13:52 UserID=1Se Generan los listados de Menus
+2025-02-20 17:13:52 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:13:52 UserID=1Se Generan los listados de Menus
+2025-02-20 17:14:10 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:14:10 UserID=1Se Generan los listados de Menus
+2025-02-20 17:14:13 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:14:13 UserID=1Se Generan los listados de Menus
+2025-02-20 17:16:18 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:16:18 UserID=1Se Generan los listados de Menus
+2025-02-20 17:16:56 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:16:56 UserID=1Se Generan los listados de Menus
+2025-02-20 17:17:11 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:17:11 UserID=1Se Generan los listados de Menus
+2025-02-20 17:17:12 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:17:12 UserID=1Se Generan los listados de Menus
+2025-02-20 17:17:12 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:17:12 UserID=1Se Generan los listados de Menus
+2025-02-20 17:18:09 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:18:09 UserID=1Se Generan los listados de Menus
+2025-02-20 17:18:10 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:18:10 UserID=1Se Generan los listados de Menus
+2025-02-20 17:18:10 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:18:10 UserID=1Se Generan los listados de Menus
+2025-02-20 17:18:47 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:18:47 UserID=1Se Generan los listados de Menus
+2025-02-20 17:18:48 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:18:48 UserID=1Se Generan los listados de Menus
+2025-02-20 17:18:48 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:18:48 UserID=1Se Generan los listados de Menus
+2025-02-20 17:19:14 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:19:14 UserID=1Se Generan los listados de Menus
+2025-02-20 17:19:15 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:19:15 UserID=1Se Generan los listados de Menus
+2025-02-20 17:19:15 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:19:15 UserID=1Se Generan los listados de Menus
+2025-02-20 17:19:47 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:19:47 UserID=1Se Generan los listados de Menus
+2025-02-20 17:19:48 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:19:48 UserID=1Se Generan los listados de Menus
+2025-02-20 17:19:48 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:19:48 UserID=1Se Generan los listados de Menus
+2025-02-20 17:20:21 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:20:21 UserID=1Se Generan los listados de Menus
+2025-02-20 17:20:22 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:20:22 UserID=1Se Generan los listados de Menus
+2025-02-20 17:20:22 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:20:22 UserID=1Se Generan los listados de Menus
+2025-02-20 17:21:19 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:21:19 UserID=1Se Generan los listados de Menus
+2025-02-20 17:21:24 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:21:24 UserID=1Se Generan los listados de Menus
+2025-02-20 17:21:26 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:21:26 UserID=1Se Generan los listados de Menus
+2025-02-20 17:21:27 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:21:27 UserID=1Se Generan los listados de Menus
+2025-02-20 17:21:46 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:21:46 UserID=1Se Generan los listados de Menus
+2025-02-20 17:21:48 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:21:48 UserID=1Se Generan los listados de Menus
+2025-02-20 17:21:49 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:21:49 UserID=1Se Generan los listados de Menus
+2025-02-20 17:22:14 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:22:14 Entra Controlador:CustomAuthorizeAttribute- (string.IsNullOrEmpty(SessionPersister.TypeRole):
+2025-02-20 17:22:22 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 17:22:22 1
+2025-02-20 17:22:22 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:22:23 UserID=1Se Generan los listados de Menus
+2025-02-20 17:22:23 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-20 17:22:23 1
+2025-02-20 17:22:23 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:22:23 UserID=1Se Generan los listados de Menus
+2025-02-20 17:22:33 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:22:33 UserID=1Se Generan los listados de Menus
+2025-02-20 17:22:37 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:22:37 UserID=1Se Generan los listados de Menus
+2025-02-20 17:22:39 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:22:39 UserID=1Se Generan los listados de Menus
+2025-02-20 17:22:40 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:22:40 UserID=1Se Generan los listados de Menus
+2025-02-20 17:22:44 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:22:44 UserID=1Se Generan los listados de Menus
+2025-02-20 17:22:48 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:22:48 UserID=1Se Generan los listados de Menus
+2025-02-20 17:22:48 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:22:48 UserID=1Se Generan los listados de Menus
+2025-02-20 17:23:47 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:23:47 UserID=1Se Generan los listados de Menus
+2025-02-20 17:23:50 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:23:50 UserID=1Se Generan los listados de Menus
+2025-02-20 17:23:51 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:23:51 UserID=1Se Generan los listados de Menus
+2025-02-20 17:24:52 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:24:52 UserID=1Se Generan los listados de Menus
+2025-02-20 17:24:56 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:24:56 UserID=1Se Generan los listados de Menus
+2025-02-20 17:24:56 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:24:56 UserID=1Se Generan los listados de Menus
+2025-02-20 17:25:24 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:25:24 UserID=1Se Generan los listados de Menus
+2025-02-20 17:25:28 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:25:28 UserID=1Se Generan los listados de Menus
+2025-02-20 17:25:28 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:25:28 UserID=1Se Generan los listados de Menus
+2025-02-20 17:25:52 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:25:52 UserID=1Se Generan los listados de Menus
+2025-02-20 17:25:55 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:25:55 UserID=1Se Generan los listados de Menus
+2025-02-20 17:25:56 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:25:56 UserID=1Se Generan los listados de Menus
+2025-02-20 17:26:15 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:26:15 UserID=1Se Generan los listados de Menus
+2025-02-20 17:26:19 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:26:19 UserID=1Se Generan los listados de Menus
+2025-02-20 17:26:19 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:26:19 UserID=1Se Generan los listados de Menus
+2025-02-20 17:26:29 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:26:29 UserID=1Se Generan los listados de Menus
+2025-02-20 17:26:33 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:26:33 UserID=1Se Generan los listados de Menus
+2025-02-20 17:26:33 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:26:33 UserID=1Se Generan los listados de Menus
+2025-02-20 17:26:54 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:26:54 UserID=1Se Generan los listados de Menus
+2025-02-20 17:26:58 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:26:58 UserID=1Se Generan los listados de Menus
+2025-02-20 17:26:59 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:26:59 UserID=1Se Generan los listados de Menus
+2025-02-20 17:27:37 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:27:37 UserID=1Se Generan los listados de Menus
+2025-02-20 17:27:42 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:27:42 UserID=1Se Generan los listados de Menus
+2025-02-20 17:27:42 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:27:42 UserID=1Se Generan los listados de Menus
+2025-02-20 17:27:57 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:27:57 UserID=1Se Generan los listados de Menus
+2025-02-20 17:28:49 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:28:49 UserID=1Se Generan los listados de Menus
+2025-02-20 17:28:52 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:28:52 UserID=1Se Generan los listados de Menus
+2025-02-20 17:28:52 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:28:52 UserID=1Se Generan los listados de Menus
+2025-02-20 17:29:23 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:29:23 UserID=1Se Generan los listados de Menus
+2025-02-20 17:29:26 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:29:26 UserID=1Se Generan los listados de Menus
+2025-02-20 17:29:26 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:29:26 UserID=1Se Generan los listados de Menus
+2025-02-20 17:29:34 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:29:34 UserID=1Se Generan los listados de Menus
+2025-02-20 17:29:46 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:29:46 UserID=1Se Generan los listados de Menus
+2025-02-20 17:29:52 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:29:52 UserID=1Se Generan los listados de Menus
+2025-02-20 17:29:52 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:29:52 UserID=1Se Generan los listados de Menus
+2025-02-20 17:30:03 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:30:03 UserID=1Se Generan los listados de Menus
+2025-02-20 17:30:04 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:30:04 UserID=1Se Generan los listados de Menus
+2025-02-20 17:30:05 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:30:05 UserID=1Se Generan los listados de Menus
+2025-02-20 17:30:06 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:30:06 UserID=1Se Generan los listados de Menus
+2025-02-20 17:30:07 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:30:07 UserID=1Se Generan los listados de Menus
+2025-02-20 17:30:09 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:30:09 UserID=1Se Generan los listados de Menus
+2025-02-20 17:30:33 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:30:33 UserID=1Se Generan los listados de Menus
+2025-02-20 17:30:43 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:30:43 UserID=1Se Generan los listados de Menus
+2025-02-20 17:30:49 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:30:49 UserID=1Se Generan los listados de Menus
+2025-02-20 17:30:49 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:30:49 UserID=1Se Generan los listados de Menus
+2025-02-20 17:31:12 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:31:12 UserID=1Se Generan los listados de Menus
+2025-02-20 17:31:14 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:31:14 UserID=1Se Generan los listados de Menus
+2025-02-20 17:31:15 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:31:15 UserID=1Se Generan los listados de Menus
+2025-02-20 17:31:16 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:31:16 UserID=1Se Generan los listados de Menus
+2025-02-20 17:31:17 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:31:17 UserID=1Se Generan los listados de Menus
+2025-02-20 17:31:19 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:31:19 UserID=1Se Generan los listados de Menus
+2025-02-20 17:31:38 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:31:38 UserID=1Se Generan los listados de Menus
+2025-02-20 17:31:42 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:31:42 UserID=1Se Generan los listados de Menus
+2025-02-20 17:31:42 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:31:42 UserID=1Se Generan los listados de Menus
+2025-02-20 17:32:04 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:32:04 UserID=1Se Generan los listados de Menus
+2025-02-20 17:32:09 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:32:09 UserID=1Se Generan los listados de Menus
+2025-02-20 17:32:10 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:32:10 UserID=1Se Generan los listados de Menus
+2025-02-20 17:32:14 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:32:14 UserID=1Se Generan los listados de Menus
+2025-02-20 17:34:52 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:34:52 UserID=1Se Generan los listados de Menus
+2025-02-20 17:34:55 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:34:55 UserID=1Se Generan los listados de Menus
+2025-02-20 17:34:56 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:34:56 UserID=1Se Generan los listados de Menus
+2025-02-20 17:35:16 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:35:16 UserID=1Se Generan los listados de Menus
+2025-02-20 17:35:19 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:35:19 UserID=1Se Generan los listados de Menus
+2025-02-20 17:35:20 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:35:20 UserID=1Se Generan los listados de Menus
+2025-02-20 17:35:48 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:35:48 UserID=1Se Generan los listados de Menus
+2025-02-20 17:35:52 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:35:52 UserID=1Se Generan los listados de Menus
+2025-02-20 17:35:53 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:35:53 UserID=1Se Generan los listados de Menus
+2025-02-20 17:41:08 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:41:08 UserID=1Se Generan los listados de Menus
+2025-02-20 17:41:11 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:41:11 UserID=1Se Generan los listados de Menus
+2025-02-20 17:41:11 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:41:11 UserID=1Se Generan los listados de Menus
+2025-02-20 17:41:29 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:41:29 UserID=1Se Generan los listados de Menus
+2025-02-20 17:41:33 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:41:33 UserID=1Se Generan los listados de Menus
+2025-02-20 17:41:33 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:41:33 UserID=1Se Generan los listados de Menus
+2025-02-20 17:41:52 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:41:52 UserID=1Se Generan los listados de Menus
+2025-02-20 17:41:56 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:41:56 UserID=1Se Generan los listados de Menus
+2025-02-20 17:41:56 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:41:56 UserID=1Se Generan los listados de Menus
+2025-02-20 17:42:51 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:42:51 UserID=1Se Generan los listados de Menus
+2025-02-20 17:42:54 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:42:54 UserID=1Se Generan los listados de Menus
+2025-02-20 17:42:54 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-20 17:42:54 UserID=1Se Generan los listados de Menus

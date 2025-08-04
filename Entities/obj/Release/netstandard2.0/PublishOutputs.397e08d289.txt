@@ -1,0 +1,6 @@
+C:\Users\Admin\Desktop\Proyectos\Publish\Entities.dll
+C:\Users\Admin\Desktop\Proyectos\Publish\Entities.deps.json
+C:\Users\Admin\Desktop\Proyectos\Publish\Entities.pdb
+C:\Users\Admin\Desktop\Proyectos\Publish\System.ComponentModel.DataAnnotations.dll
+C:\Users\Admin\Desktop\Proyectos\Publish\System.Configuration.dll
+C:\Users\Admin\Desktop\Proyectos\Publish\System.Security.dll

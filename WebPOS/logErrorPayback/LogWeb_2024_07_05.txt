@@ -1,0 +1,16 @@
+2024-07-05 10:17:58 Se genero la garantía correctamente idGatantia: 11703
+2024-07-05 10:24:26 Se genero la garantía correctamente idGatantia: 11704
+2024-07-05 11:05:48 Crear venta nueva tienda: 5
+2024-07-05 11:05:56 Inicia Creación de Transaccion para insertar venta
+2024-07-05 11:10:47 descarga pdf idventa: 264004
+2024-07-05 11:12:08 Error al descargar pdf idventa: 264004ERROR: No se pudo conectar con la base de datos.
+2024-07-05 11:33:01 Crear venta nueva tienda: 5
+2024-07-05 11:33:05 Inicia Creación de Transaccion para insertar venta
+2024-07-05 11:34:11 descarga pdf idventa: 264005
+2024-07-05 11:35:09 Error al descargar pdf idventa: 264005ERROR: No se pudo conectar con la base de datos.
+2024-07-05 15:56:10 Crear venta nueva tienda: 5
+2024-07-05 15:56:15 Inicia Creación de Transaccion para insertar venta
+2024-07-05 15:57:13 Error en metodo CheckOrder: System.IndexOutOfRangeException: No hay ninguna fila en la posición 0.   en System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)   en System.Data.DataRowCollection.get_Item(Int32 index)   en WebPOS.Utilities.Threads.CheckOrder(AddSale Infoventa, String IDPRINTVENTA) en C:\Desarrollos\POS-2024\WEB-POS\WebPOS\Utilities\Threads.cs:línea 267
+2024-07-05 15:57:15 descarga pdf idventa: 264006
+2024-07-05 15:57:42 Se Exporta el Archivo de HojaRoja-Siestamundo: nombre del archivo: C:/PDF/HojaRoja_264006_.pdf
+2024-07-05 15:57:58 Error al descargar pdf idventa: 264006ERROR: No se pudo conectar con la base de datos.

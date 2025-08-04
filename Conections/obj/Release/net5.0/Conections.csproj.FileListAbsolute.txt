@@ -1,0 +1,45 @@
+D:\BACK SISTEMAS SERVIDOR 110 06-Nov-2023\CODIGOS SISTEMAS\POS 26-12-2023\WEB-POS\Conections\bin\Release\net5.0\Conections.deps.json
+D:\BACK SISTEMAS SERVIDOR 110 06-Nov-2023\CODIGOS SISTEMAS\POS 26-12-2023\WEB-POS\Conections\bin\Release\net5.0\Conections.dll
+D:\BACK SISTEMAS SERVIDOR 110 06-Nov-2023\CODIGOS SISTEMAS\POS 26-12-2023\WEB-POS\Conections\bin\Release\net5.0\Conections.pdb
+D:\BACK SISTEMAS SERVIDOR 110 06-Nov-2023\CODIGOS SISTEMAS\POS 26-12-2023\WEB-POS\Conections\obj\Release\net5.0\Conections.GeneratedMSBuildEditorConfig.editorconfig
+D:\BACK SISTEMAS SERVIDOR 110 06-Nov-2023\CODIGOS SISTEMAS\POS 26-12-2023\WEB-POS\Conections\obj\Release\net5.0\Conections.AssemblyInfoInputs.cache
+D:\BACK SISTEMAS SERVIDOR 110 06-Nov-2023\CODIGOS SISTEMAS\POS 26-12-2023\WEB-POS\Conections\obj\Release\net5.0\Conections.AssemblyInfo.cs
+D:\BACK SISTEMAS SERVIDOR 110 06-Nov-2023\CODIGOS SISTEMAS\POS 26-12-2023\WEB-POS\Conections\obj\Release\net5.0\Conections.csproj.CoreCompileInputs.cache
+D:\BACK SISTEMAS SERVIDOR 110 06-Nov-2023\CODIGOS SISTEMAS\POS 26-12-2023\WEB-POS\Conections\obj\Release\net5.0\Conections.dll
+D:\BACK SISTEMAS SERVIDOR 110 06-Nov-2023\CODIGOS SISTEMAS\POS 26-12-2023\WEB-POS\Conections\obj\Release\net5.0\refint\Conections.dll
+D:\BACK SISTEMAS SERVIDOR 110 06-Nov-2023\CODIGOS SISTEMAS\POS 26-12-2023\WEB-POS\Conections\obj\Release\net5.0\Conections.pdb
+D:\BACK SISTEMAS SERVIDOR 110 06-Nov-2023\CODIGOS SISTEMAS\POS 26-12-2023\WEB-POS\Conections\obj\Release\net5.0\ref\Conections.dll
+D:\BACK SISTEMAS SERVIDOR 110 06-Nov-2023\CODIGOS SISTEMAS\POS 26-12-2023\WEB-POS\Conections\bin\Release\net5.0\Conections.runtimeconfig.json
+D:\BACK SISTEMAS SERVIDOR 110 06-Nov-2023\CODIGOS SISTEMAS\POS 26-12-2023\WEB-POS\Conections\bin\Release\net5.0\Conections.runtimeconfig.dev.json
+D:\BACK SISTEMAS SERVIDOR 110 06-Nov-2023\CODIGOS SISTEMAS\POS 26-12-2023\WEB-POS\Conections\obj\Release\net5.0\Conections.csproj.AssemblyReference.cache
+D:\BACK SISTEMAS SERVIDOR 110 06-Nov-2023\CODIGOS SISTEMAS\POS 26-12-2023\WEB-POS\Conections\obj\Release\net5.0\Conections.genruntimeconfig.cache
+C:\Desarrollos\POS-2024\WEB-POS\Conections\bin\Release\net5.0\Conections.deps.json
+C:\Desarrollos\POS-2024\WEB-POS\Conections\bin\Release\net5.0\Conections.runtimeconfig.json
+C:\Desarrollos\POS-2024\WEB-POS\Conections\bin\Release\net5.0\Conections.runtimeconfig.dev.json
+C:\Desarrollos\POS-2024\WEB-POS\Conections\bin\Release\net5.0\Conections.dll
+C:\Desarrollos\POS-2024\WEB-POS\Conections\bin\Release\net5.0\Conections.pdb
+C:\Desarrollos\POS-2024\WEB-POS\Conections\obj\Release\net5.0\Conections.csproj.AssemblyReference.cache
+C:\Desarrollos\POS-2024\WEB-POS\Conections\obj\Release\net5.0\Conections.GeneratedMSBuildEditorConfig.editorconfig
+C:\Desarrollos\POS-2024\WEB-POS\Conections\obj\Release\net5.0\Conections.AssemblyInfoInputs.cache
+C:\Desarrollos\POS-2024\WEB-POS\Conections\obj\Release\net5.0\Conections.AssemblyInfo.cs
+C:\Desarrollos\POS-2024\WEB-POS\Conections\obj\Release\net5.0\Conections.csproj.CoreCompileInputs.cache
+C:\Desarrollos\POS-2024\WEB-POS\Conections\obj\Release\net5.0\Conections.dll
+C:\Desarrollos\POS-2024\WEB-POS\Conections\obj\Release\net5.0\refint\Conections.dll
+C:\Desarrollos\POS-2024\WEB-POS\Conections\obj\Release\net5.0\Conections.pdb
+C:\Desarrollos\POS-2024\WEB-POS\Conections\obj\Release\net5.0\Conections.genruntimeconfig.cache
+C:\Desarrollos\POS-2024\WEB-POS\Conections\obj\Release\net5.0\ref\Conections.dll
+C:\Desarrollos\CODIGO POS PRODUCTIVO 2025\WEB-POS\Conections\bin\Release\net5.0\Conections.deps.json
+C:\Desarrollos\CODIGO POS PRODUCTIVO 2025\WEB-POS\Conections\bin\Release\net5.0\Conections.runtimeconfig.json
+C:\Desarrollos\CODIGO POS PRODUCTIVO 2025\WEB-POS\Conections\bin\Release\net5.0\Conections.runtimeconfig.dev.json
+C:\Desarrollos\CODIGO POS PRODUCTIVO 2025\WEB-POS\Conections\bin\Release\net5.0\Conections.dll
+C:\Desarrollos\CODIGO POS PRODUCTIVO 2025\WEB-POS\Conections\bin\Release\net5.0\Conections.pdb
+C:\Desarrollos\CODIGO POS PRODUCTIVO 2025\WEB-POS\Conections\obj\Release\net5.0\Conections.csproj.AssemblyReference.cache
+C:\Desarrollos\CODIGO POS PRODUCTIVO 2025\WEB-POS\Conections\obj\Release\net5.0\Conections.GeneratedMSBuildEditorConfig.editorconfig
+C:\Desarrollos\CODIGO POS PRODUCTIVO 2025\WEB-POS\Conections\obj\Release\net5.0\Conections.AssemblyInfoInputs.cache
+C:\Desarrollos\CODIGO POS PRODUCTIVO 2025\WEB-POS\Conections\obj\Release\net5.0\Conections.AssemblyInfo.cs
+C:\Desarrollos\CODIGO POS PRODUCTIVO 2025\WEB-POS\Conections\obj\Release\net5.0\Conections.csproj.CoreCompileInputs.cache
+C:\Desarrollos\CODIGO POS PRODUCTIVO 2025\WEB-POS\Conections\obj\Release\net5.0\Conections.dll
+C:\Desarrollos\CODIGO POS PRODUCTIVO 2025\WEB-POS\Conections\obj\Release\net5.0\refint\Conections.dll
+C:\Desarrollos\CODIGO POS PRODUCTIVO 2025\WEB-POS\Conections\obj\Release\net5.0\Conections.pdb
+C:\Desarrollos\CODIGO POS PRODUCTIVO 2025\WEB-POS\Conections\obj\Release\net5.0\Conections.genruntimeconfig.cache
+C:\Desarrollos\CODIGO POS PRODUCTIVO 2025\WEB-POS\Conections\obj\Release\net5.0\ref\Conections.dll

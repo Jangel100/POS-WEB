@@ -1,0 +1,2 @@
+2023-08-07 11:11:42 Inicia Creación de Transaccion para insertar una cotizacion
+2023-08-07 11:11:44 Error al insertar una cotización: 

@@ -1,0 +1,1061 @@
+﻿
+@{
+    ViewBag.Title = "Index";
+}
+<style>
+    .required {
+        border: 2px solid red;
+    }
+</style>
+
+@model Entities.viewsModels.FranquiciasDormi.ArticulosBaseViewFranquicias
+<div class="container-fluid" id="bodyVenta">
+    <ul class="nav nav-pills mt-0 mb-1 panel nav-tabs border border-dark  not-allowed" aria-orientation="horizontal" role="tablist" style="cursor:not-allowed" id="MenuVentasF">
+        <li id="clientes-tab-i" class="nav-item cliente border-right border-dark disabledTab" role="presentation"><a class="nav-link active" href="#clientes-tab" data-toggle="tab">Clientes</a></li>
+        <li id="articulos-tab-i" class="nav-item cliente border-right border-dark disabledTab" role="presentation"><a class="nav-link" href="#articulos-tab" data-toggle="tab">Artículos</a></li>
+        <li id="pagos-tab-i" class="nav-item cliente border-right border-dark disabledTab" role="presentation"><a class="nav-link" href="#pagos-tab" data-toggle="tab">Formas de Pagos</a></li>
+    </ul>
+    <div class="tab-content" id="tabs">
+        <div class="tab-pane active" id="clientes-tab">
+            <div class="form-group row">
+                <div class="col-md-3"></div>
+                <div class="col-md-6">
+                    <div class="card">
+
+
+                        @*<div class="card-header" style="padding: 0.25rem 0.25rem !important;">
+                                <span class="float-center">
+                                    <strong>Cliente</strong>
+                                </span>
+                                <span class="float-right font-small-2">
+                                    <button href="#" class="btn btn-info btn-sm" id="idbuscaclienteF">
+                                        <i class="fa fa-search" aria-hidden="true"></i>
+                                        Clientes
+                                    </button>
+                                </span>
+                            </div>*@
+
+                        <div class="card-body ">
+
+                            <input type="hidden" name="txtIdClienteIndex" id="txtIdClienteIndex" />
+                            <input type="hidden" name="txtCorreocliente" id="txtCorreocliente" />
+
+                            <div class="row">
+                                <div class="col-md-12 text-left">
+
+                                    <!-- Button trigger modal Ver video Tutuorial-->
+                                    <button type="button" class="btn btn-success" data-toggle="modal" data-target="#videoModal">
+                                        Ver Tutorial Venta
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="form-group row no-gutters" style="display:none">
+                                <label for="name" class="col-md-12 text-center col-form-label font-weight-bold">Tipo de venta</label>
+                                <select class="form-control form-control-sm font-weight-bold text-center col-md-12" id="tipodeventaF" onchange="OnchangeListPriceLoadF()" style="text-align-last: center;" disabled>
+                                    <option value="seleccionet">---Seleccione tipo de venta---</option>
+                                    <option value="" selected>Normal</option>
+                                    <option value="Dormicredit">Dormicredit</option>
+                                </select>
+                            </div>
+                            <br />
+                            <div class="form-group row no-gutters" style="display:none">
+                                <label for="checkrfc" class="col-form-label text-center font-weight-bold col-md-12">¿El cliente requiere factura?</label>
+
+
+                                <div class="col-md-6 text-center">
+
+                                    <label for="inlineRadioSi">Si  <input type="radio" name="optionRequiredFactF" id="inlineRadioSiF" value="2" disabled></label>
+                                </div>
+                                <div class="col-md-6 text-center">
+
+                                    <label for="inlineRadioNo">No  <input type="radio" name="optionRequiredFactF" id="inlineRadioNoF" value="3" checked disabled></label>
+                                </div>
+
+                                <br />
+                                <br />
+                                @*<div class="form-check form-check-inline col-md-12">*@
+                                @*<input class="form-check-input" type="radio" name="optionRequiredFact" id="inlineRadioSiF" value="2">
+                                        <label class="form-check-label font-weight-bold" for="inlineRadioSiF">Si</label>
+                                    </div>
+                                    <div class="form-check form-check-inline col-md-1">
+                                        <input class="form-check-input" type="radio" name="optionRequiredFact" id="inlineRadioNoF" value="3">
+                                        <label class="form-check-label font-weight-bold" for="inlineRadioNoF">No</label>
+                                    </div>*@
+                            </div>
+
+
+
+
+                            <hr />
+
+                            <div class="container mt-4" style="width:100%">
+
+                                <div class="row">
+                                    <div class="col-md-12 text-center">
+                                        <button class="btn btn-primary btn-lg" onclick="modalBuscaclienteAgregarF()">
+                                            Seleccionar Cliente
+                                            @*<i class="fa fa-plus" aria-hidden="true"></i>*@
+                                        </button>
+                                    </div>
+                                    @*<div class="col-md-6 text-center">
+                                            <button class="btn btn-success btn-lg" onclick="modalBuscaclienteBuscarF()">
+                                                Buscar cliente
+                                                <i class="fa fa-search" aria-hidden="true"></i>
+                                            </button>
+                                        </div>*@
+                                </div>
+                                <hr />
+                                <div class="row">
+                                    <div class="col-md-12 text-center" style="display:block">
+                                        <button class="btn btn-lg btn-warning" onclick="ArticulosCotizacionF()">Crear Cotización</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div id="datosCliente" style="display:none">
+                                <hr />
+                                <div class="form-group row no-gutters">
+                                    <label for="name" class="col-sm-3 col-form-label font-weight-bold">Nombre</label>
+                                    <div class="col-sm-9">
+                                        <input type="text" class="form-control form-control-sm mb-3" id="nameV" disabled>
+                                    </div>
+                                </div>
+                                <div class="form-group row no-gutters">
+                                    <label for="rfc" class="col-sm-3 col-form-label font-weight-bold">RFC</label>
+                                    <div class="col-sm-9">
+                                        <input type="text" class="form-control form-control-sm mb-3" id="rfcV" value="XAXX010101000" disabled>
+                                    </div>
+                                </div>
+                                <div class="form-group row no-gutters">
+                                    <label for="direccion" class="col-md-3 col-form-label font-weight-bold">Dirección</label>
+                                    <textarea class="form-control col-md-9 form-control-sm mb-3" id="direccionV" rows="2" disabled></textarea>
+                                </div>
+                                <div class="form-group row no-gutters" style="display: none;">
+                                    <label for="direccion" class="col-md-3 col-form-label">Dirección Facturación</label>
+                                    <textarea class="form-control col-md-9 form-control-sm mb-3" id="direccionF" rows="1" disabled></textarea>
+                                </div>
+                            </div>
+
+                            <br />
+
+                            <div class="row" style="display:none">
+                                <div class="col-md-12 text-center">
+                                    <label class="font-weight-bold">¿Requiere Promoción De Contado?</label>
+                                    <select class="form-control text-center mt-2" id="requierePromocionF">
+                                        <option value="SiPromocion">SI</option>
+                                        <option value="NoPromocion" selected>NO</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <br />
+
+
+
+                        </div>
+                        <div class="card-footer" style="padding: 0.0rem 1.25rem !important;">
+                            <div class="form-group row no-gutters">
+                                <div class="col-md-10"></div>
+                                <button type="button" id="btnTabSiguienteClientesF" class="btn btn-primary col-md-2 text-center" style="display:none">
+                                    Continuar
+                                    <i class="fa fa-arrow-right" aria-hidden="true"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3"></div>
+            </div>
+        </div>
+        <div class="tab-pane" id="articulos-tab">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="card">
+                        <div class="card-header" style="padding: 0.25rem 0.25rem !important;">
+                            <span class="float-center">
+                                <strong>Artículos</strong> &nbsp
+                            </span>
+
+                        </div>
+                        <div class="card-body">
+                            <div class="row" style="display:none" id="EncabezadoCotizadorF">
+                                <div class="col-md-12 text-center" style="background-color:#ffd800">
+                                    <label class="font-weight-bold" style="font-size:30px;">COTIZADOR</label>
+                                </div>
+                            </div>
+
+                            @*<span class="float-right font-weight-bold col-sm-3">
+            <div class="form-check form-check-inline" data-style="quick">
+
+            </div>
+        </span>
+        <span class="float-right font-small-6">
+            Articulo en: &nbsp
+
+            <div class="form-check form-check-inline">
+
+
+            </div>
+            <div class="form-check form-check-inline">
+
+
+            </div>
+
+        </span>*@
+                            @*<div class="form-group row mb-1 text-left">
+            <label> <strong>Filtros</strong></label>
+        </div>*@
+                            <br />
+
+                            <!-- Modal Cotización-->
+                            <div class="modal fade" id="exampleModalF" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                                <div class="modal-dialog modal-xl">
+                                    <div class="modal-content">
+                                        <div class="modal-header text-center" style="background-color:#41adf5">
+                                            <h2 class="modal-title text-white" id="exampleModalLabel">DATOS DEL CLIENTE</h2>
+                                            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                                                <span aria-hidden="true">&times;</span>
+                                            </button>
+                                        </div>
+                                        <div class="modal-body">
+                                            <div class="row">
+                                                <div class="col-md-4">
+                                                    <label>Nombre Cliente: </label>
+                                                    <input type="text" class="form-control form-control-sm" id="nombreClienteCotizacionF" placeholder="" />
+                                                </div>
+                                                <div class="col-md-4">
+                                                    <label>Apellidos Clientes: </label>
+                                                    <input type="text" class="form-control form-control-sm" id="apellidosClienteCotizacionF" placeholder="" />
+                                                </div>
+                                                <div class="col-md-4">
+                                                    <label>Teléfono Cliente: </label>
+                                                    <input type="number" class="form-control form-control-sm" id="telefonoClienteCotizacionF" placeholder="" />
+                                                </div>
+                                            </div>
+                                            <div class="row mt-2">
+                                                <div class="col-md-4">
+                                                    <label>Correo Cliente: </label>
+                                                    <input type="email" class="form-control form-control-sm" id="correoClienteCotizacionF" placeholder="" />
+                                                </div>
+                                                <div class="col-md-4">
+                                                    <label>Resultado BedMach: </label>
+                                                    <select class="form-control form-control-sm" id="resultadoBedMachF">
+                                                        <option value="">Sin Resultado</option>
+                                                        <option value="Firme">Firme</option>
+                                                        <option value="Medio">Medio</option>
+                                                        <option value="Plush">Plush</option>
+                                                        <option value="Extra Plush">Extra Plush</option>
+                                                    </select>
+                                                </div>
+                                                <div class="col-md-4">
+                                                    <label>Resultado BedMach Cónyuge: </label>
+                                                    <select class="form-control form-control-sm" id="resultadoBedMachConyugeF">
+                                                        <option value="">Sin Resultado</option>
+                                                        <option value="Firme">Firme</option>
+                                                        <option value="Medio">Medio</option>
+                                                        <option value="Plush">Plush</option>
+                                                        <option value="Extra Plush">Extra Plush</option>
+                                                    </select>
+                                                </div>
+                                            </div>
+
+                                            <div class="row mt-2">
+                                                <div class="col-md-4">
+                                                    <label>Fecha Valida: </label>
+                                                    <input type="date" class="form-control form-control-sm" id="fechaValidaCotizacionF" />
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="modal-footer">
+                                            <button type="button" class="btn btn-secondary btn-lg" data-dismiss="modal">Cancelar</button>
+                                            <button type="button" class="btn btn-primary btn-lg" onclick="GenerarCotizacionF()">Guardar Cotización</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-group row mb-1 text-left">
+
+                                <div style="display:none">
+                                    <div class="col-md-2">
+                                        <label> <strong>Articulos en:</strong></label>
+                                    </div>
+                                    <div class="col-md-1">
+                                        @Html.CheckBoxFor(model => Model.ListRadioButton.CheckLine, new { id = "idCheckLineF", @class = "form-check-input", onchange = "CheckLineF()" })
+                                        <label class="form-check-label" for="inlineRadio1">Linea</label>
+                                    </div>
+                                    <div class="col-md-1">
+                                        @Html.CheckBoxFor(model => Model.ListRadioButton.CheckDesc, new { id = "idCheckDescF", @class = "form-check-input", onchange = "CheckDescF()" })
+                                        <label class="form-check-label" for="inlineRadio2">Descontinuados</label>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-1" style="display:none">
+                                    <label for="inlineCheckFilter" class="form-check-label font-weight-bold">Filtrar Artículos</label>
+                                </div>
+                                <div class="col-md-4" style="display:none">
+                                    <input id="inlineCheckFilter" class="form-control form-check-input" type="checkbox" onchange="filterswatchF()" data-toggle="switchbutton" data-onlabel="Si" data-offlabel="No" data-style="mr-1" data-size="xs">
+                                    <input id="articuloen" class="form-control col-sm-5 form-control-sm mb-3" name="articuloen" style="display: none;" />
+                                </div>
+
+                            </div>
+
+                            <br />
+
+
+                            <div class="form-group row text-left" id="filtrosartF">
+                                <label for="ddlArticulo" class="col-form-label col-md-1 font-weight-bold" style="text-align:center;">Artículo</label>
+                                @Html.DropDownListFor(model => Model.ListArticulos, new SelectList(Model.ListArticulos, "code", "name"), "Seleccione artículo", new { id = "ddlArticulo", @class = "form-control col-sm-3 form-control-sm mb-3", @style = "text-align:center;" })
+                                <label for="ddlLinea" class="col-form-label col-md-1 font-weight-bold" style="text-align:center;">Linea</label>
+                                @Html.DropDownListFor(model => Model.ListLinea, new SelectList(Model.ListLinea, "idLine", "NameLine"), "Seleccione Linea", new { id = "ddlLinea", @class = "form-control col-sm-3 form-control-sm mb-3", @style = "text-align:center;" })
+                                <label for="ddlMedida" class="col-form-label col-md-1 font-weight-bold" style="text-align:center;">Medida</label>
+                                @Html.DropDownListFor(model => Model.ListMedida, new SelectList(Model.ListMedida, "code", "name"), "Seleccione Medida", new { id = "ddlMedida", @class = "form-control col-sm-3 form-control-sm mb-3", @style = "text-align:center;" })
+
+                            </div>
+
+                            <div class="row">
+                                <div class="col-sm text-center">
+                                    <input id="modelocodeF" class="form-control col-sm- form-control-sm mb-3" name="modelocodeF" style="display: none;" />
+                                    <label class="font-weight-bold mb-2">Modelo:</label>
+                                    <input class="form-control form-control-sm" list="datalistOptionsF" id="datalistmodelosF" name="datalistmodelosF" type="search" placeholder="Selecciona Modelo" onfocus="this.value=''" onchange="this.blur();">
+                                    <datalist id="datalistOptionsF">
+                                        @foreach (var item in Model.ListModelo)
+                                        {
+                                            if (item.clavecorta == "N")
+                                            {
+                                                <option style="color:red" data-code="D @item.code" value="@item.name" name="Descontinuado"> Descontinuado</option>
+                                            }
+                                            else
+                                            {
+                                                <option style="color:green" data-code="L @item.code" value="@item.name" name="Linea"> Linea</option>
+                                            }
+                                        }
+                                    </datalist>
+                                </div>
+                                <div class="col-sm text-center">
+                                    <label class="font-weight-bold mb-2">Cantidad Tienda:</label>
+                                    <div class="row">
+                                        <div class="col-sm">
+                                            @Html.TextBoxFor(model => Model.CantidadTienda, new { id = "ctbiendaF", @class = "form-control  form-control-sm  ", placeholder = "0", type = "number", pattern = "[0-9]", min = "0" })
+                                        </div>
+                                        <div class="col-sm">
+                                            @Html.TextBoxFor(model => Model.CantidadTiendaDisp, new { id = "ctienda1F", @class = "form-control  form-control-sm  ", @disabled = "disabled" })
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-sm text-center">
+                                    <label class="font-weight-bold mb-2">Cantidad Bodega:</label>
+                                    <div class="row">
+                                        <div class="col-sm">
+                                            @Html.TextBoxFor(model => Model.CantidadBodega, new { id = "ctbodegaF", @class = "form-control form-control-sm ", placeholder = "0", type = "number", pattern = "[0-9]", min = "0" })
+                                        </div>
+                                        <div class="col-sm">
+                                            @Html.TextBoxFor(model => Model.CantidadBodegaDisp, new { id = "cbodega1F", @class = "form-control form-control-sm ", @disabled = "disabled" })
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-sm text-center" id="seccionPromo2x1F" style="display:none">
+                                    <label class="font-weight-bold mb-2">Seleciona artículo promoción 2 X 1:</label>
+                                    @Html.DropDownListFor(model => Model.DosPorUno, new SelectList(Model.DosPorUno, "ItemCode", "ItemName"), "Seleccione artículo", new { id = "ddlDosPorUnoF", onchange = "", @class = "form-control form-control-sm", style = "text-align:center" })
+                                </div>
+                            </div>
+
+                            <div class="form-check form-check-inline col-md-12" style="display:none">
+                                <label class="font-weight-bold mb-2">Promoción 2 x 1</label>
+                                <select style="text-align:center;border-width:unset;border-color:aqua" onchange="Btn_SelectedTypePromotionF()" class="font-weight-bold form-control select-item form-control-sm center mb-3" id="idTypePromotion">
+                                    @foreach (var item in Model.TipoPromocion)
+                                    {
+                                        <option value="@item.Code">@item.Name</option>
+                                    }
+                                </select>
+                            </div>
+
+
+                            @*<div class="form-group row text-left">*@
+                            @*<label for="modelo" class="col-form-label col-sm-1 font-weight-bold">Modelo</label>
+        <input class="form-control col-sm-2" list="datalistOptionsF" id="datalistmodelosF" name="datalistmodelosF" type="search" placeholder="Selecciona Modelo" onfocus="this.value=''" onchange="this.blur();">
+        <datalist id="datalistOptionsF">
+            @foreach (var item in Model.ListModelo)
+            {
+                if (item.clavecorta == "N")
+                {
+                    <option style="color:red" data-code="D @item.code" value="@item.name" name="Descontinuado"> Descontinuado</option>
+                }
+                else
+                {
+                    <option style="color:green" data-code="L @item.code" value="@item.name" name="Linea"> Linea</option>
+                }
+            }
+        </datalist>*@
+
+
+
+                            @*<label for="ctienda" class="col-form-label col-sm-2 font-weight-bold " style="text-align:center;">Tienda</label>
+        @Html.TextBoxFor(model => Model.CantidadTienda, new { id = "ctbiendaF", @class = "form-control col-sm-1 form-control-sm mb-2 form-control-sm mb-3", placeholder = "0", type = "number", pattern = "[0-9]", min = "0" })
+        @Html.TextBoxFor(model => Model.CantidadTiendaDisp, new { id = "ctienda1F", @class = "form-control col-sm-1 form-control-sm mb-2 form-control-sm mb-3", @disabled = "disabled" })
+
+        <label for="cbodega" class="col-form-label col-sm-2 font-weight-bold" style="text-align:center;">Cantidad Bodega</label>
+        @Html.TextBoxFor(model => Model.CantidadBodega, new { id = "ctbodegaF", @class = "form-control col-sm-1 form-control-sm mb-2", placeholder = "0", type = "number", pattern = "[0-9]", min = "0" })
+        @Html.TextBoxFor(model => Model.CantidadBodegaDisp, new { id = "cbodega1F", @class = "form-control col-sm-1 form-control-sm mb-2 mr-4", @disabled = "disabled" })*@
+
+                            @*@if (ViewBag.Customer == "C2021")
+        {
+            <label for="calmacen" class="col-form-label col-sm-1 font-weight-bold" style="text-align:left;">Cantidad Almacen</label>
+            @Html.TextBoxFor(model => Model.CantidadAlmacen, new { id = "calmacen", @class = "form-control col-sm-1 form-control-sm mb-2", placeholder = "0", type = "number", pattern = "[0-9]", min = "0" })
+            @Html.TextBoxFor(model => Model.CantidadAlmacenDisp, new { id = "calmacen1", @class = "form-control col-sm-1 form-control-sm mb-2", @disabled = "disabled" })
+        }
+        else
+        {
+
+        }*@
+                            @*</div>*@
+
+                            <div class="row mt-4">
+                                <div class="col text-center">
+                                    <label class="font-weight-bold mb-2">Juego:</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                                    @Html.CheckBoxFor(model => Model.ListRadioButton.CheckJuego, new { id = "juego", onchange = "CheckJuegoF()", @class = "form-check-input" })
+                                    @Html.TextBoxFor(model => Model.DescriptionJuego, new { id = "cbDescriptioJuego", @class = "form-control col-sm-12 form-control-sm mb-3", @type = "text", @disabled = "disabled" })
+                                </div>
+                                <div class="col text-center">
+                                    <label class="font-weight-bold mb-2">Lista de Precios:</label>
+                                    @Html.DropDownListFor(model => Model.ListOfPrice, new SelectList(Model.ListOfPrice, "ListID", "ListName"), new { id = "ddlPriceF", onchange = "OnchangeListPriceF()", @class = "form-control form-control-sm mb-3" })
+                                </div>
+                                <div class="col text-center">
+                                    <label class="font-weight-bold mb-2">Descuento: </label>
+                                    <div class="row">
+                                        <div class="col-sm">
+                                            @Html.TextBoxFor(model => Model.Descuento, new { id = "tbDescuento", @class = "form-control text-center form-control-sm", placeholder = "Porcentaje %", type = "number" })
+                                            @Html.TextBoxFor(model => Model.Subtotal, new { id = "tbSubtotal", @class = "form-control form-control-sm", hidden = "hidden" })
+                                            @Html.TextBoxFor(model => Model.DescuentoPorc, new { id = "tbDescuentoPorc", @class = "form-control form-control-sm", hidden = "hidden" })
+                                        </div>
+                                        <div class="col-sm">
+                                            <input type="number" class="form-control form-control-sm mb-3" id="cantidadDescuentoF" placeholder="Cantidad $" />
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="row text-center  mt-2">
+                                <div class="col-sm">
+                                    <label class="font-weight-bold mb-2">Precio Unitario:</label>
+                                    @Html.TextBoxFor(model => Model.PrecioUnitario, new { id = "tbpunitario", @class = "form-control form-control-sm mb-3", @disabled = "disabled" })
+                                </div>
+                                <div class="col-sm">
+                                    <label class="font-weight-bold mb-2">IVA:</label>
+                                    @Html.TextBoxFor(model => Model.IVA, new { id = "cbIva", @class = "form-control form-control-sm mb-3", @disabled = "disabled" })
+                                </div>
+                                <div class="col-sm">
+                                    <label class="font-weight-bold mb-2">Total:</label>
+                                    @Html.TextBoxFor(model => Model.Total, new { id = "tbTotal", @class = "form-control form-control-sm mb-3", @disabled = "disabled" })
+                                </div>
+
+                                @*PROMOCIÓN DE ALMOHADAS*@
+                                <div class="col-sm" style="display:none">
+                                    <label class="font-weight-bold">100% de descuento <br> <br />ALMOHADA IND RELIEF</label>
+                                    <div class="row text-center mt-2">
+                                        <div class="col-sm" style="display: block">
+                                            <input type="checkbox" name="descuentoTotalF" id="descuentoTotalF" />
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+
+
+                            <br />
+                            <br />
+
+                @*<div class="form-group row">*@
+                                @*<span class="float-center font-weight-bold col-sm-1">
+                Juego
+                <div class="form-check form-check-inline">
+                    @Html.CheckBoxFor(model => Model.ListRadioButton.CheckJuego, new { id = "juego", onchange = "CheckJuegoF()", @class = "form-check-input" })
+                    <label class="form-check-label" for="juego"></label>
+                </div>
+            </span>
+
+            <span class="float-right font-small-9 col-sm-2 ">
+
+                @Html.TextBoxFor(model => Model.DescriptionJuego, new { id = "cbDescriptioJuego", @class = "form-control col-sm-12 form-control-sm mb-3", @type = "text", @disabled = "disabled" })
+            </span>*@
+                                @*<label for="ddlPriceF" class="col-form-label col-sm-2 font-weight-bold" style="text-align:center;">Lista de Precios</label>
+            @Html.DropDownListFor(model => Model.ListOfPrice, new SelectList(Model.ListOfPrice, "ListID", "ListName"), new { id = "ddlPriceF", onchange = "OnchangeListPriceF()", @class = "form-control col-sm-2 form-control-sm mb-3" })*@
+
+                                @*<label for="punitario1" class="col-form-label col-md-2 text-center font-weight-bold">Precio Unitario</label>
+
+                                @Html.TextBoxFor(model => Model.PrecioUnitario, new { id = "tbpunitario", @class = "form-control col-md-2 form-control-sm mb-3", @disabled = "disabled" })*@
+
+                            @*</div>*@
+
+                            @*<div class="form-group row text-left">
+                                <label for="iva1" class="col-form-label col-md-1 font-weight-bold">IVA</label>*@
+                                @*@Html.TextBoxFor(model => Model.IVA, new { id = "cbIva", @class = "form-control col-md-1 form-control-sm mb-3" })*@
+                                @*<label for="descuento1" class="col-form-label col-md-2 font-weight-bold" style="text-align:center;" id="labelDescuentoF">% Aplicar Descuento</label>
+
+            @Html.TextBoxFor(model => Model.Descuento, new { id = "tbDescuento", @class = "form-control col-md-1 text-center form-control-sm mb-3", placeholder = "Porcentaje %", type = "number" })
+            @Html.TextBoxFor(model => Model.Subtotal, new { id = "tbSubtotal", @class = "form-control col-md-4 form-control-sm mb-3", hidden = "hidden" })
+            @Html.TextBoxFor(model => Model.DescuentoPorc, new { id = "tbDescuentoPorc", @class = "form-control col-md-4 form-control-sm mb-3", hidden = "hidden" })
+
+            <input type="number" class="form-control col-md-1 form-control-sm mb-3" id="cantidadDescuentoF" placeholder="Cantidad $" />*@
+
+                                @*<div class="col-md-1" style="display:none">
+                <button type="submit" onclick="SolicitarDescuentoF()" class="btn btn-info">Solicitar</button>
+            </div>*@
+                                @*<label for="total1" class="col-form-label col-md-1 text-center font-weight-bold">Total</label>
+
+                                @Html.TextBoxFor(model => Model.Total, new { id = "tbTotal", @class = "form-control col-md-1 form-control-sm mb-3", @disabled = "disabled" })
+
+
+                                <div class="col-md-2 text-center" style="display:none">
+                                    <label class="font-weight-bold">100% de descuento <br> ALMOHADA IND HUGGABLE <br />ALMOHADA IND RELIEF</label>
+                                </div>
+
+                                <div class="col-md-1" style="display:none">
+                                    <input type="checkbox" name="descuentoTotalF" id="descuentoTotalF" />
+                                </div>
+                            </div>*@
+
+                            <br />
+                            <div class="form-group row">
+                                <div class="col-md-6 text-center">
+                                    <button type="submit" onclick="CleanPriceF(true,true)" class="btn btn-danger">
+                                        <i class="fa fa-trash" aria-hidden="true"></i>
+                                        Limpiar
+                                    </button>
+
+                                </div>
+                                <div class="col-md-6 text-center">
+                                    <button id="btnCapturar" onclick="CapturarF()" type="submit" class="btn btn-info">
+                                        <i class="fa fa-plus" aria-hidden="true"></i>
+                                        Agregar
+                                    </button>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="card">
+                        <div class="card-header" style="padding: 0.25rem 0.25rem !important;">
+                            <span class="float-center">
+                                <strong>Artículos capturados</strong>
+                            </span>
+                        </div>
+                        <div id="tbBodyInF" class="card-body table table-hover table-responsive table-responsive-sm tableFixHead" style="padding: 0.25rem 0.25rem !important;">
+                            <table id="tbBody" class="table table-hover table-bordered table table-sm">
+                                <thead style="vertical-align: middle !important;" class="table-info mt-0 mb-1">
+                                    <tr>
+                                        <th scope="col">Modelo</th>
+                                        <th hidden="hidden" scope="col">#</th>
+                                        <th scope="col">Juego</th>
+                                        <th scope="col">Cantidad</th>
+                                        <th scope="col">Cantidad Tienda</th>
+                                        <th scope="col">Cantidad Bodega</th>
+                                        @if (ViewBag.Customer == "C2021")
+                                        {
+                                            <th scope="col">Cantidad Almacen</th>
+                                        }
+                                        else
+                                        {
+                                            <th hidden="hidden" scope="col">Cantidad Almacen</th>
+                                        }
+
+                                        <th scope="col">Lista</th>
+                                        <th scope="col">Precio Unitario</th>
+                                        <th scope="col">Descuento</th>
+                                        <th scope="col">Subtotal</th>
+                                        <th scope="col">IVA</th>
+                                        <th scope="col">Total</th>
+                                        <th hidden="hidden" scope="col">Itemcode</th>
+                                        <th scope="col">Opcion</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="">
+                                </tbody>
+                            </table>
+
+                        </div>
+                        <div class="card-footer" style="padding: 0.0rem 1.25rem !important;" id="piePaaginaArticulosF">
+                            <div class="row">
+                                <label for="tventa" class="col-form-label col-md-1 font-weight-bold">Total Venta</label>
+                                <input class="form-control col-md-1 form-control-sm mb-0 font-weight-bold" type="text" placeholder="$0" id="tventa" disabled>
+                                <label for="pventa" class="col-form-label col-md-1 text-center font-weight-bold">Pagado</label>
+                                <input class="form-control col-md-1 form-control-sm mb-0 font-weight-bold" type="text" placeholder="$0" id="pventa" disabled>
+                                <label for="cventa" class="col-form-label col-md-1 text-center font-weight-bold">Cambio</label>
+                                <input class="form-control col-md-1 form-control-sm mb-0 font-weight-bold" type="text" id="cventa" placeholder="$0" disabled>
+                                <label for="dventa" class="col-form-label col-md-1 font-weight-bold">Desc</label>
+                                <input class="form-control col-md-1 form-control-sm mb-0 font-weight-bold" type="text" placeholder="$0" id="dventa" disabled>
+                                <label for="sventa" class="col-form-label col-md-1 text-center font-weight-bold">Saldo</label>
+                                <input class="form-control col-sm-1 form-control-sm mb-0 font-weight-bold" type="text" placeholder="$0" id="sventa" disabled>
+                                <button type="button" id="btnTabAtrasClientesF" class="btn btn-primary  col-md-1 text-center">
+                                    <i class="fa fa-arrow-left" aria-hidden="true"></i>
+                                    Regresar
+                                </button>
+                                <button type="button" id="btnTabSiguientePagosF" class="btn btn-primary col-md-1 text-center">
+                                    Continuar
+                                    <i class="fa fa-arrow-right" aria-hidden="true"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-md-6 mb-2 d-flex justify-content-center">
+                                    <a href="/VentasFranquicias" class="btn btn-secondary btn-lg" id="CancelarCotizacionF" style="display:none">Cancelar</a>
+                                </div>
+                                <div class="col-md-6 mb-2  d-flex justify-content-center">
+                                    <button type="button" class="btn btn-primary btn-lg text-lg-center" data-toggle="modal" data-target="#exampleModalF" id="ModalCotizacionF" style="display:none">
+                                        Generar Cotización
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="tab-pane" id="pagos-tab">
+            <div class="card">
+                <div class="card-header" style="padding: 0.25rem 0.25rem !important;">
+                    <span class="float-center">
+                        <strong> Formas de Pago</strong>
+                    </span>
+
+                </div>
+                <div class="card-body">
+
+                    <form class="form-control-range">
+                        <div class="form-group row p-0 m-0">
+                            <label for="" class="col-form-label col-md-2 p-2 font-weight-bold">Forma de Pago:</label>
+                            <select class="form-control col-md-2 form-control-sm mb-3" id="formapago" onchange="FormaPagoCF()">
+                                <option value="1">Efectivo</option>
+                                <option value="4">American Express</option>
+                                <option value="2">Terminal Banamex</option>
+                                <option value="3">Terminal Bancomer</option>
+                                <option value="5">Terminal PROSA</option>
+                                <option value="6">Terminal Santander</option>
+                                <option value="13">Terminal Mercado Pago</option>
+                                <option value="7">Deposito / Cheque</option>
+                                <option value="8">Transferencia Electronica</option>
+                                <option value="9">Monedero Payback</option>
+                                <option value="10">Compensación</option>
+
+                                @*<option value="11">Nota de crédito</option>*@
+                                <option value="11">N/A</option>
+                                <option value="12">Otros</option>
+                            </select>
+
+                            <label for="tarjeta" id="lbtarjeta" class="col-form-label text-center p-2 col-md-2 font-weight-bold" style="display:none;">Tipo de tarjeta:</label>
+                            <select class="form-control col-md-2 form-control-sm mb-3" id="seltarjeta" style="display:none;">
+                                <option value="">Seleccione tipo de tarjeta..</option>
+                                <option value="Credito">Credito</option>
+                                <option value="Debito">Debito</option>
+                            </select>
+
+                            <label for="terminatarjeta" id="lbtermi" class="col-form-label col-md-2 text-center font-weight-bold" style="display:none;">Terminación tarjeta:</label>
+                            <input class="form-control col-md-1 form-control-sm mb-3" maxlength="4" placeholder="4 ultimos digitos" id="selterminatarjeta" style="display:none;">
+
+                            <label for="msi" id="lbmsi" class="col-form-label col-md-2 text-center font-weight-bold" style="display:none;">Meses sin Intereses:</label>
+                            <input class="form-control col-md-1 form-control-sm mb-3" type="text" placeholder="0" id="selmsi" style="display:none;">
+
+                            <label for="montop" class="col-form-label col-md-2 text-center font-weight-bold" style="text-align:center;">Saldo pendiente:</label>
+                            <input class="form-control col-md-1 form-control-sm mb-3" type="text" placeholder="" id="montop" style="display:block;" onKeypress="if (event.keyCode < 45 || event.keyCode > 57) event.returnValue = false;" disabled>
+
+                            <label for="pagoRecibido" class="col-form-label col-md-2 text-center font-weight-bold" style="text-align:center;">Pago Recibido:</label>
+                            <input class="form-control col-md-1 form-control-sm mb-3" type="text" placeholder="" id="pagoRecibido" style="display:block;" onKeypress="if (event.keyCode < 45 || event.keyCode > 57) event.returnValue = false;">
+
+
+                            <label id="lbmontoPB" for="montoPB" class="col-form-label col-md-2 form-control-sm mb-3 font-weight-bold" style="text-align:center;display:none;">Monto Payback</label>
+                            <input class="form-control col-md-1 form-control-sm mb-3" type="text" placeholder="0" id="montoPB" readonly="readonly" style="display:none;">
+
+                            <div class="col-md-2 text-center">
+                                <button id="adicionar1" onclick="CapPagoF()" type="button" class="btn btn-primary btn-sm">
+                                    <i class="fa fa-usd" aria-hidden="true"></i>
+                                    Agregar Pago
+                                </button>
+                            </div>
+                        </div>
+                        <div class="table-responsive" id="tbBodyPago" style="padding: 0.25rem 0.25rem !important;">
+                            <table id="tblCPagosEnc" class="table table-hover  table-bordered table table-sm" height="50%">
+                                <thead class="table-info">
+                                    <tr>
+                                        <th scope="col">Forma de pago</th>
+                                        <th scope="col">Importe</th>
+                                        <th scope="col">Cuenta</th>
+                                        <th scope="col">Tipo tarjeta</th>
+                                        <th scope="col">Msi</th>
+                                        <th scope="col">Opcion</th>
+                                        <th hidden="hidden" scope="col">#</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                </tbody>
+                            </table>
+                        </div>
+                    </form>
+
+
+                </div>
+                <div class="card-footer">
+                    <form>
+
+                        <br />
+                        <div class="form-group row no-gutters form-inline mb-2">
+                            @Html.TextBox("Name", (object)ViewBag.Idstore, new { id = "idstore", @class = "form-control col-md-2 form-control-sm mb-3", hidden = "hidden" })
+                            @Html.TextBox("Name", (object)ViewBag.Idusuario, new { id = "Idusuario", @class = "form-control col-md-2 form-control-sm mb-3", hidden = "hidden" })
+                            @Html.TextBox("Name", (object)ViewBag.WhsID, new { id = "WhsID", @class = "form-control col-md-2 form-control-sm mb-3", hidden = "hidden" })
+                            @Html.TextBox("Name", (object)ViewBag.Customer, new { id = "Customer", @class = "form-control col-md-2 form-control-sm mb-3", hidden = "hidden" })
+
+                            <label for="checkventa" class="col-form-label text-center font-weight-bold" style="display:none"> Modo de venta &nbsp</label>
+                            <div class="form-check form-check-inline" style="display:none">
+                                <input class="form-check-input" type="radio" name="optionRequiredTipoVenta" id="inlineRadioVenta" value="PUE" required disabled>
+                                <label class="form-check-label font-weight-bold" for="inlineRadioTipoVenta">Venta de contado</label>
+                            </div>
+                            <div class="form-check form-check-inline" style="display:none">
+                                <input class="form-check-input" type="radio" name="optionRequiredTipoVenta" id="inlineRadioApartado" value="PPD" required disabled>
+                                <label class="form-check-label font-weight-bold" for="inlineRadioTipoVenta">Apartado 45 días</label>
+                            </div>
+                            <div class="form-check col-md-2">
+                                <input class="form-check-input" type="radio" name="entrega" value="Si" id="entregainmediata">
+                                <label for="entregainmediata" class="col-form-label  text-center font-weight-bold">Entrega Inmediata</label>
+                            </div>
+                            <div class="form-check col-md-1">
+                                <input class="form-check-input" type="radio" name="entrega" value="ClienteAvisa" id="clienteAvisaF">
+                                <label for="clienteAvisaF" class="col-form-label  text-center font-weight-bold">Cliente Avisa</label>
+                            </div>
+
+                            @*<div class="col-md-1"></div>
+            <input type="button" id="btnClonarVenta" class="btn btn-primary" value="Copiar Venta" />*@
+                        </div>
+
+
+                        <div class="row">
+                            <div class="col-md-3">
+                                <label for="fechat" class="font-weight-bold">Fecha de Entrega</label>
+                                <input class="form-control" type="date" placeholder="" id="fechat">
+                            </div>
+
+                            <div class="col-md-3">
+                                <label for="comomed" class="font-weight-bold">Como se entero de nosotros</label>
+                                <select class="form-control" id="comomed">
+                                    <option value="1">Pasé por aquí</option>
+                                    <option value="2">Ya soy Cliente</option>
+                                    <option value="3">Recomendación</option>
+                                    <option value="4">Televisión</option>
+                                    <option value="5">Radio</option>
+                                    <option value="6">Periodico</option>
+                                    <option value="7">Volantes</option>
+                                    <option value="8">Internet</option>
+                                    <option value="9">Perifoneo</option>
+                                    <option value="10">Otro</option>
+                                </select>
+                            </div>
+                            <div class="col-md-3">
+                                <label class="font-weight-bold">Folio Web DormiSur</label>
+                                <input class="form-control"  type="text" id="folioWebDormiSurF" name="folioWebDormiSurF" pattern=".{0,9}" maxlength="9">
+                            </div>
+
+                        </div>
+                        <br />
+                        <div class="row">
+                            <div class="col-md-6">
+                                <label for="comentarios" class="font-weight-bold">Comentarios:</label>
+
+                                <textarea class="form-control" id="comentarios" rows="1" placeholder="Comentarios" maxlength="250"></textarea>
+                            </div>
+                        </div>
+                        <br />
+                        <div class="form-group row no-gutters ">
+                            <button type="button" id="btnTabAtrasArticulo" class="btn btn-primary col-md-1 text-center">
+                                <i class="fa fa-arrow-left" aria-hidden="true"></i>
+                                Regresar
+                            </button>
+                            <div class="col-md-2"></div>
+                            <button type="button" onclick="LoadpreviewerF()" class="btn btn-success col-md-4 block-page block-sidebar" id="ConfirmaPedido">
+                                <i class="fa fa-shopping-cart" aria-hidden="true"></i>
+                                Procesar Venta
+                            </button>
+                            <div class="col-md-1"></div>
+                            <button type="submit" class="btn btn-danger col-md-4">
+                                <i class="fa fa-ban" aria-hidden="true"></i>
+                                Cancelar Venta
+                            </button>
+                        </div>
+
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="MdlInfoDesc" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content text-center">
+                <div class="modal-header">
+                    <h5 class="modal-title text-center" id="exampleModalLabel">Informacion de descuento a solicitar</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="form-group row">
+                            <div class="col-md-4"></div>
+                            <div class="col-md-4">
+                                <label for="recipient-name" class="col-form-label">Cantidad solicitada:</label>
+                                <input type="text" class="form-control text-center" id="recipient-name">
+                            </div>
+                            <div class="col-md-4"></div>
+                        </div>
+
+                    </form>
+                </div>
+                <div class="modal-footer btn-group row">
+                    <div class="col-md-1"></div>
+                    <button type="button" class="btn btn-info btn-sm">Enviar</button>
+
+
+                    <button type="button" class="btn btn-danger  btn-sm" data-dismiss="modal">Cancelar</button>
+                    <div class="col-md-1"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="modalClonVenta" tabindex="-2" role="dialog" aria-labelledby="modalClonVentaLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel">Copiar Venta</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div>
+                    <div class="modal-body">
+                        <div>
+                            <form>
+                                <div class="form-group">
+                                    <label for="recipient-name" class="col-form-label">Folio:</label>
+                                    <input type="text" class="form-control" id="ClFolio">
+                                </div>
+                                <div class="form-group">
+                                    <label for="message-text" class="col-form-label">Fecha:</label>
+                                    <input type="date" class="form-control" id="ClFecha">
+                                </div>
+                                <div class="form-group">
+                                    <input type="button" class="btn btn-success btn-lg btn-block mt-3" id="btnbusquedaFolioClon" value="Buscar" />
+                                </div>
+                            </form>
+                        </div>
+
+                        <div class="card mt-2">
+                            <div class="card-header">
+                                <span class="float-center">
+                                    <strong>Folio Encontrado</strong>
+                                </span>
+                            </div>
+                            <div class="card-body">
+                                <table id="tblFoliosEncontradosC" class="table table-sm">
+                                    <thead>
+                                        <tr>
+                                            <th scope="auto">
+                                                ID
+                                            </th>
+                                            <th scope="auto">
+                                                Folio
+                                            </th>
+                                        </tr>
+                                    </thead>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Cancelar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+
+
+
+
+@Html.Partial("../ViewPartial/VentasFranquicias/_PartialClientes")
+@Html.Partial("../ViewPartial/VentasFranquicias/_PartialPayBack")
+
+@section scripts{
+    <script src="~/Scripts/chose/chosen.jquery.js"></script>
+    <script src="~/Scripts/chose/chosen.jquery.min.js"></script>
+    <script src="~/Scripts/chose/"></script>
+    <script src="~/Scripts/chose/chosen.proto.min.js"></script>
+
+    <script>
+
+        const input = document.getElementById('folioWebDormiSurF');
+        input.addEventListener('input', () => {
+            input.value = input.value.replace(/\D/g, ''); // Elimina cualquier carácter que no sea número
+        });
+
+
+/*oiginal*/
+        $("#ddlArticulo").change(function () {
+            var Tienda1 = $("#ddlArticulo option:selected").val();
+            if (Tienda1 == "" || Tienda1=="0") {
+                CleanPriceF(true, true);
+            }
+            else {
+                $.ajax({
+                    type: "POST",
+                    url: '/Ventas/GetSelectedLinea',
+                    data: "{ 'code': '" + Tienda1 + "'}",
+                    contentType: "application/json; charset=utf-8",
+                    dataType: "json",
+                    success: function (result) {
+                        var idStore = '';
+                        if (result != null) {
+
+                            var lsLinea = JSON.parse(result);
+                            $("#ddlLinea")
+                                .empty()
+                                .append($("<option></option>")
+                                    .val("0")
+                                    .html(":.Seleccione.:"));
+                            $.each(lsLinea, function (key, value) {
+                                var option = $(document.createElement('option'));
+                                option.html(value.name);
+                                option.val(value.code);
+                                $("#ddlLinea")
+                                    .append(option);
+                            });
+
+
+                        }
+                        return false;
+                    },
+                    error: function (xhr) {
+                        //debugger;
+                        console.log(xhr.responseText);
+                        alert("Error has occurred..");
+                    }
+                });
+        }
+                });
+        $("#ddlLinea").change(function () {
+            var ddlArticulo = $("#ddlArticulo option:selected").val();
+            var ddlLinea = $("#ddlLinea option:selected").val();
+            var obj = { code: ddlArticulo, name: ddlLinea };
+            var Json = JSON.stringify(obj);
+            $.ajax({
+                type: "POST",
+                url: '/Ventas/GetSelectedMedida',
+                data: "{ 'code': '" + Json + "'}",
+                contentType: "application/json; charset=utf-8",
+                dataType: "json",
+                success: function (result) {
+                    var idStore = '';
+                    if (result != null) {
+
+                        var lsLinea = JSON.parse(result);
+                        $("#ddlMedida")
+                            .empty()
+                            .append($("<option></option>")
+                                .val("0")
+                                .html(":.Seleccione.:"));
+                        $.each(lsLinea, function (key, value) {
+                            var option = $(document.createElement('option'));
+                            option.html(value.name);
+                            option.val(value.code);
+                            $("#ddlMedida")
+                                .append(option);
+                        });
+
+
+                    }
+                    else { alert("No existen Modelos para esta Medida"); }
+                    return false;
+                },
+                error: function (xhr) {
+                    //debugger;
+                    console.log(xhr.responseText);
+                    alert("Error has occurred..");
+                }
+            });
+        });
+        $("#ddlMedida").change(function () {
+            var ddlArticulo = $("#ddlArticulo option:selected").val();
+            var ddlMedida = $("#ddlMedida option:selected").val();
+            var ddlLinea = $("#ddlLinea option:selected").val();
+            $.ajax({
+                type: "POST",
+                url: '/Ventas/GetSelectedModels',
+                data: "{'articulo': '" + ddlArticulo +"', 'modelo': '" + ddlLinea + "', 'medida': '" + ddlMedida + "'}",
+                contentType: "application/json; charset=utf-8",
+                dataType: "json",
+                success: function (result) {
+                    console.log("result")
+                    console.log(result)
+                    if (result != null) {
+                        var lsLinea = JSON.parse(result);
+                        console.log("lsLinea");
+                        console.log(lsLinea);
+                        $("#datalistOptionsF")
+                            .empty();
+                        addToDataList(lsLinea);
+                    }
+                    else { alert("No existe datos"); }
+                },
+                error: function (xhr) {
+                    console.log(xhr.responseText);
+                    alert("Error has occurred..");
+                }
+            });
+        });
+        //Obtener datos de datalist
+        // create and populate datalist
+        function addToDataList(data) {
+            data.forEach(elem => {
+                option = document.createElement("option");
+                option.value = elem.name;
+                option.setAttribute("data-code", elem.code);
+                datalistOptionsF.append(option);
+            });
+        }
+        function GetJsonArtculo() {
+            var Articulo = @Html.Raw(Json.Encode(Model.ListArticulos));
+            return Articulo;
+        }
+        function GetJsonPrice() {
+            var Articulo = @Html.Raw(Json.Encode(Model.ListOfPrice));
+            return Articulo;
+        }
+         function GetJsonTipoPromo() {
+    var TipoPromo = @Html.Raw(Json.Encode(Model.TipoPromocion));
+     return TipoPromo;
+}
+ function GetJsonPromo() {
+    var Promo = @Html.Raw(Json.Encode(Model.DosPorUno));
+     return Promo;
+}
+
+        //$(document).ready(function () {
+        //    $(".chosen").chosen({
+        //        disable_search_threshold: 10,
+        //        no_results_text: "Oops, nothing found!",
+        //        width: "95%"
+        //    });
+        //});
+
+
+    </script>
+
+}

@@ -1,0 +1,20 @@
+2025-03-21 16:36:17 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-03-21 16:36:17 1
+2025-03-21 16:36:17 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-03-21 16:36:17 UserID=1Se Generan los listados de Menus
+2025-03-21 16:36:23 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-03-21 16:36:23 UserID=1Se Generan los listados de Menus
+2025-03-21 16:37:11 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-03-21 16:37:11 UserID=1Se Generan los listados de Menus
+2025-03-21 16:37:11 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-03-21 16:37:11 UserID=1Se Generan los listados de Menus
+2025-03-21 16:38:56 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-03-21 16:38:56 UserID=1Se Generan los listados de Menus
+2025-03-21 16:38:57 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-03-21 16:38:57 UserID=1Se Generan los listados de Menus
+2025-03-21 16:40:23 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-03-21 16:40:23 UserID=1Se Generan los listados de Menus
+2025-03-21 16:40:24 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-03-21 16:40:24 UserID=1Se Generan los listados de Menus
+2025-03-21 16:40:25 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-03-21 16:40:25 UserID=1Se Generan los listados de Menus

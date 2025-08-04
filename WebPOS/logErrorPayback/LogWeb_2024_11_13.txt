@@ -1,0 +1,54 @@
+2024-11-13 14:28:46 Entra Login-Login: no es vacio user
+2024-11-13 14:28:47 Entra Login-Login: no es null var Users = GetLogin(user);
+2024-11-13 14:28:47 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2024-11-13 14:28:47 1
+2024-11-13 14:28:47 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-11-13 14:28:47 UserID=1Se Generan los listados de Menus
+2024-11-13 14:28:53 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-11-13 14:28:53 UserID=1Se Generan los listados de Menus
+2024-11-13 14:29:44 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-11-13 14:29:44 UserID=1Se Generan los listados de Menus
+2024-11-13 14:29:45 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-11-13 14:29:45 UserID=1Se Generan los listados de Menus
+2024-11-13 14:29:45 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-11-13 14:29:45 UserID=1Se Generan los listados de Menus
+2024-11-13 14:29:59 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-11-13 14:29:59 UserID=1Se Generan los listados de Menus
+2024-11-13 14:30:22 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-11-13 14:30:22 UserID=1Se Generan los listados de Menus
+2024-11-13 14:30:22 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-11-13 14:30:22 UserID=1Se Generan los listados de Menus
+2024-11-13 14:30:38 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-11-13 14:30:38 UserID=1Se Generan los listados de Menus
+2024-11-13 14:31:00 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-11-13 14:31:00 UserID=1Se Generan los listados de Menus
+2024-11-13 14:31:00 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-11-13 14:31:00 UserID=1Se Generan los listados de Menus
+2024-11-13 14:31:06 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-11-13 14:31:06 UserID=1Se Generan los listados de Menus
+2024-11-13 14:31:17 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-11-13 14:31:17 UserID=1Se Generan los listados de Menus
+2024-11-13 14:31:40 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-11-13 14:31:40 UserID=1Se Generan los listados de Menus
+2024-11-13 14:31:41 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-11-13 14:31:41 UserID=1Se Generan los listados de Menus
+2024-11-13 14:31:42 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-11-13 14:31:42 UserID=1Se Generan los listados de Menus
+2024-11-13 14:32:08 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-11-13 14:32:08 UserID=1Se Generan los listados de Menus
+2024-11-13 14:32:10 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-11-13 14:32:10 UserID=1Se Generan los listados de Menus
+2024-11-13 14:32:12 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-11-13 14:32:12 UserID=1Se Generan los listados de Menus
+2024-11-13 14:32:14 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-11-13 14:32:14 UserID=1Se Generan los listados de Menus
+2024-11-13 14:32:15 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-11-13 14:32:15 UserID=1Se Generan los listados de Menus
+2024-11-13 14:32:47 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-11-13 14:32:47 UserID=1Se Generan los listados de Menus
+2024-11-13 14:32:48 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-11-13 14:32:48 UserID=1Se Generan los listados de Menus
+2024-11-13 14:32:53 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-11-13 14:32:53 UserID=1Se Generan los listados de Menus
+2024-11-13 14:32:53 Crear venta nueva tienda: 5
+2024-11-13 14:33:43 Inicia Creación de Transaccion para insertar venta

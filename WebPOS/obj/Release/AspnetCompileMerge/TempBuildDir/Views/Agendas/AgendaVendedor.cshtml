@@ -1,0 +1,287 @@
+﻿
+@{
+    ViewBag.Title = "Agenda";
+
+}
+<div class="container-fluid">
+
+    <div class="row">
+        <div class="col">
+
+            <div id="carouselExampleControlsNoTouching" class="carousel slide" data-touch="false" data-interval="false" >
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="container-fluid" style="width:98%">
+                            <div class="row">
+                                <div class="col-sm-12 text-center" style="background-color: #266fc8">
+                                    <h3 class="text-white">
+                                        CheckList Verificación Física de la Tienda
+                                    </h3>
+                                </div>
+                            </div>
+                            <br />
+
+                            <div class="row">
+                                <div class="col-sm-12">
+                                    <table class="table table-hover table-bordered" style="background-color:aliceblue">
+                                        <thead>
+                                            <tr class="text-center">
+                                                <th style="width:5%">IMAGEN</th>
+                                                <th style="width:60%">PREGUNTAS</th>
+                                                <th>RESPUESTAS</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody style="font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif">
+                                            <tr>
+                                                <td>
+                                                    <img src="#" alt="Sin Imagen" />
+                                                </td>
+                                                <td>
+                                                    ¿Cuentas con el uniforme puesto?
+                                                    <input type="text" class="form-control" />
+                                                </td>
+                                                <td>
+                                                    <label style="margin-right:10px"><input type="button" class="btn btn-success" name="1" value="SI" /></label>
+                                                    <label style="margin-right:10px"><input type="button" class="btn btn-danger" name="1" value="NO" /></label>
+                                                    <label><input type="button" class="btn btn-warning" name="1" value="N/A" /></label>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    <img src="#" alt="Sin Imagen" />
+                                                </td>
+                                                <td>
+                                                    ¿Hay huecos en tu exhibición?
+                                                    <input type="text" class="form-control" />
+                                                </td>
+                                                <td>
+                                                    <label style="margin-right:10px"><input type="button" class="btn btn-success" name="2" value="SI" /></label>
+                                                    <label style="margin-right:10px"><input type="button" class="btn btn-danger" name="2" value="NO" /></label>
+                                                    <label><input type="button" class="btn btn-warning" name="2" value="N/A" /></label>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    <img src="#" alt="Sin Imagen" />
+                                                </td>
+                                                <td>
+                                                    ¿La marquesina se encuentra en buen estado?
+                                                    <input type="text" class="form-control" />
+                                                </td>
+                                                <td>
+                                                    <label style="margin-right:10px"><input type="button" class="btn btn-success" name="3" value="SI" /></label>
+                                                    <label style="margin-right:10px"><input type="button" class="btn btn-danger" name="3" value="NO" /></label>
+                                                    <label><input type="button" class="btn btn-warning" name="3" value="N/A" /></label>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    <img src="#" alt="Sin Imagen" />
+                                                </td>
+                                                <td>
+                                                    ¿Cuenta con surtido de material de limpieza completo y a tiempo?
+                                                    <input type="text" class="form-control" />
+                                                </td>
+                                                <td>
+                                                    <label style="margin-right:10px"><input type="button" class="btn btn-success" name="4" value="SI" /></label>
+                                                    <label style="margin-right:10px"><input type="button" class="btn btn-danger" name="4" value="NO" /></label>
+                                                    <label><input type="button" class="btn btn-warning" name="4" value="N/A" /></label>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    <img src="#" alt="Sin Imagen" />
+                                                </td>
+                                                <td>
+                                                    ¿Hay lamparas fundidad en la sucursal?
+                                                    <input type="text" class="form-control" />
+                                                </td>
+                                                <td>
+                                                    <label style="margin-right:10px"><input type="button" class="btn btn-success" name="5" value="SI" /></label>
+                                                    <label style="margin-right:10px"><input type="button" class="btn btn-danger" name="5" value="NO" /></label>
+                                                    <label><input type="button" class="btn btn-warning" name="5" value="N/A" /></label>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                            <div class="row" style="">
+                                <div class="col-sm-12 text-center">
+                                    <button class="btn btn-primary" onclick="OcultarChecklistFisica()">Enviar Respuestas</button>
+                                </div>
+                            </div>
+                            <br />
+                            <br />
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="container-fluid" style="width:98%;">
+                            <div class="row">
+                                <div class="col-sm-12 text-center" style="background-color: #266fc8">
+                                    <h3 class="text-white">
+                                        CheckList Verificación Operativa de la Tienda
+                                    </h3>
+                                </div>
+                            </div>
+                            <br />
+
+                            <div class="row">
+                                <div class="col-sm-12">
+                                    <table class="table table-hover table-bordered" style="background-color:aliceblue">
+                                        <thead>
+                                            <tr class="text-center">
+                                                <th style="width:60%">PREGUNTAS</th>
+                                                <th>RESPUESTAS</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody style="font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif">
+                                            <tr>
+                                                <td>¿Terminales bancarias funcionan? </td>
+                                                <td>
+                                                    <label style="margin-right:10px"> SI <input type="radio" name="1" value="SI" /></label>
+                                                    <label> NO <input type="radio" name="1" value="NO" /></label>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>¿Equipo dormicredit funciona? </td>
+                                                <td>
+                                                    <label style="margin-right:10px"> SI <input type="radio" name="2" value="SI" /></label>
+                                                    <label> NO <input type="radio" name="2" value="NO" /></label>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>¿Equipo BedMatch Funciona? </td>
+                                                <td>
+                                                    <label style="margin-right:10px"> SI <input type="radio" name="3" value="SI" /></label>
+                                                    <label> NO <input type="radio" name="3" value="NO" /></label>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                            <hr />
+                            <div class="row" style="">
+                                <div class="col-sm-12 text-center">
+                                    <button class="btn btn-primary" onclick="OcultarChecklistOperativa()">Enviar Respuestas</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="carousel-item">
+                        <div class="container-fluid" style="width:98%">
+                            <div class="row">
+                                <div class="col-sm-12 text-center text-white" style="background-color: #266fc8">
+                                    <h3>Reporte de Ventas</h3>
+                                </div>
+                            </div>
+
+                            <div class="row mt-3">
+                                <div class="col-sm-12 text-center">
+                                    <h3 style=" background-color:forestgreen">
+                                        <span style="color: white; font-size: 20px;">
+                                            <strong>
+                                                ¡En promedio te hacen falta 5 pedidos para llegar a tu cuota semanal!<br />
+                                                ¡Alto en promedio!
+                                            </strong>
+                                        </span>
+                                    </h3>
+                                </div>
+                            </div>
+
+
+                            <div class="col-sm-12 text-center mb-4">
+                                <h3 style="">
+                                    <span style="color: #3598db; font-size: 20px;">
+                                        <strong>
+                                            Cotizaciones Pendientes
+                                        </strong>
+                                    </span>
+                                </h3>
+                            </div>
+
+                            <div class="row">
+                                <div class="col-sm-12">
+                                    <table class="table table-sm table-hover table-bordered text-center" id="tablaIncidencias" style="font-size:15px">
+                                        <thead>
+                                            <tr>
+                                                <th>ID</th>
+                                                <th>Fecha Creación</th>
+                                                <th>Nombre Cliente</th>
+                                                <th>Teléfono</th>
+                                                <th>Acciones</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>1</td>
+                                                <td>17-05-2024</td>
+                                                <td>Juan Carlos Morales</td>
+                                                <td>78-45-11-16-12</td>
+                                                <td style="text-align:center">
+                                                    <button class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal" style="font-size:15px"> Descargar</button>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>2</td>
+                                                <td>17-05-2024</td>
+                                                <td>Pedro Hernandez Torres</td>
+                                                <td>55-44-66-58-74</td>
+                                                <td style="text-align:center">
+                                                    <button class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal"> Descargar</button>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>3</td>
+                                                <td>17-05-2024</td>
+                                                <td>Erick Delgado Mercado</td>
+                                                <td>72-45-56-54-84</td>
+                                                <td style="text-align:center">
+                                                    <button class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal"> Descargar</button>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+
+                            <div class="row mt-3">
+                                <div class="col-sm-6 text-left" style="width: 300px; height: 300px ">
+                                    <canvas id="graficaVentas"></canvas>
+                                </div>
+                                <div class="col-sm-3 text-left" style="width: 300px; height: 300px ">
+                                    <canvas id="graficaVentas2"></canvas>
+                                </div>
+                            </div>
+                            <hr />
+                            <div class="row" style="">
+                                <div class="col-sm-12 text-center">
+                                    <button class="btn btn-primary" onclick="IrVentasPOS()">Continuar con POS</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-target="#carouselExampleControlsNoTouching" data-slide="prev" style="width:20px; background-color:#b3b3b3" id="btnPrevious">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="sr-only">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-target="#carouselExampleControlsNoTouching" data-slide="next" style="width:20px; background-color:#b3b3b3" id="btnNext">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="sr-only">Next</span>
+                </button>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js" integrity="sha512-ZwR1/gSZM3ai6vCdI+LVF1zSq/5HznD3ZSTk7kajkaj4D292NLuduDCO1c/NT8Id+jE58KYLKT7hXnbtryGmMg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+<script src="~/Scripts/jquery-3.6.0.min.js"></script>
+<script src="~/Scripts/POS/Agendas/Agendas.js"></script>

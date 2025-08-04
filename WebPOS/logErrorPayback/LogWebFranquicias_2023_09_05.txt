@@ -1,0 +1,4 @@
+2023-09-05 10:45:43 Crear venta nueva tienda: 204
+2023-09-05 17:36:52 Crear venta nueva tienda: 447
+2023-09-05 17:40:03 Crear venta nueva tienda: 204
+2023-09-05 18:06:52 Crear venta nueva tienda: 447

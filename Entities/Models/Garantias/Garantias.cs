@@ -1,0 +1,37 @@
+﻿using System;
+namespace Entities.Models.Garantias
+{
+    public class GarantiasIn
+    {
+        public string rutaArchivo { get; set; }
+
+        public string pedidoPOS { get; set; }
+
+        public string id_garantia { get; set; }
+        public DateTime Fecha { get; set; }
+        public string Franquicia { get; set; }
+        public string Tienda { get; set; }
+        public DateTime FechaVenta { get; set; }
+        public DateTime FechaGaranti { get; set; }
+        public string Cliente { get; set; }
+        public string Direccion { get; set; }
+        public string QuienSol { get; set; }
+        public string ItemName { get; set; }
+        public string Auditor { get; set; }
+        public string e_mail { get; set; }
+        public string Estatus { get; set; }
+        public string Tipo { get; set; }
+        public string Comentarios { get; set; }
+        public Boolean ResponseAPI { get; set; } 
+        public string MessageAPI { get; set; }
+        public bool Hundimiento { get; set; }
+        public bool Resortes { get; set; }
+        public bool Tela { get; set; }
+        public bool Otros { get; set; }
+        public string FechaVentaString { get; set; }
+        public string FechaGarantiaString { get; set; }
+        public string Ciudad { get; set; }
+        public string OtrosComentarios { get; set; }
+        public string NombreModelo { get; set; }       
+    }
+}

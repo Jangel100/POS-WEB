@@ -1,0 +1,73 @@
+﻿@using Entities.viewsModels;
+@{
+    ViewBag.Title = "ReporteVetasFranquicias";
+    List<FranquiciasView> listaFranquicias = ViewBag.FranquiciasList;
+}
+
+
+
+<div class="container-fluid">
+
+    <div class="card">
+        <div class="card-header">
+            <h2>Reporte Vetas General</h2>
+        </div>
+        <div class="card-body">
+            <div class="row">
+                <div class="col-md-2">
+                    <label>Franquicia</label>
+                    <select class="form-control form-control-sm" id="IdFranquicia">
+                        <option value="0" selected>---Todas las Franquicias---</option>
+                        @foreach (var item in listaFranquicias)
+                        {
+                            <option value="@item.CardCode"> @item.CardCode - @item.CardName</option>
+                        }
+                    </select>
+                </div>
+                <div class="col-md-2" style="display:none" id="colTienda">
+                    <label>Tienda</label>
+                    <select class="form-control form-control-sm" id="IdTienda">
+                        <option value="0" selected>---Todas las Tiendas---</option>                        
+                    </select>
+                </div>
+                <div class="col-md-2">
+                    <label>Status</label>
+                    <select class="form-control form-control-sm" id="IdStatus">
+                        <option value="0" selected>---Todas los Status---</option>
+                        <option value="1">Activo</option>
+                        <option value="2">Facturado no entregado</option>
+                        <option value="3">Cancelado</option>
+                    </select>
+                </div>
+                <div class="col-md-2">
+                    <label>Fecha inicio</label>
+                    <input type="date" class="form-control form-control-sm" id="FechaRInicio" />
+                </div>
+                <div class="col-md-2">
+                    <label>Fecha Fin</label>
+                    <input type="date" class="form-control form-control-sm" id="FechaRFin" />
+                </div>
+                <div class="col-md-2" style="align-content:center">
+                    <button class="btn btn-primary btn-sm" id="btnRVFran"> <i class="fa fa-search" aria-hidden="true"></i> Buscar</button>
+                </div>
+            </div>
+            <br />
+            <br />
+            <div class="row">
+                <div class="col-md-12 table-responsive">
+                    <table id="tablaReporteVentasFranquicias" class="table table-hover table-bore table-sm">
+                        <thead class="table-info">
+
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </div>
+
+
+
+        </div>
+    </div>    
+</div>
+<script src="~/Scripts/jquery-3.7.1.min.js"></script>
+<script src="~/Scripts/POS/Reportes/ReporteVentasFranquicias.js"></script>

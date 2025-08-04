@@ -1,0 +1,4 @@
+2023-07-06 12:08:25 Crear venta nueva tienda: 5
+2023-07-06 12:11:00 Inicia Creación de Transaccion para insertar venta
+2023-07-06 12:17:44 Error en metodo CheckOrder: System.IndexOutOfRangeException: No hay ninguna fila en la posición 0.   en System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)   en System.Data.DataRowCollection.get_Item(Int32 index)   en WebPOS.Utilities.Threads.CheckOrder(AddSale Infoventa, String IDPRINTVENTA) en C:\Users\Admin\Desktop\Proyectos back antes de garantia - copia\WebPOS\WebPOS\Utilities\Threads.cs:línea 267
+2023-07-06 12:18:09 descarga pdf idventa: 203910

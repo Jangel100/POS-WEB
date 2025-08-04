@@ -1,0 +1,4 @@
+2024-06-05 17:08:58 Crear venta nueva tienda: 5
+2024-06-05 17:09:52 Inicia Creación de Transaccion para insertar venta
+2024-06-05 17:11:00 descarga pdf idventa: 252402
+2024-06-05 17:11:03 Error al descargar pdf idventa: 252402ERROR: No se pudo conectar con la base de datos.

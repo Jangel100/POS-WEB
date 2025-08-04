@@ -1,0 +1,42 @@
+2024-10-16 10:23:54 Entra Login-Login: no es vacio user
+2024-10-16 10:23:55 Entra Login-Login: no es null var Users = GetLogin(user);
+2024-10-16 10:23:55 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2024-10-16 10:23:55 1
+2024-10-16 10:23:55 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-10-16 10:23:55 UserID=1Se Generan los listados de Menus
+2024-10-16 10:24:00 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-10-16 10:24:00 UserID=1Se Generan los listados de Menus
+2024-10-16 10:24:21 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-10-16 10:24:21 UserID=1Se Generan los listados de Menus
+2024-10-16 10:24:23 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-10-16 10:24:23 UserID=1Se Generan los listados de Menus
+2024-10-16 10:24:23 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-10-16 10:24:23 UserID=1Se Generan los listados de Menus
+2024-10-16 10:24:29 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-10-16 10:24:29 UserID=1Se Generan los listados de Menus
+2024-10-16 10:24:32 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-10-16 10:24:32 UserID=1Se Generan los listados de Menus
+2024-10-16 10:24:33 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-10-16 10:24:33 UserID=1Se Generan los listados de Menus
+2024-10-16 10:28:22 Entra Login-Login: no es vacio user
+2024-10-16 10:28:23 Entra Login-Login: no es null var Users = GetLogin(user);
+2024-10-16 10:28:23 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2024-10-16 10:28:23 1
+2024-10-16 10:28:23 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-10-16 10:28:23 UserID=1Se Generan los listados de Menus
+2024-10-16 10:28:28 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-10-16 10:28:28 UserID=1Se Generan los listados de Menus
+2024-10-16 10:28:37 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-10-16 10:28:37 UserID=1Se Generan los listados de Menus
+2024-10-16 10:28:39 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-10-16 10:28:39 UserID=1Se Generan los listados de Menus
+2024-10-16 10:28:40 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-10-16 10:28:40 UserID=1Se Generan los listados de Menus
+2024-10-16 10:29:03 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-10-16 10:29:03 UserID=1Se Generan los listados de Menus
+2024-10-16 10:29:05 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-10-16 10:29:05 UserID=1Se Generan los listados de Menus
+2024-10-16 10:29:07 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-10-16 10:29:07 UserID=1Se Generan los listados de Menus
+2024-10-16 10:29:10 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-10-16 10:29:10 UserID=1Se Generan los listados de Menus

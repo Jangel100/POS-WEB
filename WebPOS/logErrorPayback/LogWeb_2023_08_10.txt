@@ -1,0 +1,5 @@
+2023-08-10 12:24:21 Crear venta nueva tienda: 454
+2023-08-10 12:24:25 Inicia Creación de Transaccion para insertar venta
+2023-08-10 12:24:35 descarga pdf idventa: 203935
+2023-08-10 12:30:35 descarga pdf franquicias idventa: 203936
+2023-08-10 17:34:47 descarga pdf franquicias idventa: 203937

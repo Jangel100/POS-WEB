@@ -1,0 +1,10 @@
+2025-05-20 12:23:49 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-05-20 12:23:49 1
+2025-05-20 12:23:56 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-05-20 12:24:15 UserID=1Se Generan los listados de Menus
+2025-05-20 12:26:17 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-05-20 12:26:17 UserID=1Se Generan los listados de Menus
+2025-05-20 14:39:29 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-05-20 14:39:30 1
+2025-05-20 14:39:36 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-05-20 14:40:04 UserID=1Se Generan los listados de Menus

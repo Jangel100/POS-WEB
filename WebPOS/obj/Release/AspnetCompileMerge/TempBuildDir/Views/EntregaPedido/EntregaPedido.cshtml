@@ -1,0 +1,233 @@
+﻿
+@{
+    Layout = null;
+}
+
+@{
+    ViewBag.Title = "EntregaPedido";
+    bool PanelFranquicia = ViewBag.PanelFranquicia;
+    bool label1 = ViewBag.label1;
+    bool label2 = ViewBag.label2;
+    bool label3 = ViewBag.label3;
+    bool label4 = ViewBag.label4;
+    bool label5 = ViewBag.label5;
+    bool label6 = ViewBag.label6;
+    bool label7 = ViewBag.label7;
+    bool label8 = ViewBag.label8;
+    bool label9 = ViewBag.label9;
+    bool label10 = ViewBag.label10;
+    bool label11 = ViewBag.label11;
+    string Idstore = ViewBag.Idstore;
+    string Idventa = ViewBag.Idventa;
+    string Franqui = ViewBag.Franquicia;
+
+    bool PanelPrimerEscaneo = ViewBag.PanelPrimerEscaneo;
+    bool PanelSegundoEscaneo = ViewBag.PanelSegundoEscaneo;
+}
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+<div class="container-fluid" id="PanelPrimerEscaneo" hidden="@PanelPrimerEscaneo">
+    <div class="row mt-lg-5">
+        <div class="col-md-12 text-center">
+            <h3 style="color:green">Primer Escaneo Entrega Pedido QR</h3>
+        </div>
+        <br />
+        <br />
+        <br />
+        <div class="col-md-12 text-center">
+            <button class="btn btn-lg btn-primary" onclick="PrimerEscaneo()">Hacer Primer Escaneo</button>
+        </div>
+    </div>
+</div>
+
+
+<div class="container-fluid" id="PanelSegundoEscaneo" hidden="@PanelSegundoEscaneo">
+    <div class="col-md-12" id="panelFranquicia" hidden="@PanelFranquicia">
+        <input type="text" value="@Franqui" style="display:none" id="Franquicia" />
+        <h2 class="text-center font-weight-bold">Entrega Pedido</h2>
+        <div class="card bg-light text-center">
+            <div class="card-header">
+                ¿Estas seguro de completar la entrega del pedido?
+            </div>
+            <div class="card-body">
+                <blockquote class="blockquote">
+                    <button type="button" class="btn btn-success" onclick="EntregaPedido()">
+                        <i class="fa fa-check-square"></i>
+                        Aceptar
+                    </button>
+                    <button type="button" class="btn btn-danger" onclick="cancerlar()">
+                        <i class="fa fa-times"></i>
+                        Cancelar
+                    </button>
+                </blockquote>
+            </div>
+            <div class="card-footer text-muted">
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-md-12" style="text-align:center; padding-top:20px">
+
+            <h1 style="color:green" id="label1" hidden="@label1">...........................GRACIAS TU ENTREGA HA SIDO COMPLETADA CORRECTAMENTE! </h1>
+
+            <h1 id="label2" hidden="@label2">PARA ENTREGAR EL PEDIDO VUELVE A ESCANEAR EL CODIGO QR O REFRESCA LA PAGINA </h1>
+
+            <h1 id="label3" hidden="@label3">NO SE PUEDE COMPLETAR LA ENTREGA DEL PEDIDO YA QUE NO EXISTE LA FACTURA CORRESPONDIENTE </h1>
+
+            <h1 style="color:red" id="label4" hidden="@label4">OCURRIO UN ERROR CONTACTE AL ADMINISTRADOR DEL SISTEMA </h1>
+
+            <h1 style="color: green" id="label5" hidden="@label5">ESTE PEDIDO YA HA SIDO COMPLETADO GRACIAS!  </h1>
+
+            <h1 id="label6" hidden="@label6">HOLA BUEN DÍA PARA COMPLETAR EL PEDIDO DEBERAS ESCANEAR EL CODIGO QR NUEVAMENTE CUANDO SE ENTREGUE EL PEDIDO AL CLIENTE </h1>
+
+            <h1 id="label7" hidden="@label7">ESTE PEDIDO YA SE INTENTO ENTREGAR 3 VECES </h1>
+
+            <h1 id="label8" hidden="@label8">ESTE PEDIDO NO PUEDE COMPLETARSE YA QUE EXISTE SALDO PENDIENTE GRACIAS! </h1>
+
+            <h1 id="label9" hidden="@label9">ESTE PEDIDO NO PUEDE COMPLETARSE YA QUE EXISTEN COMPLEMENTOS DE PAGO POR REALIZAR GRACIAS! </h1>
+
+            <h1 id="label10" hidden="@label10">ESTE PEDIDO NO PUEDE COMPLETARSE PORQUE NO ESTA FACTURADO </h1>
+
+            <h1 id="label11" hidden="@label11">ESTE PEDIDO NO PUEDE COMPLETARSE PORQUE ESTA CANCELADO </h1>
+
+        </div>
+    </div>
+</div>
+
+
+<input type="text" id="idUsuarioEP" style="display:none" value="0"/>
+<input type="text" id="IdVentaEP" value="@Idventa" style="display:none"/>
+<input type="text" id="IdTiendaEP" value="@Idstore" style="display:none"/>
+
+<!-- Button trigger modal -->
+@*<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#staticBackdrop">
+    Launch static backdrop modal
+</button>*@
+
+<!-- Modal -->
+<div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" >
+        <div class="modal-content" style="background-color: #008DEE">
+            <div class="modal-header">
+                <div class="row text-center">
+                    <h5 class="modal-title text-light" id="staticBackdropLabel">Entregas Pedidos QR</h5>
+                </div>                               
+            </div>
+            <div class="modal-body" >
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="row">
+                            <div class="col-md-1">
+
+                            </div>
+                            <div class="col-md-2 text-center" style="align-content:center">
+                                <i class="fa-solid fa-user"></i>
+                            </div>
+                            <div class="col-md-7">
+                                <input type="text" class="form-control" id="usuarioEP" placeholder="Usuario" />
+                            </div>
+                            <div class="col-md-1">
+
+                            </div>
+                        </div>                                                
+                    </div>
+                    <br />
+                    <br />
+                    <div class="col-md-12">
+                        <div class="row">
+                            <div class="col-md-1">
+
+                            </div>
+                            <div class="col-md-2 text-center" style="align-content:center">
+                                <label><i class="fa-solid fa-key"></i></label>
+                            </div>
+                            <div class="col-md-7">
+                                <input type="password" class="form-control" id="ContraseñaEP" placeholder="Contraseña" />
+                            </div>
+                            <div class="col-md-1">
+
+                            </div>
+                        </div>                        
+                    </div>
+                    <br />
+                    <br />                  
+                </div>
+            </div>
+            <div class="modal-footer">
+                <div class="col-md-12 text-center">
+                    <button type="button" class="btn btn-danger" onclick="LogEntregaPedido()">Ingresar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="~/Scripts/jquery-3.6.0.min.js"></script>
+<script src="~/Scripts/POS/EntregaPedido/EntregaPedido.js"></script>
+
+<script>
+
+    function EntregaPedido() {
+    let latitud = "";
+        let longitud = "";
+        var idventa = $('#IdVentaEP').val();
+        var idStore = $('#IdTiendaEP').val();
+        var Franquicia = $("#Franquicia").val();
+        var idUsuario = $('#idUsuarioEP').val();
+
+        Swal.fire({
+            title: "Entregar pedido!",
+            text: "¿Estás seguro de entregar el pedido?",
+            icon: "warning",
+            showCancelButton: true,
+            confirmButtonColor: "#3085d6",
+            cancelButtonColor: "#d33",
+            confirmButtonText: "Entregar",
+            cancelButtonText: "Cancelar"
+        }).then((result) => {
+            if (result.isConfirmed) {
+                $.ajax({
+                    type: "POST",
+                    url: "/EntregaPedido/Mostrar",
+                    data: { latitud: latitud, longitud: longitud, idventa: idventa, idstore: idStore, franquicia: Franquicia, idUsuario: idUsuario },
+                    success: (result) => {
+                        if (result == "label1") {
+                            document.getElementById("panelFranquicia").hidden = true;
+                            document.getElementById(result).hidden = false;
+                            Swal.fire({
+                                title: "Pedido entregado!",
+                                text: "El pedido se entregó correctamente.",
+                                icon: "success"
+                            });
+                        } else {
+                            Swal.fire({
+                                title: "Error!",
+                                text: "Ocurrio un error al guardar los cambios!",
+                                icon: "error",
+                                confirmButtonText: "Continuar",
+                            }).then((resul) => {
+                            });
+                        }
+                    }
+                });
+            }
+        });
+    }
+
+    function cancerlar() {
+        document.getElementById("panelFranquicia").hidden = true;
+        document.getElementById("label2").hidden = false;
+    }
+</script>

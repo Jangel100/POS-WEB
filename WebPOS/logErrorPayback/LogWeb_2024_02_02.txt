@@ -1,0 +1,6 @@
+2024-02-02 17:09:53 Crear venta nueva tienda: 5
+2024-02-02 17:09:56 Inicia Creación de Transaccion para insertar venta
+2024-02-02 17:10:01 descarga pdf idventa: 245943
+2024-02-02 17:31:42 Crear venta nueva tienda: 5
+2024-02-02 17:31:46 Inicia Creación de Transaccion para insertar venta
+2024-02-02 17:31:50 descarga pdf idventa: 245944

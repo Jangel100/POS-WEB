@@ -1,0 +1,3 @@
+2023-07-19 17:34:48 Crear venta nueva tienda: 413
+2023-07-19 17:34:52 Inicia Creación de Transaccion para insertar venta
+2023-07-19 17:35:14 descarga pdf idventa: 232805

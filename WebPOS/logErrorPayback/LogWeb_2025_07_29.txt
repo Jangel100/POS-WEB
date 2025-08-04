@@ -1,0 +1,17 @@
+2025-07-29 18:14:14 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-07-29 18:14:14 1
+2025-07-29 18:14:14 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-29 18:14:14 UserId=1
+2025-07-29 18:14:14 SessionPersister.TypeRole=AG
+2025-07-29 18:14:14 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-29 18:14:14 UserID=1Se Generan los listados de Menus
+2025-07-29 18:14:26 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-29 18:14:26 UserId=1
+2025-07-29 18:14:26 SessionPersister.TypeRole=AG
+2025-07-29 18:14:26 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-29 18:14:26 UserID=1Se Generan los listados de Menus
+2025-07-29 18:14:36 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-29 18:14:36 UserId=1
+2025-07-29 18:14:36 SessionPersister.TypeRole=AG
+2025-07-29 18:14:36 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-29 18:14:36 UserID=1Se Generan los listados de Menus

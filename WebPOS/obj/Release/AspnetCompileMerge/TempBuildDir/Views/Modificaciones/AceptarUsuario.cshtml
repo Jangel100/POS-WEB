@@ -1,0 +1,88 @@
+﻿@using Entities.Models.Franquicias;
+
+@{
+    ViewBag.Title = "Aceptar_Usuario";
+    List<UsersAdmin> ListaUsuarios = ViewBag.ListaUsuario;
+}
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.1/dist/css/bootstrap.min.css" />
+
+<div class="container-fluid">
+
+<div class="card">
+    <div class="card-header">
+            <strong><label>Aprobación de Usuarios</label></strong>
+    </div>
+    <div class="card-body">
+        <div class="row text-left">
+            <div class="col-md-3">
+                <div class="custom-control custom-checkbox">
+                    <input type="checkbox" class="custom-control-input form-control" id="SeleccionarUsuario">
+                    <label class="custom-control-label" for="SeleccionarUsuario">Seleccionar todos</label>
+                </div>
+            </div>
+        </div>
+        <br />
+        <div class="row">            
+            <div class="col-md-12">
+                <table class="table table-hover table-bordered table-sm">
+                    <thead class="table-info ">
+                        <tr>
+                            <th>Id Usuario</th>
+                            <th>Nombre</th>
+                            <th>Apellidos</th>
+                            <th>Rol</th>
+                            <th>Acción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in ListaUsuarios)
+                        {
+                            <tr>
+                                <td>@item.AdminUserID</td>
+                                <td>@item.FirstName</td>
+                                <td>@item.LastName</td>
+                                <td>@item.AdminRoleID</td>
+                                <td><input type="checkbox" id="@item.AdminUserID" name="UsuarioAceptar" class="form-control form-control-sm" /></td>
+                                @*<td><button onclick="AceptarUsuario(@item.AdminUserID)" class="btn btn-success" title="Aprobar usuario"><i class="fa fa-check-square-o" aria-hidden="true"></i></button></td>*@
+                            </tr>
+                            <tr>
+                                <td>@item.AdminUserID</td>
+                                <td>@item.FirstName</td>
+                                <td>@item.LastName</td>
+                                <td>@item.AdminRoleID</td>
+                                <td><input type="checkbox" id="@item.AdminUserID" name="UsuarioAceptar" class="form-control form-control-sm" /></td>
+                                @*<td><button onclick="AceptarUsuario(@item.AdminUserID)" class="btn btn-success" title="Aprobar usuario"><i class="fa fa-check-square-o" aria-hidden="true"></i></button></td>*@
+                            </tr>
+                            <tr>
+                                <td>@item.AdminUserID</td>
+                                <td>@item.FirstName</td>
+                                <td>@item.LastName</td>
+                                <td>@item.AdminRoleID</td>
+                                <td><input type="checkbox" id="@item.AdminUserID" name="UsuarioAceptar" class="form-control form-control-sm" /></td>
+                                @*<td><button onclick="AceptarUsuario(@item.AdminUserID)" class="btn btn-success" title="Aprobar usuario"><i class="fa fa-check-square-o" aria-hidden="true"></i></button></td>*@
+                            </tr>
+                            <tr>
+                                <td>@item.AdminUserID</td>
+                                <td>@item.FirstName</td>
+                                <td>@item.LastName</td>
+                                <td>@item.AdminRoleID</td>
+                                <td><input type="checkbox" id="@item.AdminUserID" name="UsuarioAceptar" class="form-control form-control-sm" /></td>
+                                @*<td><button onclick="AceptarUsuario(@item.AdminUserID)" class="btn btn-success" title="Aprobar usuario"><i class="fa fa-check-square-o" aria-hidden="true"></i></button></td>*@
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+            <br />
+            <div class="col-md-12 text-center">
+                <button class="btn btn-success" onclick="AceptarUsuarios()">Aceptar Usuarios</button>
+            </div>
+        </div>
+    </div>
+</div>
+  
+   
+</div>
+<script src="~/Scripts/jquery-3.6.0.min.js"></script>
+<script src="~/Scripts/POS/Modificaciones/AceptarUsuario.js"></script>

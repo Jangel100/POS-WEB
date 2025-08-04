@@ -1,0 +1,22 @@
+2023-11-24 11:38:11 Crear venta nueva tienda: 5
+2023-11-24 11:38:11 Inicia Creación de Transaccion para insertar venta
+2023-11-24 11:39:43 descarga pdf idventa: 235526
+2023-11-24 11:52:18 Crear venta nueva tienda: 5
+2023-11-24 12:04:14 Inicia Creación de Transaccion para insertar venta
+2023-11-24 12:18:17 descarga pdf idventa: 235527
+2023-11-24 15:54:45 Crear venta nueva tienda: 5
+2023-11-24 16:07:26 Crear venta nueva tienda: 5
+2023-11-24 16:08:03 Inicia Creación de Transaccion para insertar venta
+2023-11-24 16:08:07 descarga pdf idventa: 235528
+2023-11-24 16:13:02 Crear venta nueva tienda: 5
+2023-11-24 16:13:14 Inicia Creación de Transaccion para insertar venta
+2023-11-24 16:13:19 descarga pdf idventa: 235529
+2023-11-24 16:18:37 Crear venta nueva tienda: 5
+2023-11-24 16:19:21 Inicia Creación de Transaccion para insertar venta
+2023-11-24 16:19:39 descarga pdf idventa: 235530
+2023-11-24 16:25:45 Crear venta nueva tienda: 5
+2023-11-24 16:26:44 Inicia Creación de Transaccion para insertar venta
+2023-11-24 16:26:47 descarga pdf idventa: 235531
+2023-11-24 17:37:26 Crear venta nueva tienda: 5
+2023-11-24 17:37:32 Inicia Creación de Transaccion para insertar venta
+2023-11-24 17:37:36 descarga pdf idventa: 235532

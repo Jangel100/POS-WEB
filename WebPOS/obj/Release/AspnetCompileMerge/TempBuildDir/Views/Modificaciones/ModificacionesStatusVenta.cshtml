@@ -1,0 +1,241 @@
+﻿
+@{
+    ViewBag.Title = "ModificacionesStatusVenta";
+    List<Entities.Models.Configuracion.Store> listaTiendas = ViewBag.tiendas;
+    string franquicia = ViewBag.Franquicia;
+}
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.1/dist/css/bootstrap.min.css" />
+<div class="container-fluid">
+
+    <div class="row">
+        <div class="col-md-12 text-center">
+            <h2>Modificaciones Status Ventas</h2>
+            <hr />
+        </div>
+    </div>
+    <div class="card" style="border:groove">
+        <div class="card-header" style="padding: 0.25rem 0.25rem !important;">
+            <span class="float-center">
+                <strong>Modificaciones Status Ventas</strong>
+            </span>
+        </div>
+        <div class="card-body">
+            <div class="row">
+                <div class="col-md-3 mr-4">
+                    <label class="font-weight-bold mb-2">Tienda:</label>
+                    <select class="form-control" id="idListaTiendas">
+                        <option value="">--Seleccione Tienda--</option>
+                        @foreach (var item in listaTiendas)
+                        {
+                            <option value="@item.AdminStoreID">@item.StoreName</option>
+                        }
+                    </select>
+                </div>
+
+                <div class="col-md-3">
+                    <label class="font-weight-bold mb-2">Folio Pedido:</label>
+                    <input type="number" class="form-control" id="folioPedido" />
+                </div>
+                <div class="col-md-2 justify-content-center text-center align-items-end" style="display:flex">
+                    <button class="btn btn-primary" onclick="GetPedidoStatus()">
+                        <i class="fa fa-search" aria-hidden="true"></i>
+                        Buscar Pedido
+                    </button>
+                </div>
+
+            </div>
+
+            <div class="row mt-3">
+                <div class="col-md-4">
+                    <label class="font-weight-bold mr-3 mb-2">Id Venta: </label>
+                    <input type="text" class="form-control" id="idVenta" disabled />
+                </div>
+                <div class="col-md-4">
+                    <label class="font-weight-bold mr-3 mb-2">Folio POS: </label>
+                    <input type="text" class="form-control" id="idFolioPos" disabled />
+                </div>
+                <div class="col-md-4">
+                    <label class="font-weight-bold mr-3 mb-2">Tienda:</label><br />
+                    <input type="text" class="form-control" id="idTienda" disabled />
+                </div>
+            </div>
+
+            <div class="row mt-3">
+                <div class="col-md-4">
+                    <label class="font-weight-bold mr-3 mb-2">Vendedor:</label><br />
+                    <input type="text" class="form-control" id="idVendedor" disabled />
+                </div>
+                <div class="col-md-4">
+                    <label class="font-weight-bold mr-3 mb-2">Fecha Creación:</label><br />
+                    <input type="text" class="form-control" id="fechaPedido" disabled />
+                </div>
+                <div class="col-md-4">
+                    <label class="font-weight-bold mr-3 mb-2">Status:</label><br />
+                    <select class="form-control" id="statusPedido">
+                        <option value="" selected>--Seleccione status--</option>
+                        <option value="CA">Cancelado</option>
+                        <option value="O">Completado</option>
+                        @if (franquicia == "C1011")
+                        {
+                            <option value="D">Devolución</option>
+                            <option value="ENC">Entregado Dormicredit</option>
+                        }
+                        <option value="FNE">Facturado No Entregado</option>
+                    </select>
+                </div>
+            </div>
+            <br />
+            <div class="row">
+                <div class="col-md-12 text-center">
+                    <button class="btn btn-success" onclick="GuardarPedidoStatus()">
+                        <i class="fa fa-floppy-o" aria-hidden="true"></i>
+                        Guardar Modificaciones
+                    </button>
+                    <button class="btn btn-danger" onclick="BorrarFormulario()">
+                        <i class="fa fa-eraser" aria-hidden="true"></i>
+                        Borrar Formulario
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <br />
+    @if (franquicia == "C1011")
+    {
+        <div class="row">
+            <div class="col-md-12 text-center">
+                <h2>Modificaciones Abonos</h2>
+                <hr />
+            </div>
+        </div>
+        <div class="card" style="border:groove">
+            <div class="card-header" style="padding: 0.25rem 0.25rem !important;">
+                <span class="float-center">
+                    <strong>Modificaciones Abonos</strong>
+                </span>
+            </div>
+            <div class="card-body">
+                <hr />
+                <div class="row">
+                    <div class="col-md-3 mr-4">
+                        <label class="font-weight-bold mb-2">Prefijo Abono:</label>
+                        <input type="number" class="form-control" id="prefijoAbono" />
+                    </div>
+                    <div class="col-md-3">
+                        <label class="font-weight-bold mb-2">Folio Abono:</label>
+                        <input type="number" class="form-control" id="folioAbono" />
+                    </div>
+                    <div class="col-md-2 justify-content-center text-center align-items-end" style="display:flex">
+                        <button class="btn btn-primary" onclick="GetAbono()">
+                            <i class="fa fa-search" aria-hidden="true"></i>
+                            Buscar Abono
+                        </button>
+                    </div>
+                </div>
+                <div class="row mt-3">
+                    <div class="col-sm-4">
+                        <label class="font-weight-bold mb-2">Id Abono:</label><br />
+                        <input type="text" class="form-control" id="idAbono" disabled />
+                    </div>
+                    <div class="col-sm-4">
+                        <label class="font-weight-bold mb-2">Monto:</label><br />
+                        <input type="text" class="form-control" id="montoAbono" disabled />
+                    </div>
+                </div>
+                <br />
+                <div class="row">
+                    <div class="col-md-12 text-center">
+                        <button class="btn btn-success" onclick="ActualizarMontoAbono()">
+                            <i class="fa fa-refresh" aria-hidden="true"></i>
+                            Actualizar Monto a 0.00
+                        </button>
+                        <button class="btn btn-danger" onclick="EliminarAbono()">
+                            <i class="fa fa-trash" aria-hidden="true"></i>
+                            Eliminar Abono
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+
+    <br />
+
+    <div class="row">
+        <div class="col-md-12 text-center">
+            <h2>Cancelación de Compras</h2>
+            <hr />
+        </div>
+    </div>
+    <div class="card" style="border:groove">
+        <div class="card-header" style="padding: 0.25rem 0.25rem !important;">
+            <span class="float-center">
+                <strong>Cancelación de Compras</strong>
+            </span>
+        </div>
+        <div class="card-body">
+            <hr />
+            <div class="row">
+                <div class="col-md-3 mr-4">
+                    <label class="font-weight-bold mb-2">Tienda:</label>
+                    <select class="form-control" id="idTiendaCompra">
+                        <option value="">--Seleccione Tienda--</option>
+                        @foreach (var item in listaTiendas)
+                        {
+                            <option value="@item.AdminStoreID">@item.StoreName</option>
+                        }
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <label class="font-weight-bold mb-2">Folio Compra:</label>
+                    <input type="number" class="form-control" id="folioCompra" />
+                </div>
+                <div class="col-md-2 justify-content-center text-center align-items-end" style="display:flex">
+                    <button class="btn btn-primary" onclick="GetCompra()">
+                        <i class="fa fa-search" aria-hidden="true"></i>
+                        Buscar Compra
+                    </button>
+                </div>
+            </div>
+            <br />
+            <div class="row">
+
+                <div class="col-md-2" style="display:none">
+                    <input type="text" id="idCompra" class="form-actions form-control" />
+                </div>
+                
+
+                <div class="col-md-12 text-center">
+                    <button class="btn btn-success" onclick="CancelarCompra()" id="botonCancelarCompra">
+                        <i class="fa fa-ban" aria-hidden="true"></i>
+                        Notificar Cancelación de Compra
+                    </button>
+                    <button class="btn btn-danger" onclick="BorrarFormularioCompra()"> 
+                    <i class="fa fa-eraser" aria-hidden="true"></i>
+                    Borrar Formulario
+                    </button>
+                </div>
+            </div>
+
+            <div class="row mt-3">
+                <div class="col-sm-12">
+                    <table id="tablaCancelacionCompras" class="table table-hover table-bordered">
+                        <thead class="table-info"></thead>
+                        <tbody></tbody>
+                    </table>                   
+                </div>
+            </div>         
+        </div>
+    </div>
+</div>
+
+
+<script src="~/Scripts/jquery-3.6.0.min.js"></script>
+<script src="~/Scripts/jquery-ui.js"></script>
+<script src="~/Scripts/POS/ModificacionesStatusVenta.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js" integrity="sha512-VEd+nq25CkR676O+pLBnDW09R7VQX9Mdiij052gVCp5yVH3jGtH70Ho/UUv4mJDsEdTvqRCFZg0NKGiojGnUCw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script>
+    $("#vendedor").autocomplete({
+        source: "/Modificaciones/AutoCompletarVendedor"
+    });
+</script>

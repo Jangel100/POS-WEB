@@ -1,0 +1,180 @@
+﻿
+@{
+    ViewBag.Title = "Index";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<style>
+
+
+    td {
+        font-size: 14px;
+        font-weight: bold;
+    }
+</style>
+<div class="container-fluid">
+    <div class="card">
+    </div>
+    <div class="card-header" style="padding: 0.25rem 0.25rem !important;">
+        <span class="float-center">
+            <strong>
+                Re- Reimpresión de Comprobantes
+            </strong>
+        </span>
+    </div>
+    <div class="card-body">
+        <div class="row">
+            <div class="col-sm-3">
+                <input type="hidden" name="txtidClienteConsultaF" id="txtidClienteConsultaF" />
+                <label class="font-weight-bold mb-2">Cliente:</label>
+                <input id="txtClienteConsultF" class="form-control" autocomplete="on" name="txtClienteConsultF" placeholder="Seleccione Cliente" />
+            </div>
+            <div class="col-sm-3">
+                <label class="font-weight-bold mb-2">Periodo:</label>
+                <select id="cmbPeriodoConsultF" class="form-control" name="cmbPeriodoConsultF">
+                    <option>Seleccione Periodo</option>
+                </select>
+            </div>
+            <div class="col-sm-2">
+                <label class="font-weight-bold mb-2">Día:</label>
+                <select id="cmbDiaConsultF" class="form-control" name="cmbDiaConsultF">
+                    <option>Seleccione un dia</option>
+                </select>
+            </div>
+            <div class="col-sm-2">
+                <label class="font-weight-bold mb-2">Folio:</label>
+                <select id="cmbFolioConsultF" class="form-control" name="cmbFolioConsultF">
+                    <option>Seleccione folio</option>
+                </select>
+            </div>
+            <div class="col-sm-2 align-content-end">
+                <input type="button" class="btn btn-danger btn-sm" name="btnNuevoFiltroF" id="btnNuevoFiltroF" value="Borrar filtro" />
+            </div>
+        </div>
+        <div class="row mt-3">
+            <div class="col-sm-2">
+                <label class="font-weight-bold mb-2">Pedido:</label>
+                <input id="txtPedidoConsultF" class="form-control" />
+            </div>
+            <div class="col-sm-2 align-content-end">
+                <input type="button" id="btnPedidoConsultF" class="btn btn-info btn-sm" value="Buscar" />
+            </div>
+        </div>
+
+        @*<div class="form-group row p-2">
+            <input type="hidden" name="txtidClienteConsultaF" id="txtidClienteConsultaF" />
+            <label class="col-form-label">Cliente</label>
+            <input id="txtClienteConsultF" class="form-control col-md-2" autocomplete="on" name="txtClienteConsultF" placeholder="Seleccione Cliente" />
+            <label class="col-form-label">Periodo</label>
+            <div class="col-md-2">
+                <select id="cmbPeriodoConsultF" class="form-control" name="cmbPeriodoConsultF">
+                    <option>Seleccione Periodo</option>
+                </select>
+            </div>
+
+            <label class="col-form-label">Dia</label>
+            <div class="col-md-2">
+                <select id="cmbDiaConsultF" class="form-control" name="cmbDiaConsultF">
+                    <option>Seleccione un dia</option>
+                </select>
+            </div>
+
+            <label class="col-form-label">Folio</label>
+            <div class="col-md-2">
+                <select id="cmbFolioConsultF" class="form-control" name="fFolioConsult">
+                    <option>Seleccione folio</option>
+                </select>
+            </div>
+            <div class="col-md-2">
+                <input type="button" class="btn btn-light" name="btnNuevoFiltroF" value="Nuevo filtro" />
+            </div>
+        </div>*@
+        @*<div class="form-group row">
+            <label class="col-form-label">Pedido</label>
+            <div class="col-md-2">
+                <input id="txtPedidoConsultF" class="form-control" />
+            </div>
+            <input type="button" id="btnPedidoConsultF" class="btn btn-primary" value="Buscar" />
+        </div>*@
+    </div>
+    <table id="tblConsultaPedidosF" class="table table-hover table-sm table-bordered" style="width:100%">
+        <thead class="table-info">
+
+        </thead>
+        <tbody></tbody>
+    </table>
+    <div class="card-body">
+
+        <br />
+        <br />
+        <br />
+    </div>
+    <div class="card-footer" style="padding: 0.0rem 1.25rem !important;">
+
+    </div>
+</div>
+
+
+
+<!-- Button trigger modal -->
+@*<button type="button" class="btn btn-primary" data-toggle="modal" data-target="#editarDescuentoModal">
+        Launch demo modal
+    </button>*@
+
+<!-- Modal Editar Descuentos -->
+<div class="modal fade" id="editarDescuentoModalF" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-xl">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="exampleModalLabel">Editar Porcentaje de Descuentos</h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="row justify-content-center">
+                    <div class="col-md-12">
+                        <table class="table table-bordered" id="tablaVentasDetalleF">                            
+                            <thead>
+                                <th>ID</th>
+                                <th>Nombre</th>
+                                <th>Cantidad</th>
+                                <th>Descuento</th>
+                                <th>IVA</th>
+                                <th>Precio</th>
+                                <th>Total</th>
+                            </thead>
+                            <tbody id="contenidoVentasF">
+                            </tbody>
+                        </table>
+
+                        <br />
+                        <hr />
+                    </div>
+                    <div class="col-md-3 mr-2">
+                        <input type="number" class="form-control" id="IdDetalleF" placeholder="Ingrese ID" />
+                    </div>
+                    <div class="col-md-3 mr-2">
+                        <input type="number" class="form-control" id="CantDescuentoF" placeholder="Porcentaje de descuento %" />
+                    </div>
+                    <div class="col-md-3 mr-2">
+                        <input type="number" class="form-control" id="CantEfectivoDescuentoF" placeholder="Cantidad de descuento $" />
+                    </div>
+                    <div class="col-md-2">
+                        <button class="btn btn-primary" onclick="GuardarDescuentoF()">Guardar Descuento</button>
+                    </div>
+                </div>
+
+
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<link href="~/Content/jquery-ui.css" rel="stylesheet" />
+<script src="~/Scripts/jquery-3.6.0.min.js"></script>
+<script src="~/Scripts/jquery-ui-1-14.1.js"></script>
+<script src="~/Scripts/POS/FacturacionConsultasFranquicias.js"></script>

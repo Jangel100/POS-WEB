@@ -1,0 +1,232 @@
+﻿@using System.Data
+@using System.Collections.Generic
+@model  Entities.viewsModels.UsersConfigView
+@{
+    ViewBag.Title = "Agregar Usuarios";
+}
+<style>
+    input[type=checkbox] {
+        width: 25px;
+        height: 25px;
+        -moz-appearance: none;
+    }
+</style>
+<div class="container-fluid">
+    <div class="card">
+        <div class="card-header" style="padding: 0.25rem 0.25rem !important;">
+            <span class="float-center">
+                <strong>Agregar Usuario</strong>
+            </span>
+        </div>
+        <div class="card-body">
+            <div class="row">
+                <div class="col-md-4">
+                    <input hidden value="@Model.AdminUserID" id="txtAdminUserID" />
+                    <input hidden value="@Model.Accion" id="txtAccion" />
+                    <label class="col-form-label font-weight-bold" style="text-align:center;">Nombre:</label>
+                    @Html.EditorFor(model => model.FirstName, new { htmlAttributes = new { @class = "form-control", @placeholder = "Nombre", @id = "txtFirstName", @required = "required" } })
+                    @Html.ValidationMessageFor(m => m.FirstName, "El nombre es requerido.", new { @class = "text-danger" })
+                </div>
+                <div class="col-md-4">
+                    <label class="col-form-label font-weight-bold" style="text-align:center;">Apellidos:</label>
+                    @Html.EditorFor(model => model.LastName, new { htmlAttributes = new { @class = "form-control", @placeholder = "Apellidos", @id = "txtApellidos", @required = "required" } })
+                    @Html.ValidationMessageFor(model => model.LastName, "", new { @class = "text-danger" })
+                </div>
+                <div class="col-md-4">
+                    <label class="col-form-label font-weight-bold" style="text-align:center;">Email:</label>
+                    @Html.EditorFor(model => model.CorreoElectronico, new { htmlAttributes = new { @class = "form-control", @placeholder = "Email", @id = "txtCorreoElectronico", @required = "required" } })
+                    @Html.ValidationMessageFor(model => model.CorreoElectronico, "", new { @class = "text-danger" })
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-4">
+                    <label class="col-form-label font-weight-bold" style="text-align:center;">No Celular:</label>
+                    @Html.EditorFor(model => model.NoCelular, new { htmlAttributes = new { @class = "form-control", @placeholder = "NoCelular", @id = "txtNoCelular", @required = "required" } })
+                    @Html.ValidationMessageFor(model => model.NoCelular, "", new { @class = "text-danger" })
+                </div>
+                <div class="col-md-4">
+                    <label class="col-form-label font-weight-bold" style="text-align:center;">Empleado #:</label>
+                    @Html.EditorFor(model => model.EmployeeNum, new { htmlAttributes = new { @class = "form-control", @placeholder = "Empleado #", @id = "txtEmployeeNum" } })
+                    @*@Html.ValidationMessageFor(model => model.EmployeeNum, "", new { @class = "text-danger" })*@
+                </div>
+                <div class="col-md-4">
+                    <label class="col-form-label font-weight-bold" style="text-align:center;">Usuario:</label>
+                    @Html.EditorFor(model => model.NTUserAccount, new { htmlAttributes = new { @class = "form-control", @placeholder = "Usuario", @id = "txtNTUserAccount", @required = "required" } })
+                    @Html.ValidationMessageFor(model => model.NTUserAccount, "", new { @class = "text-danger" })
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-4">
+                    <label class="col-form-label font-weight-bold" style="text-align:center;">Contraseña:</label>
+                    @Html.EditorFor(model => model.NTUserDomain, new { htmlAttributes = new { @class = "form-control ", @placeholder = "Contraseña", @id = "txtNTUserDomain", @required = "required" } })
+                    @Html.ValidationMessageFor(model => model.NTUserDomain, "", new { @class = "text-danger" })
+                </div>
+                <div class="col-md-4">
+                    <label class="col-form-label text-center font-weight-bold">Rol:</label>
+                    <select class="form-control " id="cmbRol" required>
+                        @foreach (var rol in Model.lsRoles)
+                        {
+                            if (@Model.AdminRoleID.ToString() == @rol.AdminRoleID)
+                            {
+                                <option value="@rol.AdminRoleID" selected>@rol.RoleName</option>
+                            }
+                            else
+                            {
+                                <option value="@rol.AdminRoleID">@rol.RoleName</option>
+                            }
+                        }
+                    </select>
+                </div>
+                <div class="col-md-4">
+                    <label class="col-form-label font-weight-bold" style="text-align:center;">Estatus:</label>
+
+                    @if (Model.AdminUserID != 0)
+                    {
+                        <select class="form-control" id="cmbEstatus" required>
+                            @if (Model.Status.Equals("A"))
+                            {
+                                <option value="A" selected>Activo</option>
+                                <option value="I">Inactivo</option>
+                            }
+                            else
+                            {
+                                if (Model.Status.Equals("I"))
+                                {
+                                    <option value="I" selected>INACTIVO</option>
+                                    <option value="A">Activo</option>
+                                }
+                                else
+                                {
+                                    <option value="A" selected>Activo</option>
+                                    <option value="I">Inactivo</option>
+                                }
+                            }
+                        </select>
+                    }
+                    else
+                    {
+                        <select class="form-control" id="cmbEstatus" required disabled>
+                            @if (Model.Status.Equals("A"))
+                            {
+                                <option value="A" selected>Activo</option>
+                                <option value="I">Inactivo</option>
+                            }
+                            else
+                            {
+                                if (Model.Status.Equals("I"))
+                                {
+                                    <option value="I" selected>INACTIVO</option>
+                                    <option value="A">Activo</option>
+                                }
+                                else
+                                {
+                                    <option value="A" selected>Activo</option>
+                                    <option value="I">Inactivo</option>
+                                }
+                            }
+                        </select>
+                    }
+                </div>
+            </div>
+            <br />
+            <div class="row">
+                <div class="col-md-4">
+                    <label class="font-weight-bold mb-2">Responsable Inmediato:</label>
+                    <input type="hidden" id="idResponsable" value="@Model.idJefeInmediato" />
+                    <input class="form-control form-control-sm" list="datalistOptionsJi" id="nombreResponsable" type="search" placeholder="Selecciona Responsable" required onfocus="this.value=''" onchange="this.blur();">
+                    <datalist id="datalistOptionsJi">
+                        @foreach (var item in Model.lsJefes)
+                        {
+                            <option data-code="@item.AdminUserID" value="@item.FirstName"></option>
+
+                        }
+                    </datalist>
+
+                </div>
+            </div>
+
+            <div class="row text-center mt-3">
+                <div class="col-md-6">
+                    <button type="button" class="btn btn-success" id="btnAgregar">
+                        <span class="glyphicon glyphicon-plus" aria-hidden="true"></span>
+                        @Model.Accion
+                    </button>
+
+                </div>
+                <div class="col-md-6">
+                    <input type="button" class="btn btn-danger" id="btnCancelar" value="Cancelar" />
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-3">
+        </div>
+        <div class="col-md-6">
+            <br />
+            <div class="col-md-12" style="align-content:center;">
+                <label class="font-weight-bold mb-2">Seleccionar todas las tiendas:</label>
+                <input type="checkbox" class="form-control form-control-lg" id="todasCheck" />
+            </div>
+
+            <br />
+            <br />
+
+            <table class="table table-hover table table-responsive-md table-sm text-center" id="tblTiendas">
+                <tr style="color: White; background-color: #507CD1; font-weight: bold;">
+                    <th>
+                        Asignadas
+                    </th>
+
+                    <th>
+                        Traspaso
+                    </th>
+                    <th>
+                        Nombre
+                    </th>
+                </tr>
+
+                @foreach (var item in Model.lsTiendas)
+                {
+                    <tr>
+                        <td>
+                            @Html.CheckBoxFor(m => item.Asignadas, htmlAttributes: new { @checked = false, @id = "Asignadas", @style = "font-size: 110%; display: inline; " })
+                        </td>
+                        <td>
+                            @Html.CheckBoxFor(m => item.Traspaso, htmlAttributes: new { @checked = false, @id = "Traspaso", @style = "font-size: 110%; display: inline; " })
+                        </td>
+                        <td>@item.StoreName</td>
+                        <td hidden>@item.AdminStoreID</td>
+                        <td style="display:none">
+
+                            @if (@Model.Accion == "Agregar")
+                            {
+                                @item.AdminStoreID
+                            }
+                            else
+                            {
+                                if (@item.AdminStoreToSendID > 0)
+                                {
+                                    @item.AdminStoreToSendID;
+                                }
+                                else
+                                {
+                                    @item.AdminStoreID
+                                }
+                            }
+                        </td>
+                    </tr>
+
+                }
+            </table>
+        </div>
+         
+        <div class="col-md-3"></div>
+    </div>
+</div>
+
+
+<script src="~/Scripts/jquery-3.6.0.min.js"></script>
+<script src="~/Scripts/POS/Usuarios/Usuarios.js"></script>

@@ -1,0 +1,14 @@
+2025-02-05 16:15:24 Entra Login-Login: no es vacio user
+2025-02-05 16:15:25 Entra Login-Login: no es null var Users = GetLogin(user);
+2025-02-05 16:15:25 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-02-05 16:15:25 1
+2025-02-05 16:15:26 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-05 16:15:26 UserID=1Se Generan los listados de Menus
+2025-02-05 16:15:42 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-05 16:15:42 UserID=1Se Generan los listados de Menus
+2025-02-05 16:16:14 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-05 16:16:14 UserID=1Se Generan los listados de Menus
+2025-02-05 16:16:16 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-05 16:16:16 UserID=1Se Generan los listados de Menus
+2025-02-05 16:16:18 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-02-05 16:16:18 UserID=1Se Generan los listados de Menus

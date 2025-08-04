@@ -1,0 +1,11 @@
+2023-07-31 16:16:36 Inicia Creación de Transaccion para insertar una cotizacion
+2023-07-31 16:37:57 Inicia Creación de Transaccion para insertar una cotizacion
+2023-07-31 17:14:53 Inicia Creación de Transaccion para insertar una cotizacion
+2023-07-31 18:20:59 Inicia Creación de Transaccion para insertar una cotizacion
+2023-07-31 18:21:27 Error al insertar una cotización: 
+2023-07-31 18:23:44 Inicia Creación de Transaccion para insertar una cotizacion
+2023-07-31 18:23:48 Error al insertar una cotización: 
+2023-07-31 18:30:52 Inicia Creación de Transaccion para insertar una cotizacion
+2023-07-31 18:37:11 Inicia Creación de Transaccion para insertar una cotizacion
+2023-07-31 18:38:04 Error al insertar una cotización: 
+2023-07-31 18:42:21 Inicia Creación de Transaccion para insertar una cotizacion

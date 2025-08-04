@@ -1,0 +1,7 @@
+2024-02-14 04:08:19 Crear venta nueva tienda: 204
+2024-02-14 04:08:19 Error en metodo AddSale: System.FormatException: La cadena de entrada no tiene el formato correcto.   en System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)   en System.Number.ParseDecimal(String value, NumberStyles options, NumberFormatInfo numfmt)   en System.Convert.ToDecimal(String value)   en WebPOS.Controllers.VentasFranquicias.VentasFranquiciasController.<>c.<AddSale>b__16_2(ArrayArticulos x) en C:\Users\josea\Desktop\POS OK - copia\WEB-POS\WebPOS\Controllers\VentasFranquicias\VentasFranquiciasController.cs:línea 211   en System.Linq.Enumerable.WhereSelectListIterator`2.MoveNext()   en System.Linq.Enumerable.Sum(IEnumerable`1 source)   en WebPOS.Controllers.VentasFranquicias.VentasFranquiciasController.AddSale(String Paymentscap) en C:\Users\josea\Desktop\POS OK - copia\WEB-POS\WebPOS\Controllers\VentasFranquicias\VentasFranquiciasController.cs:línea 211
+2024-02-14 11:02:53 Crear venta nueva tienda: 204
+2024-02-14 11:08:38 Crear venta nueva tienda: 204
+2024-02-14 11:10:50 Crear venta nueva tienda: 204
+2024-02-14 11:15:24 Crear venta nueva tienda: 204
+2024-02-14 11:26:28 Crear venta nueva tienda: 204

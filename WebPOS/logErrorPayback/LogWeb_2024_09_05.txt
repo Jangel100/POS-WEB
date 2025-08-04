@@ -1,0 +1,237 @@
+2024-09-05 10:38:51 Entra Login-Login: no es vacio user
+2024-09-05 10:39:05 Entra Login-Login: no es null var Users = GetLogin(user);
+2024-09-05 10:39:06 SessionPersister.TypeRole AG
+2024-09-05 10:39:06 JsonResult{"AdminUserID":"1","UserName":"Sistema","NTUserAccount":"manager","TypeRole":"AG","Franquicia":"C1011","WHSID":null,"IDSTORE":null,"STORENAME":null,"CorreoUsuario":"sistemaslerma@dormimundo.com.mx","WebTokenJWT":"Sistema","Status":"A"}
+2024-09-05 10:39:06 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 10:40:12 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 10:50:25 Entra Login-Login: no es vacio user
+2024-09-05 10:50:32 Entra Login-Login: no es null var Users = GetLogin(user);
+2024-09-05 10:51:04 SessionPersister.TypeRole AG
+2024-09-05 10:51:04 JsonResult{"AdminUserID":"1","UserName":"Sistema","NTUserAccount":"manager","TypeRole":"AG","Franquicia":"C1011","WHSID":null,"IDSTORE":null,"STORENAME":null,"CorreoUsuario":"sistemaslerma@dormimundo.com.mx","WebTokenJWT":"Sistema","Status":"A"}
+2024-09-05 10:51:04 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 10:53:18 UserID=1Se Generan los listados de Menus
+2024-09-05 10:53:22 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 10:53:24 UserID=1
+2024-09-05 10:53:25 UserID=1Se Generan los listados de Menus
+2024-09-05 10:53:28 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 10:53:30 UserID=1
+2024-09-05 10:53:31 UserID=1Se Generan los listados de Menus
+2024-09-05 10:53:36 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 10:53:38 UserID=1
+2024-09-05 10:53:38 UserID=1Se Generan los listados de Menus
+2024-09-05 10:53:40 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 10:53:41 UserID=1
+2024-09-05 10:53:42 UserID=1Se Generan los listados de Menus
+2024-09-05 10:53:45 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 10:53:47 UserID=1
+2024-09-05 10:53:47 UserID=1Se Generan los listados de Menus
+2024-09-05 10:53:50 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 10:53:52 UserID=1
+2024-09-05 10:53:53 UserID=1Se Generan los listados de Menus
+2024-09-05 10:53:54 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 10:53:55 UserID=1
+2024-09-05 10:53:55 UserID=1Se Generan los listados de Menus
+2024-09-05 17:14:25 Entra Login-Login: no es vacio user
+2024-09-05 17:14:25 Entra Login-Login: no es null var Users = GetLogin(user);
+2024-09-05 17:14:25 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2024-09-05 17:14:25 1
+2024-09-05 17:14:25 Sistema
+2024-09-05 17:14:25 manager
+2024-09-05 17:15:28 Entra Login-Login: no es vacio user
+2024-09-05 17:15:28 Entra Login-Login: no es null var Users = GetLogin(user);
+2024-09-05 17:15:28 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2024-09-05 17:15:28 1
+2024-09-05 17:15:28 Sistema
+2024-09-05 17:15:28 manager
+2024-09-05 17:15:28 C1011
+2024-09-05 17:15:28 sistemaslerma@dormimundo.com.mx
+2024-09-05 17:15:28 AG
+2024-09-05 17:15:28 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:15:28 UserID=1
+2024-09-05 17:15:28 UserID=1Se Generan los listados de Menus
+2024-09-05 17:15:33 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:15:33 UserID=1
+2024-09-05 17:15:33 UserID=1Se Generan los listados de Menus
+2024-09-05 17:15:34 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:15:34 UserID=1
+2024-09-05 17:15:34 UserID=1Se Generan los listados de Menus
+2024-09-05 17:15:37 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:15:37 UserID=1
+2024-09-05 17:15:37 UserID=1Se Generan los listados de Menus
+2024-09-05 17:15:37 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:15:37 UserID=1
+2024-09-05 17:15:37 UserID=1Se Generan los listados de Menus
+2024-09-05 17:15:38 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:15:38 UserID=1
+2024-09-05 17:15:38 UserID=1Se Generan los listados de Menus
+2024-09-05 17:15:41 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:15:41 UserID=1
+2024-09-05 17:15:41 UserID=1Se Generan los listados de Menus
+2024-09-05 17:15:41 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:15:41 UserID=1
+2024-09-05 17:15:41 UserID=1Se Generan los listados de Menus
+2024-09-05 17:15:47 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:15:47 UserID=1
+2024-09-05 17:15:47 UserID=1Se Generan los listados de Menus
+2024-09-05 17:20:33 Entra Login-Login: no es vacio user
+2024-09-05 17:20:34 Entra Login-Login: no es null var Users = GetLogin(user);
+2024-09-05 17:20:34 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2024-09-05 17:20:34 1
+2024-09-05 17:20:34 Sistema
+2024-09-05 17:20:34 manager
+2024-09-05 17:20:34 C1011
+2024-09-05 17:20:34 sistemaslerma@dormimundo.com.mx
+2024-09-05 17:20:34 AG
+2024-09-05 17:20:34 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:20:34 UserID=1
+2024-09-05 17:20:34 UserID=1Se Generan los listados de Menus
+2024-09-05 17:20:38 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:20:38 UserID=1
+2024-09-05 17:20:38 UserID=1Se Generan los listados de Menus
+2024-09-05 17:21:21 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:21:21 UserID=1
+2024-09-05 17:21:21 UserID=1Se Generan los listados de Menus
+2024-09-05 17:21:22 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:21:22 UserID=1
+2024-09-05 17:21:22 UserID=1Se Generan los listados de Menus
+2024-09-05 17:21:24 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:21:24 UserID=1
+2024-09-05 17:21:24 UserID=1Se Generan los listados de Menus
+2024-09-05 17:21:25 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:21:25 UserID=1
+2024-09-05 17:21:25 UserID=1Se Generan los listados de Menus
+2024-09-05 17:21:25 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:21:25 UserID=1
+2024-09-05 17:21:25 UserID=1Se Generan los listados de Menus
+2024-09-05 17:21:26 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:21:26 UserID=1
+2024-09-05 17:21:26 UserID=1Se Generan los listados de Menus
+2024-09-05 17:21:29 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:21:29 UserID=1
+2024-09-05 17:21:29 UserID=1Se Generan los listados de Menus
+2024-09-05 17:21:29 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:21:29 UserID=1
+2024-09-05 17:21:29 UserID=1Se Generan los listados de Menus
+2024-09-05 17:23:21 Entra Login-Login: no es vacio user
+2024-09-05 17:23:21 Entra Login-Login: no es null var Users = GetLogin(user);
+2024-09-05 17:23:21 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2024-09-05 17:23:21 1
+2024-09-05 17:23:21 Sistema
+2024-09-05 17:23:21 manager
+2024-09-05 17:23:21 C1011
+2024-09-05 17:23:21 sistemaslerma@dormimundo.com.mx
+2024-09-05 17:23:21 AG
+2024-09-05 17:23:21 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:23:22 UserID=1
+2024-09-05 17:23:22 UserID=1Se Generan los listados de Menus
+2024-09-05 17:23:23 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:23:23 UserID=1
+2024-09-05 17:23:23 UserID=1Se Generan los listados de Menus
+2024-09-05 17:23:25 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:23:25 UserID=1
+2024-09-05 17:23:25 UserID=1Se Generan los listados de Menus
+2024-09-05 17:23:27 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:23:27 UserID=1
+2024-09-05 17:23:27 UserID=1Se Generan los listados de Menus
+2024-09-05 17:23:27 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:23:27 UserID=1
+2024-09-05 17:23:27 UserID=1Se Generan los listados de Menus
+2024-09-05 17:23:29 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:23:29 UserID=1
+2024-09-05 17:23:29 UserID=1Se Generan los listados de Menus
+2024-09-05 17:23:29 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:23:29 UserID=1
+2024-09-05 17:23:29 UserID=1Se Generan los listados de Menus
+2024-09-05 17:23:29 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:23:29 UserID=1
+2024-09-05 17:23:29 UserID=1Se Generan los listados de Menus
+2024-09-05 17:23:36 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:23:36 UserID=1
+2024-09-05 17:23:36 UserID=1Se Generan los listados de Menus
+2024-09-05 17:23:36 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:23:36 UserID=1
+2024-09-05 17:23:36 UserID=1Se Generan los listados de Menus
+2024-09-05 17:23:36 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:23:36 UserID=1
+2024-09-05 17:23:36 UserID=1Se Generan los listados de Menus
+2024-09-05 17:23:37 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:23:37 UserID=1
+2024-09-05 17:23:37 UserID=1Se Generan los listados de Menus
+2024-09-05 17:23:37 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:23:37 UserID=1
+2024-09-05 17:23:37 UserID=1Se Generan los listados de Menus
+2024-09-05 17:23:38 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:23:38 UserID=1
+2024-09-05 17:23:38 UserID=1Se Generan los listados de Menus
+2024-09-05 17:27:07 Entra Login-Login: no es vacio user
+2024-09-05 17:27:07 Entra Login-Login: no es null var Users = GetLogin(user);
+2024-09-05 17:27:07 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2024-09-05 17:27:07 1
+2024-09-05 17:27:07 Sistema
+2024-09-05 17:27:07 manager
+2024-09-05 17:27:07 C1011
+2024-09-05 17:27:07 sistemaslerma@dormimundo.com.mx
+2024-09-05 17:27:07 AG
+2024-09-05 17:27:07 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:27:07 UserID=1
+2024-09-05 17:27:07 UserID=1Se Generan los listados de Menus
+2024-09-05 17:27:11 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:27:11 UserID=1
+2024-09-05 17:27:11 UserID=1Se Generan los listados de Menus
+2024-09-05 17:27:12 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:27:12 UserID=1
+2024-09-05 17:27:12 UserID=1Se Generan los listados de Menus
+2024-09-05 17:27:14 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:27:14 UserID=1
+2024-09-05 17:27:14 UserID=1Se Generan los listados de Menus
+2024-09-05 17:27:14 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:27:14 UserID=1
+2024-09-05 17:27:14 UserID=1Se Generan los listados de Menus
+2024-09-05 17:34:23 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:34:23 UserID=1
+2024-09-05 17:34:26 UserID=1Se Generan los listados de Menus
+2024-09-05 17:34:26 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:34:26 UserID=1
+2024-09-05 17:34:29 UserID=1Se Generan los listados de Menus
+2024-09-05 17:34:44 Entra Login-Login: no es vacio user
+2024-09-05 17:34:44 Entra Login-Login: no es null var Users = GetLogin(user);
+2024-09-05 17:34:44 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2024-09-05 17:34:44 1
+2024-09-05 17:34:44 Sistema
+2024-09-05 17:34:44 manager
+2024-09-05 17:34:44 C1011
+2024-09-05 17:34:44 sistemaslerma@dormimundo.com.mx
+2024-09-05 17:34:44 AG
+2024-09-05 17:34:45 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:34:45 UserID=1
+2024-09-05 17:34:46 UserID=1Se Generan los listados de Menus
+2024-09-05 17:34:48 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:34:48 UserID=1
+2024-09-05 17:34:53 UserID=1Se Generan los listados de Menus
+2024-09-05 17:34:57 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:34:57 UserID=1
+2024-09-05 17:35:00 UserID=1Se Generan los listados de Menus
+2024-09-05 17:35:03 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:35:03 UserID=1
+2024-09-05 17:35:04 UserID=1Se Generan los listados de Menus
+2024-09-05 17:35:04 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:35:04 UserID=1
+2024-09-05 17:35:06 UserID=1Se Generan los listados de Menus
+2024-09-05 17:35:10 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:35:10 UserID=1
+2024-09-05 17:35:12 UserID=1Se Generan los listados de Menus
+2024-09-05 17:35:18 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:35:18 UserID=1
+2024-09-05 17:35:21 UserID=1Se Generan los listados de Menus
+2024-09-05 17:35:21 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:35:21 UserID=1
+2024-09-05 17:35:24 UserID=1Se Generan los listados de Menus
+2024-09-05 17:35:26 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:35:26 UserID=1
+2024-09-05 17:35:27 UserID=1Se Generan los listados de Menus
+2024-09-05 17:35:30 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:35:30 UserID=1
+2024-09-05 17:35:34 UserID=1Se Generan los listados de Menus
+2024-09-05 17:35:34 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-09-05 17:35:34 UserID=1
+2024-09-05 17:35:38 UserID=1Se Generan los listados de Menus

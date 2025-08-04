@@ -1,0 +1,75 @@
+﻿@*<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css" integrity="sha384-TX8t27EcRE3e/ihU7zmQxVncDAy5uIKz4rEkgIXeMed4M0jlfIDPvg6uqKI2xXr2" crossorigin="anonymous">*@
+
+<link href="~/Content/DataTables/css/jquery.dataTables.min.css" rel="stylesheet" />
+<link href="~/Content/DataTables/css/fixedHeader.bootstrap.min.css" rel="stylesheet" />
+<link href="~/Content/DataTables/css/responsive.bootstrap.min.css" rel="stylesheet" />
+<link href="~/Content/DataTables/css/responsive.dataTables.min.css" rel="stylesheet" />
+
+
+<article>
+    <div class="text-center col-lg-12">
+        @*<h1 id="BienvidoInicial" class="h1">Bienvenidos al Punto de Venta Dormimundo.</h1>*@
+    </div>
+</article>
+<section class="text-center">
+    <h2 id="Tienda" class="h2"></h2>
+    <h1 id="Bienvenido" class="h1 font-weight-bold" style="color:#007BFF">Bienvenidos al Punto de Venta Dormimundo</h1>
+    <h2 id="textoMarquesina" class="text-info h2"></h2>
+    <input type="hidden" name="txtIdStore" id="txtIdStore" />
+</section>
+
+<div class="container">
+    <div class="row text-center">
+        <div class="col-md-12">
+        </div>
+    </div>
+</div>
+
+<br />
+<div class="col-sm-12">
+    <table id="tbEnviosDelDia" class="table table-hover table-bordered" style="width:100%">
+        <thead class="table-info">
+            <tr>
+                <th>IdPedido</th>
+                <th>IdStore</th>
+                <th>PEDIDO</th>
+                <th>VENDEDOR</th>
+                <th>FECHA DE CREACION</th>
+                <th>TIENDA</th>
+                <th>ESTATUS</th>
+                <th>FECHA ENTREGA</th>
+                <th style="text-align:center;width:100px;">
+                    Imprimir <button type="button" data-func="dt-add" class="btn btn-success btn-xs dt-add">
+                        <span class="glyphicon glyphicon-plus" aria-hidden="true"></span>
+                    </button>
+                </th>
+            </tr>
+        </thead>
+    </table>
+</div>
+
+
+<script src="~/Scripts/jquery-3.6.0.min.js"></script>
+<script src="~/Scripts/jquery-ui-1.14.1.min.js"></script>
+
+
+<script src="~/Scripts/DataTables/jquery.dataTables.js"></script>
+<script src="~/Scripts/DataTables/dataTables.rowReorder.min.js"></script>
+<script src="~/Scripts/DataTables/dataTables.responsive.min.js"></script>
+<script src="~/Scripts/DataTables/responsive.bootstrap4.min.js"></script>
+<script src="~/Scripts/DataTables/dataTables.fixedHeader.min.js"></script>
+<script src="~/Scripts/DataTables/dataTables.fixedColumns.min.js"></script>
+
+@Scripts.Render("~/bundles/JqueryUI")
+@Scripts.Render("~/bundles/jquery")
+@Scripts.Render("~/bundles/DataTables")
+@Scripts.Render("~/bundles/scripts")
+
+
+<script>
+    function crearVenta() {
+        window.location.href = '@Url.Action("Index", "Ventas")';
+    }
+</script>
+
+

@@ -1,0 +1,78 @@
+﻿
+@{
+    ViewBag.Title = "CrearPregunta";
+}
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+@*CDN Bootstrap*@
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.css" integrity="sha512-3pIirOrwegjM6erE5gPSwkUzO+3cTjpnV9lexlNZqvupR64iZBnOOTiiLPb9M36zpMScbmUNIcHUqKD47M719g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+@*CDN DataTable*@
+<link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/1.13.1/css/jquery.dataTables.min.css">
+<link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/buttons/2.3.2/css/buttons.dataTables.min.css">
+
+
+<div class="container" id="checklistOperativa">
+    <div class="row">
+            <div class="col-sm-12 text-center" @*style="background-color: #266fc8"*@>
+                <h3 @*class="text-white"*@>
+                    Preguntas CheckList
+                </h3>
+            </div>
+        </div>
+        <br />
+
+    <div class="row" style="background-color:#ffffff;">
+        <div class="col-sm-7">
+            <div class="row">
+                <div class="col-sm-4">
+                    <strong><label>Pregunta</label></strong>
+                    <textarea type="text" class="form-control" placeholder="Ingrese la pregunta" id="pregunta"> </textarea>
+                    @*<input type="text" class="form-control" placeholder="Ingrese la pregunta" id="pregunta" />*@
+                </div>
+                <div class="col-sm-4">
+                    <strong><label>Descripción</label></strong>
+                    <textarea type="text" class="form-control" placeholder="Ingrese descripción" id="descripcion"> </textarea>
+                    @*<input type="text" class="form-control" placeholder="Ingrese la pregunta" id="descripcion" />*@
+                </div>
+                <div class="col-sm-4 text-center">
+                    <strong><label>Respuestas Defautl</label></strong>
+                    <br />
+                    <label style="margin-right:10px"><input type="button" class="btn btn-success" value="SI" disabled /></label>
+                    <label style="margin-right:10px"><input type="button" class="btn btn-danger" value="NO" disabled /></label>
+                    <label><input type="button" class="btn btn-warning" value="N/A" disabled /></label>
+                </div>
+            </div>
+            <div class="row mt-2">
+                <div class="col-sm-12 text-center">
+                    <button class="btn btn-primary" onclick="CrearPrgeunta()">Guardar Pregunta CheckList</button>
+                </div>
+            </div>
+            <br />
+        </div>
+
+
+        <div class="col-sm-5">
+            <div class="row">
+                <div class="col-sm-12">
+                    <table class="table table-hover table-bordered table-primary" id="tablaPreguntas">
+                        <thead>
+                            <tr class="text-center">
+                                <th style="width:90%">PREGUNTAS</th>
+                                <th>ACCIONES</th>
+                            </tr>
+                        </thead>
+                        <tbody style="font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif">
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <hr />
+
+</div>
+
+<script src="~/Scripts/jquery-3.6.0.min.js"></script>
+<script src="~/Scripts/POS/PreguntasVentum.js"></script>

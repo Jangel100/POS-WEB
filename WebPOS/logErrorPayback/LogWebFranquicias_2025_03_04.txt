@@ -1,0 +1,7 @@
+2025-03-04 16:48:17 Crear venta nueva tienda: 569
+2025-03-04 16:52:42 Error en metodo AddSale: System.NullReferenceException: Referencia a objeto no establecida como instancia de un objeto.   en WebPOS.Controllers.VentasFranquicias.VentasFranquiciasController.AddSale(String Paymentscap) en C:\Desarrollos\CODIGO POS PRODUCTIVO 2025\WEB-POS\WebPOS\Controllers\VentasFranquicias\VentasFranquiciasController.cs:línea 280
+2025-03-04 16:54:08 Crear venta nueva tienda: 569
+2025-03-04 17:15:13 Error en metodo AddSale: System.NullReferenceException: Referencia a objeto no establecida como instancia de un objeto.   en WebPOS.Controllers.VentasFranquicias.VentasFranquiciasController.AddSale(String Paymentscap) en C:\Desarrollos\CODIGO POS PRODUCTIVO 2025\WEB-POS\WebPOS\Controllers\VentasFranquicias\VentasFranquiciasController.cs:línea 280
+2025-03-04 17:16:49 Crear venta nueva tienda: 569
+2025-03-04 17:39:08 Crear venta nueva tienda: 569
+2025-03-04 17:53:30 Crear venta nueva tienda: 569

@@ -1,0 +1,5 @@
+2024-02-06 11:47:37 Crear venta nueva tienda: 204
+2024-02-06 11:58:19 Crear venta nueva tienda: 204
+2024-02-06 12:00:04 Crear venta nueva tienda: 204
+2024-02-06 12:14:23 Crear venta nueva tienda: 204
+2024-02-06 12:18:49 Crear venta nueva tienda: 204

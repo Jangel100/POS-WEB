@@ -1,0 +1,40 @@
+2024-05-16 10:07:53 Inicia Creación de Transaccion para insertar una cotizacion
+2024-05-16 10:07:53 Error al insertar una cotización: 
+2024-05-16 10:15:59 Inicia Creación de Transaccion para insertar una cotizacion
+2024-05-16 10:17:05 Error al insertar una cotización: 
+2024-05-16 10:17:55 Error al insertar una cotización: 
+2024-05-16 10:26:34 Inicia Creación de Transaccion para insertar una cotizacion
+2024-05-16 10:28:56 Inicia Creación de Transaccion para insertar una cotizacion
+2024-05-16 10:34:03 Inicia Creación de Transaccion para insertar una cotizacion
+2024-05-16 10:39:02 Inicia Creación de Transaccion para insertar una cotizacion
+2024-05-16 10:39:02 Error al insertar una cotización: 
+2024-05-16 10:40:20 Inicia Creación de Transaccion para insertar una cotizacion
+2024-05-16 10:42:06 Crear venta nueva tienda: 5
+2024-05-16 10:42:10 Inicia Creación de Transaccion para insertar venta
+2024-05-16 10:43:16 descarga pdf idventa: 246021
+2024-05-16 10:44:23 Error al descargar pdf idventa: 246021ERROR: No se puede cargar el archivo o ensamblado 'CrystalDecisions.ReportAppServer.CubeDefModel, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304' ni una de sus dependencias. El sistema no puede encontrar el archivo especificado.
+2024-05-16 11:07:11 descarga pdf idCotizacion: 6
+2024-05-16 11:46:07 descarga pdf idCotizacion: 4
+2024-05-16 11:47:23 Error al descargar pdf idcotizacion: 4ERROR: Error en archivo CotizacionDormimundo 16116_25860_{300CF50B-C6B4-4B06-AE47-0065BD8C54C3}.rpt:
+No se puede conectar: parámetros de conexión incorrectos.
+2024-05-16 11:50:01 descarga pdf idCotizacion: 4
+2024-05-16 11:50:25 Error al descargar pdf idcotizacion: 4ERROR: Error en archivo CotizacionDormimundo 16116_29692_{62120B03-2484-4425-87C2-6D927508C9E3}.rpt:
+No se puede conectar: parámetros de conexión incorrectos.
+2024-05-16 11:52:03 descarga pdf idCotizacion: 4
+2024-05-16 11:52:51 Error al descargar pdf idcotizacion: 4ERROR: Error en archivo CotizacionDormimundo 30628_16904_{DAB1367F-04EE-40DF-ACB0-B2B209E0184D}.rpt:
+No se puede conectar: parámetros de conexión incorrectos.
+2024-05-16 11:52:54 descarga pdf idCotizacion: 4
+2024-05-16 11:54:04 Error al descargar pdf idcotizacion: 4ERROR: Error en archivo CotizacionDormimundo 30628_23104_{0261218D-6363-4102-B29C-56CF31F7D3E5}.rpt:
+No se puede conectar: parámetros de conexión incorrectos.
+2024-05-16 11:56:17 descarga pdf idCotizacion: 4
+2024-05-16 11:57:02 Error al descargar pdf idcotizacion: 4ERROR: Error en archivo CotizacionDormimundo 30968_32604_{85667E63-7D1B-4C94-8AA1-08F469C7DCF1}.rpt:
+No se puede conectar: parámetros de conexión incorrectos.
+2024-05-16 11:59:54 descarga pdf idCotizacion: 5
+2024-05-16 12:00:39 Error al descargar pdf idcotizacion: 5ERROR: Error en archivo CotizacionDormimundo 1744_4144_{341EE9D3-AF81-41A8-89BF-C75759304269}.rpt:
+No se puede conectar: parámetros de conexión incorrectos.
+2024-05-16 12:00:59 descarga pdf idCotizacion: 6
+2024-05-16 12:01:44 Error al descargar pdf idcotizacion: 6ERROR: Error en archivo CotizacionDormimundo 1744_4036_{533C9F68-82B6-48D1-8922-35ED96834749}.rpt:
+No se puede conectar: parámetros de conexión incorrectos.
+2024-05-16 12:04:28 descarga pdf idCotizacion: 5
+2024-05-16 12:04:48 Error al descargar pdf idcotizacion: 5ERROR: Error en archivo CotizacionDormimundo 33472_33012_{1F2CDC0E-9A40-40C4-BD37-3CF2E30618F8}.rpt:
+No se puede conectar: parámetros de conexión incorrectos.

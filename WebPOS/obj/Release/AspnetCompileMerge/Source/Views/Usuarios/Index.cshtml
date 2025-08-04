@@ -1,0 +1,272 @@
+﻿
+@{
+    ViewBag.Title = "Index";
+}
+
+<link href="~/Content/DataTables/css/jquery.dataTables.min.css" rel="stylesheet" />
+<link href="~/Content/DataTables/css/responsive.bootstrap.min.css" rel="stylesheet" />
+<link href="~/Content/DataTables/css/fixedHeader.bootstrap4.min.css" rel="stylesheet" />
+<link href="~/Content/DataTables/css/responsive.dataTables.min.css" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+    .icon-button {
+        background-color: #007BFF;
+        border: none;
+        border-radius: 6px;
+        padding: 4px;
+        cursor: pointer;
+        transition: background-color 0.2s ease;
+        width: 32px;
+        height: 32px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+        .icon-button:hover {
+            background-color: #005FCC;
+        }
+
+    .icon-wrapper {
+        position: relative;
+        width: 20px;
+        height: 20px;
+    }
+
+    .user-icon {
+        font-size: 10px;
+        color: white;
+        position: absolute;
+        top: 5px;
+        left: 5px;
+        z-index: 2;
+    }
+
+    .arrow-icon {
+        font-size: 20px;
+        color: white;
+        position: absolute;
+        top: 0;
+        left: 0;
+        transform: rotate(40deg);
+        opacity: 0.95;
+    }
+
+    .contenedor {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+</style>
+
+<div class="container-fluid">
+    <div class="card">
+        <div class="card-header" style="padding: 0.25rem 0.25rem !important;">
+            <span class="float-center">
+                <strong>Usuarios</strong>
+            </span>
+        </div>
+        <div class="card-body ">
+            <div class="row">
+                <div class="col-md-2">
+                    <button class="btn btn-success" id="btnAddUsuarios">Agregar Usuario</button>
+                </div>
+            </div>
+            <br />
+
+            <div class="row">
+                @Html.Partial("../ViewPartial/Configuracion/_PartialUsuarios")
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="~/Scripts/jquery-3.6.0.min.js"></script>
+
+<script>
+    Usuarios = {
+        Add: function () {
+            $("#btnAddUsuarios").on("click", function () {
+                window.location.href = "/Usuarios/Add";
+            });
+        },
+        Consult: function () {
+            Usuarios.GetUsuarios();
+        },
+        Modify: function (AdminUserID) {
+            window.location.href = "/Usuarios/Modify?AdminUserID=" + AdminUserID + "&Action=Edit";
+
+        },
+        CambiarStatus: function (AdminUserID) {
+
+            Swal.fire({
+                title: "¿Desea cambiar de status al usuario?",
+                icon: "question",
+                showCancelButton: true,
+                confirmButtonText: "Realizar actualización",
+                cancelButtonText: "Cancelar",
+            }).then((result) => {
+                /* Read more about isConfirmed, isDenied below */
+                if (result.isConfirmed) {
+                    let datos = {
+                        "idUsuario": AdminUserID
+                    }
+                    $.ajax({
+                        type: "POST",
+                        url: "/Usuarios/EditStatus",
+                        data: datos,
+                        success: (result) => {
+                            if (result == 'ok') {         
+                                
+                                Usuarios.GetListSuccess();
+
+                                Swal.fire({
+                                    title: "OK!",
+                                    text: "Se actualizo el status!",
+                                    icon: "success",
+                                    confirmButtonText: "Continuar",
+                                }).then((resul) => {
+                                });
+                            }
+                            else {
+                                Swal.fire({
+                                    title: "Ocurrio un error!",
+                                    text: "No se pudo realizar la actualización!",
+                                    icon: "error",
+                                    confirmButtonText: "Continuar",
+                                }).then((resul) => {
+                                });
+
+                            }
+                        }
+                        , error: (result) => {
+                            Swal.fire({
+                                title: "Ocurrio un error!",
+                                text: "No se pudo realizar la actualización!",
+                                icon: "error",
+                                confirmButtonText: "Continuar",
+                            }).then((resul) => {
+                                location.reload();
+                            });
+                        }
+                    });
+                }
+            });
+
+        },
+        Delete: function () {
+
+        },
+        GetUsuarios: function () {
+            Usuarios.GetListSuccess();
+        },
+        GetListSuccess: function () {
+
+            var spanish = {
+                "processing": "Procesando...",
+                "lengthMenu": "Mostrar _MENU_ registros",
+                "zeroRecords": "No se encontraron resultados",
+                "emptyTable": "Ningún dato disponible en esta tabla",
+                "info": "Mostrando registros del _START_ al _END_ de un total de _TOTAL_ registros",
+                "infoEmpty": "Mostrando registros del 0 al 0 de un total de 0 registros",
+                "infoFiltered": "(filtrado de un total de _MAX_ registros)",
+                "search": "Buscar usuario:",
+                "infoThousands": ",",
+                "loadingRecords": "Cargando...",
+                "oPaginate": {
+                    "sFirst": "Primero",
+                    "sLast": "Último",
+                    "sNext": "Siguiente",
+                    "sPrevious": "Anterior"
+                },
+                " oAria ": {
+                    " sSortAscending ": ": Activar para ordenar la columna de manera ascendente ",
+                    " sSortDescending ": ": Activar para ordenar la columna de manera descendente "
+                }
+            }
+
+            var table = $('#tbConsultaUsuarios').dataTable({
+                destroy: true,
+                language: spanish,
+                ajax:
+                {
+                    type: "POST",
+                    url: '/Usuarios/GetConsultaUsuarios',
+                    dataType: "json"
+                },
+                'columns': [
+                    { "data": "AdminUserID", "autoWidth": true },
+                    { "data": "Usuario", "autoWidth": true },
+                    { "data": "Rol", "autoWidth": true },
+                    {
+                        "data": "Estatus",
+                        "autoWidth": true,
+                        "render": function (data, type, row, meta) {
+                            if (data === "Activo") {
+                                return "Activo &nbsp;&nbsp;   <i class='fas fa-plus-circle' style='font-size:30px;color:green'></i>";
+                            } else if (data === "Inactivo") {
+                                
+                                return "Inactivo&nbsp;   <i class='fas fa-minus-circle' style='font-size:30px;color:red'></i>";
+                            } else {
+                                return data; // si no es ninguno, muestra el texto tal cual
+                            }
+                        }
+                    },
+                    {
+                        "render": function (data, type, row) {
+                            return '<a id="myLink" href="#" onclick="Usuarios.Modify(' + row.AdminUserID + ');"> <button class="btn btn-sm btn-info" title="Editar usuario"><i class="fa fa-pencil-square-o mt-1 mb-1" aria-hidden="true"></i></button> </a>';
+                        }
+                    },
+                    {
+                        "render": function (data, type, row) {
+                            return '<div class="contenedor"> <a id="myLink2" href="#" onclick="Usuarios.CambiarStatus(' + row.AdminUserID + ');"> <button class="icon-button" title="Actualizar usuario"> <span class="icon-wrapper"> <i class="fa-solid fa-arrow-rotate-right arrow-icon"> </i> <i class="fa-solid fa-user user-icon"></i> </span> </button> </a></div>';
+                        }
+                    }
+                ],
+                "columnDefs": [
+                    { "searchable": true, "orderable": true, targets: "_all" },
+                    { "className": "text-center custom-middle-align", targets: "_all" }
+
+                ],
+                "processing": true,
+                "pageLength": 15,
+                "lengthChange": false,
+                "responsive": true,
+                "rowReorder": {
+                    "selector": 'td:nth-child(2)'
+                },
+                "fixedHeader": {
+                    "header": true
+                },
+                "dom": 'Bfrtip'
+            });
+
+            //new $.fn.dataTable.FixedHeader(table);
+        }
+    };
+
+    $(document).ready(function () {
+        Usuarios.Consult();
+        Usuarios.Add();
+    });
+</script>
+
+
+
+<script src="~/Scripts/DataTables/jquery.dataTables.js"></script>
+<script src="~/Scripts/DataTables/dataTables.rowReorder.min.js"></script>
+<script src="~/Scripts/DataTables/dataTables.responsive.min.js"></script>
+<script src="~/Scripts/DataTables/responsive.bootstrap4.min.js"></script>
+<script src="~/Scripts/DataTables/dataTables.fixedHeader.min.js"></script>
+<script src="~/Scripts/DataTables/dataTables.fixedColumns.min.js"></script>
+
+
+@*@Scripts.Render("~/bundles/jquery")
+    @Scripts.Render("~/bundles/bootstrap")
+    @Scripts.Render("~/bundles/DataTables")
+    @Scripts.Render("~/bundles/scripts")*@

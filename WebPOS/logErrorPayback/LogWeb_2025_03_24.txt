@@ -1,0 +1,58 @@
+2025-03-24 13:25:24 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-03-24 13:25:24 1
+2025-03-24 13:25:25 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-03-24 13:25:25 UserID=1Se Generan los listados de Menus
+2025-03-24 13:25:33 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-03-24 13:25:33 UserID=1Se Generan los listados de Menus
+2025-03-24 13:25:36 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-03-24 13:25:36 UserID=1Se Generan los listados de Menus
+2025-03-24 13:25:38 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-03-24 13:25:38 UserID=1Se Generan los listados de Menus
+2025-03-24 13:25:39 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-03-24 13:25:39 UserID=1Se Generan los listados de Menus
+2025-03-24 13:25:49 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-03-24 13:25:49 UserID=1Se Generan los listados de Menus
+2025-03-24 13:25:59 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-03-24 13:25:59 UserID=1Se Generan los listados de Menus
+2025-03-24 13:26:00 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-03-24 13:26:00 UserID=1Se Generan los listados de Menus
+2025-03-24 13:26:05 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-03-24 13:26:05 UserID=1Se Generan los listados de Menus
+2025-03-24 13:26:07 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-03-24 13:26:07 UserID=1Se Generan los listados de Menus
+2025-03-24 13:26:08 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-03-24 13:26:08 UserID=1Se Generan los listados de Menus
+2025-03-24 13:26:09 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-03-24 13:26:09 UserID=1Se Generan los listados de Menus
+2025-03-24 13:26:11 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-03-24 13:26:11 UserID=1Se Generan los listados de Menus
+2025-03-24 13:26:12 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-03-24 13:26:12 UserID=1Se Generan los listados de Menus
+2025-03-24 13:26:22 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-03-24 13:26:22 UserID=1Se Generan los listados de Menus
+2025-03-24 13:26:25 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-03-24 13:26:25 UserID=1Se Generan los listados de Menus
+2025-03-24 13:26:32 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-03-24 13:26:32 UserID=1Se Generan los listados de Menus
+2025-03-24 13:26:34 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-03-24 13:26:34 UserID=1Se Generan los listados de Menus
+2025-03-24 13:26:38 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-03-24 13:26:38 UserID=1Se Generan los listados de Menus
+2025-03-24 13:27:02 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-03-24 13:27:02 UserID=1Se Generan los listados de Menus
+2025-03-24 13:27:05 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-03-24 13:27:05 UserID=1Se Generan los listados de Menus
+2025-03-24 13:27:08 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-03-24 13:27:08 UserID=1Se Generan los listados de Menus
+2025-03-24 13:31:47 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-03-24 13:31:47 UserID=1Se Generan los listados de Menus
+2025-03-24 13:31:48 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-03-24 13:31:48 UserID=1Se Generan los listados de Menus
+2025-03-24 13:35:09 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-03-24 13:35:09 UserID=1Se Generan los listados de Menus
+2025-03-24 13:57:39 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-03-24 13:57:39 1
+2025-03-24 13:57:39 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-03-24 13:57:40 UserID=1Se Generan los listados de Menus
+2025-03-24 13:57:44 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-03-24 13:57:44 UserID=1Se Generan los listados de Menus

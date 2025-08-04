@@ -1,0 +1,7 @@
+2023-08-04 10:10:00 Inicia Creación de Transaccion para insertar una cotizacion
+2023-08-04 10:10:02 Error al insertar una cotización: 
+2023-08-04 10:22:10 Inicia Creación de Transaccion para insertar una cotizacion
+2023-08-04 10:36:56 Inicia Creación de Transaccion para insertar una cotizacion
+2023-08-04 10:37:13 descarga pdf idCotizacion: 7
+2023-08-04 11:09:53 descarga pdf idCotizacion: 7
+2023-08-04 11:12:51 descarga pdf idCotizacion: 7

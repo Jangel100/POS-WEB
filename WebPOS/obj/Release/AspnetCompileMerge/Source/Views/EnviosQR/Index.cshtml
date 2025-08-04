@@ -1,0 +1,202 @@
+﻿@using Entities.Models.EnviosQR
+@{
+    Layout = null;
+    List<EnviosDetalle> listaDetalle = ViewBag.DetallesEnvio;
+    EnviosEncabezado envioEncabezado = ViewBag.EnviosEncabezado;
+}
+
+@*CDN Bootstrap*@
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.css" integrity="sha512-3pIirOrwegjM6erE5gPSwkUzO+3cTjpnV9lexlNZqvupR64iZBnOOTiiLPb9M36zpMScbmUNIcHUqKD47M719g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<br />
+
+<div style="padding: 0 2.5% 0 2.5%">
+    <section class="row text-center" aria-labelledby="aspnetTitle" style="background-color:#0094ff">
+        <h1 class="text-white">Traspasos QR Franquicias Dormimundo</h1>
+    </section>
+    <div class="row">
+        <div class="col">
+            <label style="font-size:12px">Id Envío</label>
+            <input type="text" class="form-control" disabled value="@envioEncabezado.IDEnvio" id="IDEnvio" />
+        </div>
+        <div class="col">
+            <label style="font-size:12px">Id Sap</label>
+            <input type="text" class="form-control" disabled value="@envioEncabezado.idSap" />
+        </div>
+        <div class="col">
+            <label style="font-size:12px">Fecha Envío:</label>
+            <input type="text" class="form-control" disabled value="@envioEncabezado.fechaEnvio" />
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col">
+            <label style="font-size:12px">Status:</label>
+            <input type="text" class="form-control" disabled value="@envioEncabezado.status" id="Status" />
+        </div>
+        <div class="col">
+            <label style="font-size:12px">Bodega Origen:</label>
+            <input type="text" class="form-control" disabled value="@listaDetalle[0].nombreOrigen #@listaDetalle[0].tiendaOrigen" id="BodegaOrigen" />
+        </div>
+        <div class="col">
+            <label style="font-size:12px">Bodega Destino:</label>
+            <input type="text" class="form-control" disabled value="@listaDetalle[0].nombreDestino #@listaDetalle[0].tiendaDestino" id="BodegaDestino" />
+        </div>
+    </div>
+
+    <input type="text" class="form-control" style=" display:none" id="geolocalizacion" />
+
+    <hr />
+
+    <div class="row">
+        <div class="table-responsive">
+            <table class="table table-hover table-striped" style="font-size:16px; table-layout:auto; " id="tablaQrArticulos">
+                <thead>
+                    <tr style="background-color:#0094ff" class="text-center text-white">
+                        @*<th>Linea</th>*@
+                        <th>Artículo</th>
+                        <th>Cantidad</th>
+                        <th>Cantidad Aceptada</th>
+                        @*<th>Bodega Origen</th>*@
+                        @*<th>Bodega Destino</th>*@
+                    </tr>
+                </thead>
+                <tbody id="tabla">
+
+                    @foreach (var item in listaDetalle)
+                    {
+                        <tr>
+                            <td style="display: none">@item.linea</td>
+                            <td class="text-left">&emsp;&emsp; @item.nombreArticulo</td>
+                            <td class="text-center">@item.cantidad</td>
+                            <td class="text-center"><input type="number" class="form-control form-control-sm mx-auto" style="width: 50%; text-align:center" value="@item.cantidad" id="@item.linea" maxlength="@item.cantidad" /> </td>
+                            <td style="display: none">@item.tiendaOrigen </td>
+                            <td style="display: none">@item.nombreOrigen </td>
+                            <td style="display: none">@item.tiendaDestino</td>
+                            <td style="display: none">@item.nombreDestino</td>
+                        </tr>
+                    }
+
+
+                    @*<tr>
+                            <td>1</td>
+                            <td>Almohada delcro</td>
+                            <td>12</td>
+                            <td><input type="number" class="form-control" style="width:60px" /></td>
+                            <td></td>
+                            <td></td>
+                        </tr>*@
+
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <br />
+
+    <div class="row">
+        <div class="col-sm-4">
+            <label>Comentarios:</label>
+            <textarea rows="4" cols="50" class="form-control" value="@envioEncabezado.comentarios" id="qrComentarios">
+            </textarea>
+        </div>
+    </div>
+    <br />
+
+
+
+    @if (envioEncabezado.status == "O" || envioEncabezado.status == "E")
+    {
+        <div class="row text-center">
+            <button class="btn btn-success" onclick="CambiarStatus()">Entregar Mercancía</button>
+        </div>
+    }
+    else if (envioEncabezado.status == "C" || envioEncabezado.status == "P")
+    {
+        <div class="row text-center">
+            <button class="btn btn-success" onclick="CambiarStatus()">Recibir Mercancía</button>
+        </div>
+    }
+    else if (envioEncabezado.status == "RS")
+    {
+
+        <section class="row text-center" aria-labelledby="aspnetTitle" style="background-color:#0094ff">
+            <h1 class="text-white">El traspaso QR ya está completado.</h1>
+        </section>
+    }
+
+
+    <br />
+    <br />
+    <br />
+
+</div>
+
+<input type="text" id="idUsuarioEQR" style="display:none" value="0" />
+
+<!-- Button trigger modal -->
+@*<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#staticBackdrop">
+        Launch static backdrop modal
+    </button>*@
+<!-- Modal -->
+<div class="modal fade" id="staticBackdropEnvioQR" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropEnvioQRLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content" style="background-color: #008DEE">
+            <div class="modal-header">
+                <div class="row text-center">
+                    <h5 class="modal-title text-light" id="staticBackdropEnvioQRLabel">Entregas Traspasos QR</h5>
+                </div>
+            </div>
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="row">
+                            <div class="col-md-1">
+
+                            </div>
+                            <div class="col-md-2 text-center" style="align-content:center">
+                                <i class="fa-solid fa-user"></i>
+                            </div>
+                            <div class="col-md-7">
+                                <input type="text" class="form-control" id="usuarioEQR" placeholder="Usuario" />
+                            </div>
+                            <div class="col-md-1">
+
+                            </div>
+                        </div>
+                    </div>
+                    <br />
+                    <br />
+                    <div class="col-md-12">
+                        <div class="row">
+                            <div class="col-md-1">
+
+                            </div>
+                            <div class="col-md-2 text-center" style="align-content:center">
+                                <label><i class="fa-solid fa-key"></i></label>
+                            </div>
+                            <div class="col-md-7">
+                                <input type="password" class="form-control" id="contraseñaEQR" placeholder="Contraseña" />
+                            </div>
+                            <div class="col-md-1">
+
+                            </div>
+                        </div>
+                    </div>
+                    <br />
+                    <br />
+                </div>
+            </div>
+            <div class="modal-footer">
+                <div class="col-md-12 text-center">
+                    <button type="button" class="btn btn-danger" onclick="LogEntregaQR()">Ingresar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="~/Scripts/jquery-3.6.0.min.js"></script>
+<script src="~/Scripts/POS/EnviosQRs.js"></script>

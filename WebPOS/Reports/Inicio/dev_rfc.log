@@ -1,0 +1,20 @@
+
+**** Log file opened at 2024-06-11 09:17:27.585509 UTC-06:00 (Hora estándar central (México)), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 12
+Compilation date          : Jul  7 2023 22:54:54
+CPIC library              : 753.2023.07.06 version 3
+NI library                : 40
+Kernel Release            : 753 Patch Level 1216
+Current working directory : C:\inetpub\wwwroot\WEB POS PRODUCTIVO\Reports\Inicio
+Program                   : crw64
+Process ID                : 18640
+User                      : admin
+Hardware                  : PC with Windows NT 30x AMD64 Level 6 (Mod 143 Step 8)
+Operating_system          : Windows NT 10.0
+Hostname                  : DELLFDO
+IP address                : 10.0.128.110
+IPv6 address              : fe80::325d:91c2:ee9f:a4a3
+Global trace level        : 0
+
+2024-06-11 09:17:27.572873 [21680] >> Info entry
+	Did not find config file C:\inetpub\wwwroot\WEB POS PRODUCTIVO\Reports\Inicio\sapnwrfc.ini.

@@ -1,0 +1,21 @@
+2023-11-17 09:53:29 descarga pdf idCotizacion: 1
+2023-11-17 09:53:42 Error al descargar pdf idcotizacion: 1ERROR: No se pudo conectar con la base de datos.
+2023-11-17 10:36:17 descarga pdf idCotizacion: 1
+2023-11-17 10:39:04 Error al descargar pdf idcotizacion: 1ERROR: No se pudo conectar con la base de datos.
+2023-11-17 10:44:21 descarga pdf idCotizacion: 1
+2023-11-17 10:44:35 Error al descargar pdf idcotizacion: 1ERROR: No se pudo conectar con la base de datos.
+2023-11-17 10:44:55 descarga pdf idCotizacion: 1
+2023-11-17 10:47:21 descarga pdf idCotizacion: 1
+2023-11-17 10:48:28 Error al descargar pdf idcotizacion: 1ERROR: No se pudo conectar con la base de datos.
+2023-11-17 11:06:38 descarga pdf idCotizacion: 1
+2023-11-17 11:07:05 Error al descargar pdf idcotizacion: 1ERROR: No se pudo conectar con la base de datos.
+2023-11-17 11:07:24 descarga pdf idCotizacion: 1
+2023-11-17 11:10:14 Error al descargar pdf idcotizacion: 1ERROR: No se pudo conectar con la base de datos.
+2023-11-17 11:10:40 descarga pdf idCotizacion: 1
+2023-11-17 12:18:12 descarga pdf idCotizacion: 1
+2023-11-17 12:18:26 Error al descargar pdf idcotizacion: 1ERROR: No se pudo conectar con la base de datos.
+2023-11-17 12:23:35 descarga pdf idCotizacion: 1
+2023-11-17 12:23:38 Error al descargar pdf idcotizacion: 1ERROR: No se pudo conectar con la base de datos.
+2023-11-17 19:09:01 descarga pdf idventa: 319347
+2023-11-17 19:19:04 descarga pdf idventa: 319347
+2023-11-17 19:29:45 descarga pdf idventa: 319347

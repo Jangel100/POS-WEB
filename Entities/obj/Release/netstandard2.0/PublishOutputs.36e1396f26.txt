@@ -1,0 +1,6 @@
+C:\Users\Admin\Desktop\Proyectos back antes de garantia - copia\Publish\Entities.dll
+C:\Users\Admin\Desktop\Proyectos back antes de garantia - copia\Publish\Entities.deps.json
+C:\Users\Admin\Desktop\Proyectos back antes de garantia - copia\Publish\Entities.pdb
+C:\Users\Admin\Desktop\Proyectos back antes de garantia - copia\Publish\System.ComponentModel.DataAnnotations.dll
+C:\Users\Admin\Desktop\Proyectos back antes de garantia - copia\Publish\System.Configuration.dll
+C:\Users\Admin\Desktop\Proyectos back antes de garantia - copia\Publish\System.Security.dll

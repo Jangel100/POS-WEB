@@ -1,0 +1,2 @@
+2025-04-04 11:51:31 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-04-04 11:51:32 Entra Controlador:CustomAuthorizeAttribute- (string.IsNullOrEmpty(SessionPersister.TypeRole):

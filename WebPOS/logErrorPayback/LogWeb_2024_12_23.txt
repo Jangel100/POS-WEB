@@ -1,0 +1,24 @@
+2024-12-23 12:42:35 Entra Login-Login: no es vacio user
+2024-12-23 12:42:36 Entra Login-Login: no es null var Users = GetLogin(user);
+2024-12-23 12:42:36 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2024-12-23 12:42:36 1
+2024-12-23 12:42:36 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-12-23 12:42:36 UserID=1Se Generan los listados de Menus
+2024-12-23 12:42:41 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-12-23 12:42:41 UserID=1Se Generan los listados de Menus
+2024-12-23 12:43:04 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-12-23 12:43:04 UserID=1Se Generan los listados de Menus
+2024-12-23 12:43:12 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-12-23 12:43:12 UserID=1Se Generan los listados de Menus
+2024-12-23 12:43:20 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-12-23 12:43:20 UserID=1Se Generan los listados de Menus
+2024-12-23 12:43:26 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-12-23 12:43:26 UserID=1Se Generan los listados de Menus
+2024-12-23 12:43:41 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-12-23 12:43:41 UserID=1Se Generan los listados de Menus
+2024-12-23 12:52:51 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-12-23 12:52:51 UserID=1Se Generan los listados de Menus
+2024-12-23 12:53:01 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-12-23 12:53:01 UserID=1Se Generan los listados de Menus
+2024-12-23 12:53:02 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-12-23 12:53:02 UserID=1Se Generan los listados de Menus

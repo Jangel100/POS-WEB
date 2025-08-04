@@ -1,0 +1,178 @@
+﻿@using WebPOS.Security
+
+<div class="modal fade" id="FranquiciaModal" tabindex="-1" role="dialog" aria-labelledby="FranquiciaModalLabel" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <span class="input-group-addon"><i class="fa fa-shopping-cart" aria-hidden="true"> </i>  <label class="modal-title" id="FranquiciaModalLabel">Para iniciar debe de seleccionar una Tienda</label></span>
+                @*<button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>*@
+            </div>
+            @if (SessionPersister.TypeRole == "US" ||
+                SessionPersister.TypeRole == "AF" ||
+                SessionPersister.TypeRole == "LC" ||
+                SessionPersister.TypeRole == "VL" ||
+                SessionPersister.TypeRole == "AG2" ||
+                SessionPersister.TypeRole == "AG3" ||
+                SessionPersister.TypeRole == "AG4" ||
+                SessionPersister.TypeRole == "TO"
+                )
+            {
+                <div class="modal-body">
+                    <div class="form-group">
+                        <div class="row">
+                            <div class="col-md-2">
+                                <label for="cmbFranTienda" class="col-form-label">Tienda:</label>
+                            </div>
+                            <div class="col-md-10">
+                                <select class="form-control" id="cmbFranTienda">
+                                    <option>Seleccione una Tienda..</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <input hidden id="ActiveUS" value="2" />
+            }
+            @if (SessionPersister.TypeRole == "AG")
+            {
+                <div class="modal-body">
+                    <div class="form-group">
+                        <div class="row">
+                            <div class="col-md-3">
+                                <label for="cmbFranquicia" class="col-form-label">Franquicia:</label>
+                            </div>
+                            <div class="col-md-9">
+                                <select class="form-control" id="cmbFranquicia">
+                                    <option>Seleccione una Franquicia..</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-body">
+                    <div class="form-group">
+                        <div class="row">
+                            <div class="col-md-2">
+                                <label for="cmbTienda">Tienda:</label>
+                            </div>
+                            <div class="col-md-10">
+                                <select class="form-control" id="cmbTienda">
+                                    <option>Seleccione una Tienda..</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <input hidden id="ActiveUS" value="1" />
+
+            }
+        </div>
+    </div>
+</div>
+
+
+
+
+<!-- Button trigger modal -->
+@*<button type="button" class="btn btn-primary" data-toggle="modal" data-target="#modalPreguntasVentum">
+    Launch static backdrop modal
+</button>*@
+
+<!-- Modal -->
+<!--<div class="modal fade" id="modalPreguntasVentum" data-backdrop="static" data-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header" style="background-color: #0088cc">
+                <h4 class="modal-title text-white" id="staticBackdropLabel">CheckList Diario</h4>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-sm-6">
+                        <label id="labelPregunta1"></label>
+                        <input type="text" id="pregunta1" style="display:none;" />
+                    </div>
+                    <div class="col-sm-6">
+                        <select class="form-control" id="respuesta1">
+                            <option value="">--Seleccione respuesta--</option>
+                            <option value="SI">SI</option>
+                            <option value="NO">NO</option>
+                            <option value="N/A">N/A (No Aplica)</option>
+                        </select>
+                    </div>
+                </div>
+                <hr />
+                <div class="row">
+                    <div class="col-sm-6">
+                        <label id="labelPregunta2"></label>
+                        <input type="text" id="pregunta2" style="display:none;" />
+                    </div>
+                    <div class="col-sm-6">
+                        <select class="form-control" id="respuesta2">
+                            <option value="">--Seleccione respuesta--</option>
+                            <option value="SI">SI</option>
+                            <option value="NO">NO</option>
+                            <option value="N/A">N/A (No Aplica)</option>
+                        </select>
+                    </div>
+                </div>
+                <hr />
+                <div class="row">
+                    <div class="col-sm-6">
+                        <label id="labelPregunta3"></label>
+                        <input type="text" id="pregunta3" style="display:none;" />
+                    </div>
+                    <div class="col-sm-6">
+                        <select class="form-control" id="respuesta3">
+                            <option value="">--Seleccione respuesta--</option>
+                            <option value="SI">SI</option>
+                            <option value="NO">NO</option>
+                            <option value="N/A">N/A (No Aplica)</option>
+                        </select>
+                    </div>
+                </div>
+                <hr />
+                <div class="row">
+                    <div class="col-sm-6">
+                        <label id="labelPregunta4"></label>
+                        <input type="text" id="pregunta4" style="display:none;" />
+                    </div>
+                    <div class="col-sm-6">
+                        <select class="form-control" id="respuesta4">
+                            <option value="">--Seleccione respuesta--</option>
+                            <option value="SI">SI</option>
+                            <option value="NO">NO</option>
+                            <option value="N/A">N/A (No Aplica)</option>
+                        </select>
+                    </div>
+                </div>
+                <hr />
+                <div class="row">
+                    <div class="col-sm-6">
+                        <label id="labelPregunta5"></label>
+                        <input type="text" id="pregunta5" style="display:none;" />
+                    </div>
+                    <div class="col-sm-6">
+                        <select class="form-control" id="respuesta5">
+                            <option value="">--Seleccione respuesta--</option>
+                            <option value="SI">SI</option>
+                            <option value="NO">NO</option>
+                            <option value="N/A">N/A (No Aplica)</option>
+                        </select>
+                    </div>
+                </div>
+
+            </div>
+            <div class="modal-footer">-->
+                @*<button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>*@
+                <!--<button type="button" class="btn btn-primary" onclick="EnviasRespuestasVentum()">Enviar Respuestas</button>
+            </div>
+        </div>
+    </div>
+</div>-->
+
+

@@ -1,0 +1,131 @@
+2023-11-23 09:23:01 descarga pdf idCotizacion: 2
+2023-11-23 11:15:33 descarga pdf idCotizacion: 1
+2023-11-23 11:41:09 Inicia Creación de Transaccion para insertar una cotizacion
+2023-11-23 11:41:11 descarga pdf idCotizacion: 3
+2023-11-23 11:41:16 Error al descargar pdf idcotizacion: 3ERROR: Error en archivo CotizacionDormimundo 28100_6048_{CD1439BC-8FAD-4F27-9AD7-B417D45E2CC8}.rpt:
+No se puede conectar: parámetros de conexión incorrectos.
+2023-11-23 11:43:48 descarga pdf idCotizacion: 3
+2023-11-23 11:44:49 Error al descargar pdf idcotizacion: 3ERROR: Error en archivo CotizacionDormimundo 28100_27040_{A5863503-49A1-4443-939F-ABCA1DAF25AD}.rpt:
+No se puede conectar: parámetros de conexión incorrectos.
+2023-11-23 11:45:09 descarga pdf idCotizacion: 2
+2023-11-23 11:45:16 Error al descargar pdf idcotizacion: 2ERROR: Error en archivo CotizacionDormimundo 28100_27040_{C97BB47F-248E-4A82-B60D-4FBF3ADCC26E}.rpt:
+No se puede conectar: parámetros de conexión incorrectos.
+2023-11-23 11:46:41 descarga pdf idCotizacion: 3
+2023-11-23 11:47:00 Error al descargar pdf idcotizacion: 3ERROR: Error en archivo CotizacionDormimundo 30872_35920_{7032BF05-7E2F-4AF4-90C6-847254E966B9}.rpt:
+No se puede conectar: parámetros de conexión incorrectos.
+2023-11-23 11:48:05 descarga pdf idCotizacion: 3
+2023-11-23 11:48:24 Error al descargar pdf idcotizacion: 3ERROR: Error en archivo CotizacionDormimundo 30872_36652_{AF74877C-E69D-4769-913B-DC1BE105C6E8}.rpt:
+No se puede conectar: parámetros de conexión incorrectos.
+2023-11-23 11:58:37 descarga pdf idCotizacion: 3
+2023-11-23 11:59:03 Error al descargar pdf idcotizacion: 3ERROR: No se pudo conectar con la base de datos.
+2023-11-23 12:00:31 descarga pdf idCotizacion: 3
+2023-11-23 12:00:46 Error al descargar pdf idcotizacion: 3ERROR: No se pudo conectar con la base de datos.
+2023-11-23 12:00:58 descarga pdf idCotizacion: 2
+2023-11-23 12:01:37 Error al descargar pdf idcotizacion: 2ERROR: No se pudo conectar con la base de datos.
+2023-11-23 12:06:15 descarga pdf idCotizacion: 3
+2023-11-23 12:07:40 Error al descargar pdf idcotizacion: 3ERROR: No se pudo conectar con la base de datos.
+2023-11-23 12:09:50 descarga pdf idCotizacion: 1
+2023-11-23 12:10:19 descarga pdf idCotizacion: 3
+2023-11-23 12:10:26 Error al descargar pdf idcotizacion: 3ERROR: No se pudo conectar con la base de datos.
+2023-11-23 12:10:45 descarga pdf idCotizacion: 3
+2023-11-23 12:10:53 Error al descargar pdf idcotizacion: 3ERROR: No se pudo conectar con la base de datos.
+2023-11-23 12:12:19 descarga pdf idCotizacion: 3
+2023-11-23 12:12:29 Error al descargar pdf idcotizacion: 3ERROR: No se pudo conectar con la base de datos.
+2023-11-23 12:13:50 descarga pdf idCotizacion: 3
+2023-11-23 12:13:55 Error al descargar pdf idcotizacion: 3ERROR: No se pudo conectar con la base de datos.
+2023-11-23 12:18:25 descarga pdf idCotizacion: 3
+2023-11-23 12:18:52 Error al descargar pdf idcotizacion: 3ERROR: No se pudo conectar con la base de datos.
+2023-11-23 12:19:32 descarga pdf idCotizacion: 3
+2023-11-23 12:19:58 Error al descargar pdf idcotizacion: 3ERROR: No se pudo conectar con la base de datos.
+2023-11-23 12:21:08 descarga pdf idCotizacion: 3
+2023-11-23 12:21:32 Error al descargar pdf idcotizacion: 3ERROR: No se pudo conectar con la base de datos.
+2023-11-23 12:30:32 Inicia Creación de Transaccion para insertar una cotizacion
+2023-11-23 12:30:45 descarga pdf idCotizacion: 4
+2023-11-23 12:30:54 Error al descargar pdf idcotizacion: 4ERROR: No se pudo conectar con la base de datos.
+2023-11-23 12:48:19 descarga pdf idCotizacion: 3
+2023-11-23 12:50:54 descarga pdf idCotizacion: 3
+2023-11-23 12:52:20 descarga pdf idCotizacion: 4
+2023-11-23 12:52:22 Error al descargar pdf idcotizacion: 4ERROR: Error en archivo CotizacionDormimundo 33604_34120_{11F97D66-F916-4EAE-ACAE-250F9B469E83}.rpt:
+No se puede conectar: parámetros de conexión incorrectos.
+2023-11-23 12:52:37 descarga pdf idCotizacion: 3
+2023-11-23 13:08:19 descarga pdf idCotizacion: 4
+2023-11-23 13:08:21 Error al descargar pdf idcotizacion: 4ERROR: Error en archivo CotizacionDormimundo 33604_36636_{4991A36C-3655-4295-B027-CF4E6659C2C1}.rpt:
+No se puede conectar: parámetros de conexión incorrectos.
+2023-11-23 13:08:46 descarga pdf idCotizacion: 3
+2023-11-23 13:09:02 descarga pdf idCotizacion: 4
+2023-11-23 13:09:36 Error al descargar pdf idcotizacion: 4ERROR: No se pudo conectar con la base de datos.
+2023-11-23 13:10:25 Inicia Creación de Transaccion para insertar una cotizacion
+2023-11-23 13:10:31 descarga pdf idCotizacion: 5
+2023-11-23 13:10:40 Error al descargar pdf idcotizacion: 5ERROR: No se pudo conectar con la base de datos.
+2023-11-23 13:10:58 descarga pdf idCotizacion: 2
+2023-11-23 13:11:03 Error al descargar pdf idcotizacion: 2ERROR: No se pudo conectar con la base de datos.
+2023-11-23 13:11:19 descarga pdf idCotizacion: 3
+2023-11-23 13:12:47 descarga pdf idCotizacion: 2
+2023-11-23 13:12:54 Error al descargar pdf idcotizacion: 2ERROR: No se pudo conectar con la base de datos.
+2023-11-23 13:13:51 descarga pdf idCotizacion: 2
+2023-11-23 13:13:59 Error al descargar pdf idcotizacion: 2ERROR: No se pudo conectar con la base de datos.
+2023-11-23 13:36:53 descarga pdf idCotizacion: 2
+2023-11-23 13:36:59 Error al descargar pdf idcotizacion: 2ERROR: No se pudo conectar con la base de datos.
+2023-11-23 15:17:42 descarga pdf idCotizacion: 2
+2023-11-23 15:17:46 Error al descargar pdf idcotizacion: 2ERROR: El índice no es válido. (Excepción de HRESULT: 0x8002000B (DISP_E_BADINDEX))
+2023-11-23 15:19:55 descarga pdf idCotizacion: 2
+2023-11-23 15:19:57 Error al descargar pdf idcotizacion: 2ERROR: El índice no es válido. (Excepción de HRESULT: 0x8002000B (DISP_E_BADINDEX))
+2023-11-23 15:21:03 descarga pdf idCotizacion: 2
+2023-11-23 15:21:22 Error al descargar pdf idcotizacion: 2ERROR: No se pudo conectar con la base de datos.
+2023-11-23 15:22:57 descarga pdf idCotizacion: 2
+2023-11-23 15:23:07 Error al descargar pdf idcotizacion: 2ERROR: El índice no es válido. (Excepción de HRESULT: 0x8002000B (DISP_E_BADINDEX))
+2023-11-23 15:23:39 descarga pdf idCotizacion: 2
+2023-11-23 15:23:55 Error al descargar pdf idcotizacion: 2ERROR: No se pudo conectar con la base de datos.
+2023-11-23 15:24:08 descarga pdf idCotizacion: 3
+2023-11-23 15:24:17 Error al descargar pdf idcotizacion: 3ERROR: No se pudo conectar con la base de datos.
+2023-11-23 15:24:53 descarga pdf idCotizacion: 3
+2023-11-23 15:25:03 Error al descargar pdf idcotizacion: 3ERROR: No se pudo conectar con la base de datos.
+2023-11-23 15:25:37 descarga pdf idCotizacion: 3
+2023-11-23 15:25:55 Error al descargar pdf idcotizacion: 3ERROR: No se pudo conectar con la base de datos.
+2023-11-23 15:26:28 descarga pdf idCotizacion: 3
+2023-11-23 15:26:30 Error al descargar pdf idcotizacion: 3ERROR: No se pudo conectar con la base de datos.
+2023-11-23 15:27:40 descarga pdf idCotizacion: 3
+2023-11-23 15:31:48 Error al descargar pdf idcotizacion: 3ERROR: No se pudo conectar con la base de datos.
+2023-11-23 15:32:44 descarga pdf idCotizacion: 3
+2023-11-23 15:34:12 Error al descargar pdf idcotizacion: 3ERROR: No se pudo conectar con la base de datos.
+2023-11-23 15:44:02 descarga pdf idCotizacion: 2
+2023-11-23 15:44:06 Error al descargar pdf idcotizacion: 2ERROR: El índice estaba fuera del intervalo. Debe ser un valor no negativo e inferior al tamaño de la colección.Nombre del parámetro: index
+2023-11-23 15:45:01 descarga pdf idCotizacion: 2
+2023-11-23 15:45:03 Error al descargar pdf idcotizacion: 2ERROR: El índice estaba fuera del intervalo. Debe ser un valor no negativo e inferior al tamaño de la colección.Nombre del parámetro: index
+2023-11-23 15:45:45 descarga pdf idCotizacion: 2
+2023-11-23 15:46:59 Error al descargar pdf idcotizacion: 2ERROR: El índice estaba fuera del intervalo. Debe ser un valor no negativo e inferior al tamaño de la colección.Nombre del parámetro: index
+2023-11-23 15:47:30 descarga pdf idCotizacion: 2
+2023-11-23 15:47:55 Error al descargar pdf idcotizacion: 2ERROR: No se pudo conectar con la base de datos.
+2023-11-23 15:48:21 descarga pdf idCotizacion: 2
+2023-11-23 15:48:22 Error al descargar pdf idcotizacion: 2ERROR: No se pudo conectar con la base de datos.
+2023-11-23 15:50:35 descarga pdf idCotizacion: 2
+2023-11-23 15:50:44 Error al descargar pdf idcotizacion: 2ERROR: No se pudo conectar con la base de datos.
+2023-11-23 15:51:48 descarga pdf idCotizacion: 3
+2023-11-23 15:52:00 Error al descargar pdf idcotizacion: 3ERROR: No se pudo conectar con la base de datos.
+2023-11-23 15:52:36 descarga pdf idCotizacion: 2
+2023-11-23 15:52:43 Error al descargar pdf idcotizacion: 2ERROR: No se pudo conectar con la base de datos.
+2023-11-23 15:54:41 descarga pdf idCotizacion: 1
+2023-11-23 15:54:52 Error al descargar pdf idcotizacion: 1ERROR: No se pudo conectar con la base de datos.
+2023-11-23 15:55:54 descarga pdf idCotizacion: 2
+2023-11-23 15:56:15 Error al descargar pdf idcotizacion: 2ERROR: No se pudo conectar con la base de datos.
+2023-11-23 16:03:17 descarga pdf idCotizacion: 1
+2023-11-23 16:03:24 Error al descargar pdf idcotizacion: 1ERROR: No se pudo conectar con la base de datos.
+2023-11-23 16:06:27 descarga pdf idCotizacion: 1
+2023-11-23 16:06:29 Error al descargar pdf idcotizacion: 1ERROR: No se pudo conectar con la base de datos.
+2023-11-23 16:09:46 descarga pdf idCotizacion: 1
+2023-11-23 16:10:31 Error al descargar pdf idcotizacion: 1ERROR: No se pudo conectar con la base de datos.
+2023-11-23 16:27:54 descarga pdf idCotizacion: 1
+2023-11-23 16:28:00 Error al descargar pdf idcotizacion: 1ERROR: No se pudo conectar con la base de datos.
+2023-11-23 16:31:23 descarga pdf idCotizacion: 2
+2023-11-23 16:32:11 Error al descargar pdf idcotizacion: 2ERROR: No se pudo conectar con la base de datos.
+2023-11-23 16:32:31 descarga pdf idCotizacion: 2
+2023-11-23 16:33:23 Error al descargar pdf idcotizacion: 2ERROR: No se pudo conectar con la base de datos.
+2023-11-23 16:34:16 descarga pdf idCotizacion: 2
+2023-11-23 16:34:19 Error al descargar pdf idcotizacion: 2ERROR: Error en archivo CotizacionDormimundo 29852_39984_{5E70AA08-66B0-4AE7-95F2-7161CBC5554C}.rpt:
+No se puede conectar: parámetros de conexión incorrectos.
+2023-11-23 16:35:01 descarga pdf idCotizacion: 2
+2023-11-23 16:35:54 Error al descargar pdf idcotizacion: 2ERROR: Error en archivo CotizacionDormimundo 29852_25584_{2D808267-137D-4EFC-A26A-70130A9852B9}.rpt:
+No se puede conectar: parámetros de conexión incorrectos.
+2023-11-23 16:36:07 descarga pdf idCotizacion: 2
+2023-11-23 16:36:27 Error al descargar pdf idcotizacion: 2ERROR: Error en archivo CotizacionDormimundo 29852_25584_{D924D10A-0B15-4B6B-86F3-6029F4480018}.rpt:
+No se puede conectar: parámetros de conexión incorrectos.

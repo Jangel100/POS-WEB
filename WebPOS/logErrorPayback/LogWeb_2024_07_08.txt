@@ -1,0 +1,2 @@
+2024-07-08 16:20:53 Inicia Creación de Transaccion para insertar una cotizacion
+2024-07-08 16:21:06 descarga pdf idCotizacion: 15

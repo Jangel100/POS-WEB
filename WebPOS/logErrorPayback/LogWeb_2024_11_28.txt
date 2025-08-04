@@ -1,0 +1,8 @@
+2024-11-28 10:56:33 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-11-28 10:56:35 Entra Controlador:CustomAuthorizeAttribute- (string.IsNullOrEmpty(SessionPersister.TypeRole):
+2024-11-28 16:09:56 Entra Login-Login: no es vacio user
+2024-11-28 16:09:58 Entra Login-Login: no es null var Users = GetLogin(user);
+2024-11-28 16:09:58 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2024-11-28 16:09:58 1
+2024-11-28 16:10:12 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2024-11-28 16:10:12 UserID=1Se Generan los listados de Menus

@@ -1,0 +1,850 @@
+2025-07-30 09:44:58 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 09:44:58 UserId=NULL
+2025-07-30 09:44:58 SessionPersister.TypeRole=NULL
+2025-07-30 09:44:58 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 09:44:58 Entra Controlador:CustomAuthorizeAttribute- (string.IsNullOrEmpty(SessionPersister.TypeRole):
+2025-07-30 09:45:08 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-07-30 09:45:08 1
+2025-07-30 09:45:08 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 09:45:08 UserId=1
+2025-07-30 09:45:08 SessionPersister.TypeRole=AG
+2025-07-30 09:45:08 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 09:45:08 UserID=1Se Generan los listados de Menus
+2025-07-30 09:45:19 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 09:45:19 UserId=1
+2025-07-30 09:45:19 SessionPersister.TypeRole=AG
+2025-07-30 09:45:19 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 09:45:19 UserID=1Se Generan los listados de Menus
+2025-07-30 09:45:21 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 09:45:21 UserId=1
+2025-07-30 09:45:21 SessionPersister.TypeRole=AG
+2025-07-30 09:45:21 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 09:45:21 UserID=1Se Generan los listados de Menus
+2025-07-30 09:45:22 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 09:45:22 UserId=1
+2025-07-30 09:45:22 SessionPersister.TypeRole=AG
+2025-07-30 09:45:22 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 09:45:22 UserID=1Se Generan los listados de Menus
+2025-07-30 09:45:22 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 09:45:22 UserId=1
+2025-07-30 09:45:22 SessionPersister.TypeRole=AG
+2025-07-30 09:45:22 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 09:45:22 UserID=1Se Generan los listados de Menus
+2025-07-30 09:45:23 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 09:45:23 UserId=1
+2025-07-30 09:45:23 SessionPersister.TypeRole=AG
+2025-07-30 09:45:23 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 09:45:23 UserID=1Se Generan los listados de Menus
+2025-07-30 09:45:23 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 09:45:23 UserId=1
+2025-07-30 09:45:23 SessionPersister.TypeRole=AG
+2025-07-30 09:45:23 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 09:45:23 UserID=1Se Generan los listados de Menus
+2025-07-30 09:45:25 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 09:45:25 UserId=1
+2025-07-30 09:45:25 SessionPersister.TypeRole=AG
+2025-07-30 09:45:25 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 09:45:25 UserID=1Se Generan los listados de Menus
+2025-07-30 09:45:26 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 09:45:26 UserId=1
+2025-07-30 09:45:26 SessionPersister.TypeRole=AG
+2025-07-30 09:45:26 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 09:45:26 UserID=1Se Generan los listados de Menus
+2025-07-30 09:45:34 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 09:45:34 UserId=1
+2025-07-30 09:45:34 SessionPersister.TypeRole=AG
+2025-07-30 09:45:34 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 09:45:34 UserID=1Se Generan los listados de Menus
+2025-07-30 09:45:34 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 09:45:34 UserId=1
+2025-07-30 09:45:34 SessionPersister.TypeRole=AG
+2025-07-30 09:45:34 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 09:45:34 UserID=1Se Generan los listados de Menus
+2025-07-30 09:45:39 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 09:45:39 UserId=1
+2025-07-30 09:45:39 SessionPersister.TypeRole=AG
+2025-07-30 09:45:39 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 09:45:39 UserID=1Se Generan los listados de Menus
+2025-07-30 09:51:16 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 09:51:16 UserId=1
+2025-07-30 09:51:16 SessionPersister.TypeRole=AG
+2025-07-30 09:51:16 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 09:51:16 UserID=1Se Generan los listados de Menus
+2025-07-30 09:53:11 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 09:53:11 UserId=1
+2025-07-30 09:53:11 SessionPersister.TypeRole=AG
+2025-07-30 09:53:11 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 09:53:11 UserID=1Se Generan los listados de Menus
+2025-07-30 09:55:59 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 09:55:59 UserId=1
+2025-07-30 09:55:59 SessionPersister.TypeRole=AG
+2025-07-30 09:55:59 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 09:55:59 UserID=1Se Generan los listados de Menus
+2025-07-30 10:15:48 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-07-30 10:15:48 1
+2025-07-30 10:15:48 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 10:15:49 UserId=1
+2025-07-30 10:15:49 SessionPersister.TypeRole=AG
+2025-07-30 10:15:49 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 10:15:49 UserID=1Se Generan los listados de Menus
+2025-07-30 10:16:00 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 10:16:00 UserId=1
+2025-07-30 10:16:00 SessionPersister.TypeRole=AG
+2025-07-30 10:16:00 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 10:16:00 UserID=1Se Generan los listados de Menus
+2025-07-30 10:16:05 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 10:16:05 UserId=1
+2025-07-30 10:16:05 SessionPersister.TypeRole=AG
+2025-07-30 10:16:05 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 10:16:05 UserID=1Se Generan los listados de Menus
+2025-07-30 10:16:08 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 10:16:08 UserId=1
+2025-07-30 10:16:08 SessionPersister.TypeRole=AG
+2025-07-30 10:16:08 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 10:16:08 UserID=1Se Generan los listados de Menus
+2025-07-30 10:16:09 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 10:16:09 UserId=1
+2025-07-30 10:16:09 SessionPersister.TypeRole=AG
+2025-07-30 10:16:09 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 10:16:09 UserID=1Se Generan los listados de Menus
+2025-07-30 10:16:09 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 10:16:09 UserId=1
+2025-07-30 10:16:09 SessionPersister.TypeRole=AG
+2025-07-30 10:16:09 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 10:16:09 UserID=1Se Generan los listados de Menus
+2025-07-30 10:16:10 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 10:16:10 UserId=1
+2025-07-30 10:16:10 SessionPersister.TypeRole=AG
+2025-07-30 10:16:10 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 10:16:10 UserID=1Se Generan los listados de Menus
+2025-07-30 10:16:10 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 10:16:10 UserId=1
+2025-07-30 10:16:10 SessionPersister.TypeRole=AG
+2025-07-30 10:16:10 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 10:16:10 UserID=1Se Generan los listados de Menus
+2025-07-30 10:16:39 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 10:16:39 UserId=1
+2025-07-30 10:16:39 SessionPersister.TypeRole=AG
+2025-07-30 10:16:39 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 10:16:39 UserID=1Se Generan los listados de Menus
+2025-07-30 10:20:24 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-07-30 10:20:24 1
+2025-07-30 10:20:24 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 10:20:25 UserId=1
+2025-07-30 10:20:25 SessionPersister.TypeRole=AG
+2025-07-30 10:20:25 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 10:20:25 UserID=1Se Generan los listados de Menus
+2025-07-30 10:20:32 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 10:20:32 UserId=1
+2025-07-30 10:20:32 SessionPersister.TypeRole=AG
+2025-07-30 10:20:32 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 10:20:32 UserID=1Se Generan los listados de Menus
+2025-07-30 10:20:45 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 10:20:45 UserId=1
+2025-07-30 10:20:45 SessionPersister.TypeRole=AG
+2025-07-30 10:20:45 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 10:20:45 UserID=1Se Generan los listados de Menus
+2025-07-30 10:20:46 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 10:20:46 UserId=1
+2025-07-30 10:20:46 SessionPersister.TypeRole=AG
+2025-07-30 10:20:46 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 10:20:46 UserID=1Se Generan los listados de Menus
+2025-07-30 10:20:46 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 10:20:46 UserId=1
+2025-07-30 10:20:46 SessionPersister.TypeRole=AG
+2025-07-30 10:20:46 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 10:20:46 UserID=1Se Generan los listados de Menus
+2025-07-30 10:20:47 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 10:20:47 UserId=1
+2025-07-30 10:20:47 SessionPersister.TypeRole=AG
+2025-07-30 10:20:47 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 10:20:47 UserID=1Se Generan los listados de Menus
+2025-07-30 10:20:50 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 10:20:50 UserId=1
+2025-07-30 10:20:50 SessionPersister.TypeRole=AG
+2025-07-30 10:20:50 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 10:20:50 UserID=1Se Generan los listados de Menus
+2025-07-30 10:20:50 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 10:20:50 UserId=1
+2025-07-30 10:20:50 SessionPersister.TypeRole=AG
+2025-07-30 10:20:50 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 10:20:50 UserID=1Se Generan los listados de Menus
+2025-07-30 10:21:08 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 10:21:08 UserId=1
+2025-07-30 10:21:08 SessionPersister.TypeRole=AG
+2025-07-30 10:21:08 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 10:21:08 UserID=1Se Generan los listados de Menus
+2025-07-30 10:35:38 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 10:35:38 UserId=1
+2025-07-30 10:35:38 SessionPersister.TypeRole=AG
+2025-07-30 10:35:38 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 10:35:38 UserID=1Se Generan los listados de Menus
+2025-07-30 10:35:39 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 10:35:39 UserId=1
+2025-07-30 10:35:39 SessionPersister.TypeRole=AG
+2025-07-30 10:35:39 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 10:35:39 UserID=1Se Generan los listados de Menus
+2025-07-30 10:35:41 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 10:35:41 UserId=1
+2025-07-30 10:35:41 SessionPersister.TypeRole=AG
+2025-07-30 10:35:41 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 10:35:41 UserID=1Se Generan los listados de Menus
+2025-07-30 10:35:41 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 10:35:41 UserId=1
+2025-07-30 10:35:41 SessionPersister.TypeRole=AG
+2025-07-30 10:35:41 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 10:35:41 UserID=1Se Generan los listados de Menus
+2025-07-30 10:35:41 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 10:35:41 UserId=1
+2025-07-30 10:35:41 SessionPersister.TypeRole=AG
+2025-07-30 10:35:41 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 10:35:41 UserID=1Se Generan los listados de Menus
+2025-07-30 10:35:42 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 10:35:42 UserId=1
+2025-07-30 10:35:42 SessionPersister.TypeRole=AG
+2025-07-30 10:35:42 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 10:35:42 UserID=1Se Generan los listados de Menus
+2025-07-30 10:35:42 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 10:35:42 UserId=1
+2025-07-30 10:35:42 SessionPersister.TypeRole=AG
+2025-07-30 10:35:42 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 10:35:42 UserID=1Se Generan los listados de Menus
+2025-07-30 10:35:50 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 10:35:50 UserId=1
+2025-07-30 10:35:50 SessionPersister.TypeRole=AG
+2025-07-30 10:35:50 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 10:35:50 UserID=1Se Generan los listados de Menus
+2025-07-30 10:35:50 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 10:35:50 UserId=1
+2025-07-30 10:35:50 SessionPersister.TypeRole=AG
+2025-07-30 10:35:50 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 10:35:50 UserID=1Se Generan los listados de Menus
+2025-07-30 10:35:51 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 10:35:51 UserId=1
+2025-07-30 10:35:51 SessionPersister.TypeRole=AG
+2025-07-30 10:35:51 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 10:35:51 UserID=1Se Generan los listados de Menus
+2025-07-30 10:35:55 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 10:35:55 UserId=1
+2025-07-30 10:35:55 SessionPersister.TypeRole=AG
+2025-07-30 10:35:55 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 10:35:55 UserID=1Se Generan los listados de Menus
+2025-07-30 10:36:59 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 10:36:59 UserId=1
+2025-07-30 10:36:59 SessionPersister.TypeRole=AG
+2025-07-30 10:36:59 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 10:36:59 UserID=1Se Generan los listados de Menus
+2025-07-30 10:39:07 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 10:39:07 UserId=1
+2025-07-30 10:39:07 SessionPersister.TypeRole=AG
+2025-07-30 10:39:07 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 10:39:07 UserID=1Se Generan los listados de Menus
+2025-07-30 10:40:09 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 10:40:09 UserId=1
+2025-07-30 10:40:09 SessionPersister.TypeRole=AG
+2025-07-30 10:40:09 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 10:40:09 UserID=1Se Generan los listados de Menus
+2025-07-30 10:40:32 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 10:40:32 UserId=1
+2025-07-30 10:40:32 SessionPersister.TypeRole=AG
+2025-07-30 10:40:32 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 10:40:32 UserID=1Se Generan los listados de Menus
+2025-07-30 10:59:18 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 10:59:18 UserId=1
+2025-07-30 10:59:18 SessionPersister.TypeRole=AG
+2025-07-30 10:59:18 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 10:59:18 UserID=1Se Generan los listados de Menus
+2025-07-30 11:01:38 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 11:01:38 UserId=1
+2025-07-30 11:01:38 SessionPersister.TypeRole=AG
+2025-07-30 11:01:38 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 11:01:38 UserID=1Se Generan los listados de Menus
+2025-07-30 11:02:54 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 11:02:54 UserId=1
+2025-07-30 11:02:54 SessionPersister.TypeRole=AG
+2025-07-30 11:02:54 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 11:02:54 UserID=1Se Generan los listados de Menus
+2025-07-30 11:05:11 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 11:05:11 UserId=1
+2025-07-30 11:05:11 SessionPersister.TypeRole=AG
+2025-07-30 11:05:11 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 11:05:11 UserID=1Se Generan los listados de Menus
+2025-07-30 11:31:53 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 11:31:53 UserId=1
+2025-07-30 11:31:53 SessionPersister.TypeRole=AG
+2025-07-30 11:31:53 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 11:31:53 UserID=1Se Generan los listados de Menus
+2025-07-30 11:32:52 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 11:32:52 UserId=1
+2025-07-30 11:32:52 SessionPersister.TypeRole=AG
+2025-07-30 11:32:52 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 11:32:52 UserID=1Se Generan los listados de Menus
+2025-07-30 11:33:06 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 11:33:06 UserId=1
+2025-07-30 11:33:06 SessionPersister.TypeRole=AG
+2025-07-30 11:33:06 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 11:33:06 UserID=1Se Generan los listados de Menus
+2025-07-30 11:33:23 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 11:33:23 UserId=1
+2025-07-30 11:33:23 SessionPersister.TypeRole=AG
+2025-07-30 11:33:23 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 11:33:23 UserID=1Se Generan los listados de Menus
+2025-07-30 11:35:07 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 11:35:07 UserId=1
+2025-07-30 11:35:07 SessionPersister.TypeRole=AG
+2025-07-30 11:35:07 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 11:35:07 UserID=1Se Generan los listados de Menus
+2025-07-30 11:42:19 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-07-30 11:42:19 1
+2025-07-30 11:42:19 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 11:42:20 UserId=1
+2025-07-30 11:42:20 SessionPersister.TypeRole=AG
+2025-07-30 11:42:20 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 11:42:20 UserID=1Se Generan los listados de Menus
+2025-07-30 11:42:30 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 11:42:30 UserId=1
+2025-07-30 11:42:30 SessionPersister.TypeRole=AG
+2025-07-30 11:42:30 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 11:42:30 UserID=1Se Generan los listados de Menus
+2025-07-30 11:44:18 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 11:44:18 UserId=1
+2025-07-30 11:44:18 SessionPersister.TypeRole=AG
+2025-07-30 11:44:18 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 11:44:18 UserID=1Se Generan los listados de Menus
+2025-07-30 11:44:19 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 11:44:19 UserId=1
+2025-07-30 11:44:19 SessionPersister.TypeRole=AG
+2025-07-30 11:44:19 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 11:44:19 UserID=1Se Generan los listados de Menus
+2025-07-30 11:44:19 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 11:44:19 UserId=1
+2025-07-30 11:44:19 SessionPersister.TypeRole=AG
+2025-07-30 11:44:19 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 11:44:19 UserID=1Se Generan los listados de Menus
+2025-07-30 11:44:20 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 11:44:20 UserId=1
+2025-07-30 11:44:20 SessionPersister.TypeRole=AG
+2025-07-30 11:44:20 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 11:44:20 UserID=1Se Generan los listados de Menus
+2025-07-30 11:44:20 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 11:44:20 UserId=1
+2025-07-30 11:44:20 SessionPersister.TypeRole=AG
+2025-07-30 11:44:20 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 11:44:20 UserID=1Se Generan los listados de Menus
+2025-07-30 11:44:21 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 11:44:21 UserId=1
+2025-07-30 11:44:21 SessionPersister.TypeRole=AG
+2025-07-30 11:44:21 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 11:44:21 UserID=1Se Generan los listados de Menus
+2025-07-30 11:44:27 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 11:44:27 UserId=1
+2025-07-30 11:44:27 SessionPersister.TypeRole=AG
+2025-07-30 11:44:27 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 11:44:27 UserID=1Se Generan los listados de Menus
+2025-07-30 11:44:27 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 11:44:27 UserId=1
+2025-07-30 11:44:27 SessionPersister.TypeRole=AG
+2025-07-30 11:44:27 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 11:44:27 UserID=1Se Generan los listados de Menus
+2025-07-30 11:44:27 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 11:44:27 UserId=1
+2025-07-30 11:44:27 SessionPersister.TypeRole=AG
+2025-07-30 11:44:27 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 11:44:27 UserID=1Se Generan los listados de Menus
+2025-07-30 11:44:33 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 11:44:33 UserId=1
+2025-07-30 11:44:33 SessionPersister.TypeRole=AG
+2025-07-30 11:44:33 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 11:44:33 UserID=1Se Generan los listados de Menus
+2025-07-30 11:45:15 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 11:45:15 UserId=1
+2025-07-30 11:45:15 SessionPersister.TypeRole=AG
+2025-07-30 11:45:15 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 11:45:15 UserID=1Se Generan los listados de Menus
+2025-07-30 11:45:56 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 11:45:56 UserId=1
+2025-07-30 11:45:56 SessionPersister.TypeRole=AG
+2025-07-30 11:45:56 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 11:45:56 UserID=1Se Generan los listados de Menus
+2025-07-30 11:49:08 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 11:49:08 UserId=1
+2025-07-30 11:49:08 SessionPersister.TypeRole=AG
+2025-07-30 11:49:08 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 11:49:08 UserID=1Se Generan los listados de Menus
+2025-07-30 12:19:16 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:19:16 UserId=1
+2025-07-30 12:19:16 SessionPersister.TypeRole=AG
+2025-07-30 12:19:16 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:19:16 UserID=1Se Generan los listados de Menus
+2025-07-30 12:21:36 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-07-30 12:21:36 1
+2025-07-30 12:21:36 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:21:37 UserId=1
+2025-07-30 12:21:37 SessionPersister.TypeRole=AG
+2025-07-30 12:21:37 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:21:37 UserID=1Se Generan los listados de Menus
+2025-07-30 12:21:45 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:21:45 UserId=1
+2025-07-30 12:21:45 SessionPersister.TypeRole=AG
+2025-07-30 12:21:45 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:21:45 UserID=1Se Generan los listados de Menus
+2025-07-30 12:21:48 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:21:48 UserId=1
+2025-07-30 12:21:48 SessionPersister.TypeRole=AG
+2025-07-30 12:21:48 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:21:48 UserID=1Se Generan los listados de Menus
+2025-07-30 12:21:50 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:21:50 UserId=1
+2025-07-30 12:21:50 SessionPersister.TypeRole=AG
+2025-07-30 12:21:50 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:21:50 UserID=1Se Generan los listados de Menus
+2025-07-30 12:21:50 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:21:50 UserId=1
+2025-07-30 12:21:50 SessionPersister.TypeRole=AG
+2025-07-30 12:21:50 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:21:50 UserID=1Se Generan los listados de Menus
+2025-07-30 12:21:51 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:21:51 UserId=1
+2025-07-30 12:21:51 SessionPersister.TypeRole=AG
+2025-07-30 12:21:51 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:21:51 UserID=1Se Generan los listados de Menus
+2025-07-30 12:21:51 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:21:51 UserId=1
+2025-07-30 12:21:51 SessionPersister.TypeRole=AG
+2025-07-30 12:21:51 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:21:51 UserID=1Se Generan los listados de Menus
+2025-07-30 12:21:52 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:21:52 UserId=1
+2025-07-30 12:21:52 SessionPersister.TypeRole=AG
+2025-07-30 12:21:52 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:21:52 UserID=1Se Generan los listados de Menus
+2025-07-30 12:21:57 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:21:57 UserId=1
+2025-07-30 12:21:57 SessionPersister.TypeRole=AG
+2025-07-30 12:21:57 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:21:57 UserID=1Se Generan los listados de Menus
+2025-07-30 12:21:57 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:21:57 UserId=1
+2025-07-30 12:21:57 SessionPersister.TypeRole=AG
+2025-07-30 12:21:57 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:21:57 UserID=1Se Generan los listados de Menus
+2025-07-30 12:21:58 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:21:58 UserId=1
+2025-07-30 12:21:58 SessionPersister.TypeRole=AG
+2025-07-30 12:21:58 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:21:58 UserID=1Se Generan los listados de Menus
+2025-07-30 12:22:03 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:22:03 UserId=1
+2025-07-30 12:22:03 SessionPersister.TypeRole=AG
+2025-07-30 12:22:03 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:22:03 UserID=1Se Generan los listados de Menus
+2025-07-30 12:22:13 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:22:13 UserId=1
+2025-07-30 12:22:13 SessionPersister.TypeRole=AG
+2025-07-30 12:22:13 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:22:13 UserID=1Se Generan los listados de Menus
+2025-07-30 12:23:58 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-07-30 12:23:58 1
+2025-07-30 12:23:58 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:23:58 UserId=1
+2025-07-30 12:23:58 SessionPersister.TypeRole=AG
+2025-07-30 12:23:58 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:23:58 UserID=1Se Generan los listados de Menus
+2025-07-30 12:24:08 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:24:08 UserId=1
+2025-07-30 12:24:08 SessionPersister.TypeRole=AG
+2025-07-30 12:24:08 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:24:08 UserID=1Se Generan los listados de Menus
+2025-07-30 12:24:28 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:24:28 UserId=1
+2025-07-30 12:24:28 SessionPersister.TypeRole=AG
+2025-07-30 12:24:28 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:24:28 UserID=1Se Generan los listados de Menus
+2025-07-30 12:24:29 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:24:29 UserId=1
+2025-07-30 12:24:29 SessionPersister.TypeRole=AG
+2025-07-30 12:24:29 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:24:29 UserID=1Se Generan los listados de Menus
+2025-07-30 12:24:29 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:24:29 UserId=1
+2025-07-30 12:24:29 SessionPersister.TypeRole=AG
+2025-07-30 12:24:29 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:24:29 UserID=1Se Generan los listados de Menus
+2025-07-30 12:24:30 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:24:30 UserId=1
+2025-07-30 12:24:30 SessionPersister.TypeRole=AG
+2025-07-30 12:24:30 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:24:30 UserID=1Se Generan los listados de Menus
+2025-07-30 12:24:30 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:24:30 UserId=1
+2025-07-30 12:24:30 SessionPersister.TypeRole=AG
+2025-07-30 12:24:30 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:24:30 UserID=1Se Generan los listados de Menus
+2025-07-30 12:24:31 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:24:31 UserId=1
+2025-07-30 12:24:31 SessionPersister.TypeRole=AG
+2025-07-30 12:24:31 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:24:31 UserID=1Se Generan los listados de Menus
+2025-07-30 12:24:35 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:24:35 UserId=1
+2025-07-30 12:24:35 SessionPersister.TypeRole=AG
+2025-07-30 12:24:35 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:24:35 UserID=1Se Generan los listados de Menus
+2025-07-30 12:24:42 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:24:42 UserId=1
+2025-07-30 12:24:42 SessionPersister.TypeRole=AG
+2025-07-30 12:24:42 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:24:42 UserID=1Se Generan los listados de Menus
+2025-07-30 12:26:27 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:26:27 UserId=1
+2025-07-30 12:26:27 SessionPersister.TypeRole=AG
+2025-07-30 12:26:27 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:26:27 UserID=1Se Generan los listados de Menus
+2025-07-30 12:26:56 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:26:56 UserId=1
+2025-07-30 12:26:56 SessionPersister.TypeRole=AG
+2025-07-30 12:26:56 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:26:56 UserID=1Se Generan los listados de Menus
+2025-07-30 12:27:25 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:27:25 UserId=1
+2025-07-30 12:27:25 SessionPersister.TypeRole=AG
+2025-07-30 12:27:25 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:27:25 UserID=1Se Generan los listados de Menus
+2025-07-30 12:28:47 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:28:47 UserId=1
+2025-07-30 12:28:47 SessionPersister.TypeRole=AG
+2025-07-30 12:28:47 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:28:47 UserID=1Se Generan los listados de Menus
+2025-07-30 12:29:00 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:29:00 UserId=1
+2025-07-30 12:29:00 SessionPersister.TypeRole=AG
+2025-07-30 12:29:00 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:29:00 UserID=1Se Generan los listados de Menus
+2025-07-30 12:30:07 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-07-30 12:30:07 1
+2025-07-30 12:30:07 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:30:07 UserId=1
+2025-07-30 12:30:07 SessionPersister.TypeRole=AG
+2025-07-30 12:30:07 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:30:07 UserID=1Se Generan los listados de Menus
+2025-07-30 12:30:18 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:30:18 UserId=1
+2025-07-30 12:30:18 SessionPersister.TypeRole=AG
+2025-07-30 12:30:18 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:30:18 UserID=1Se Generan los listados de Menus
+2025-07-30 12:30:19 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:30:19 UserId=1
+2025-07-30 12:30:19 SessionPersister.TypeRole=AG
+2025-07-30 12:30:19 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:30:19 UserID=1Se Generan los listados de Menus
+2025-07-30 12:30:21 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:30:21 UserId=1
+2025-07-30 12:30:21 SessionPersister.TypeRole=AG
+2025-07-30 12:30:21 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:30:21 UserID=1Se Generan los listados de Menus
+2025-07-30 12:30:21 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:30:21 UserId=1
+2025-07-30 12:30:21 SessionPersister.TypeRole=AG
+2025-07-30 12:30:21 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:30:21 UserID=1Se Generan los listados de Menus
+2025-07-30 12:30:22 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:30:22 UserId=1
+2025-07-30 12:30:22 SessionPersister.TypeRole=AG
+2025-07-30 12:30:22 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:30:22 UserID=1Se Generan los listados de Menus
+2025-07-30 12:30:22 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:30:22 UserId=1
+2025-07-30 12:30:22 SessionPersister.TypeRole=AG
+2025-07-30 12:30:22 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:30:22 UserID=1Se Generan los listados de Menus
+2025-07-30 12:30:23 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:30:23 UserId=1
+2025-07-30 12:30:23 SessionPersister.TypeRole=AG
+2025-07-30 12:30:23 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:30:23 UserID=1Se Generan los listados de Menus
+2025-07-30 12:30:26 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:30:26 UserId=1
+2025-07-30 12:30:26 SessionPersister.TypeRole=AG
+2025-07-30 12:30:26 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:30:26 UserID=1Se Generan los listados de Menus
+2025-07-30 12:30:47 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:30:47 UserId=1
+2025-07-30 12:30:47 SessionPersister.TypeRole=AG
+2025-07-30 12:30:47 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:30:47 UserID=1Se Generan los listados de Menus
+2025-07-30 12:32:57 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:32:57 UserId=1
+2025-07-30 12:32:57 SessionPersister.TypeRole=AG
+2025-07-30 12:32:57 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:32:57 UserID=1Se Generan los listados de Menus
+2025-07-30 12:33:03 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:33:03 UserId=1
+2025-07-30 12:33:03 SessionPersister.TypeRole=AG
+2025-07-30 12:33:03 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:33:03 UserID=1Se Generan los listados de Menus
+2025-07-30 12:34:43 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:34:43 UserId=1
+2025-07-30 12:34:43 SessionPersister.TypeRole=AG
+2025-07-30 12:34:43 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:34:43 UserID=1Se Generan los listados de Menus
+2025-07-30 12:35:02 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:35:02 UserId=1
+2025-07-30 12:35:02 SessionPersister.TypeRole=AG
+2025-07-30 12:35:02 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:35:02 UserID=1Se Generan los listados de Menus
+2025-07-30 12:35:08 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:35:08 UserId=1
+2025-07-30 12:35:08 SessionPersister.TypeRole=AG
+2025-07-30 12:35:08 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:35:08 UserID=1Se Generan los listados de Menus
+2025-07-30 12:35:11 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:35:11 UserId=1
+2025-07-30 12:35:11 SessionPersister.TypeRole=AG
+2025-07-30 12:35:11 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:35:11 UserID=1Se Generan los listados de Menus
+2025-07-30 12:36:51 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-07-30 12:36:51 1
+2025-07-30 12:36:51 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:36:51 UserId=1
+2025-07-30 12:36:51 SessionPersister.TypeRole=AG
+2025-07-30 12:36:51 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:36:51 UserID=1Se Generan los listados de Menus
+2025-07-30 12:37:00 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:37:00 UserId=1
+2025-07-30 12:37:00 SessionPersister.TypeRole=AG
+2025-07-30 12:37:00 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:37:00 UserID=1Se Generan los listados de Menus
+2025-07-30 12:37:02 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:37:02 UserId=1
+2025-07-30 12:37:02 SessionPersister.TypeRole=AG
+2025-07-30 12:37:02 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:37:02 UserID=1Se Generan los listados de Menus
+2025-07-30 12:37:03 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:37:03 UserId=1
+2025-07-30 12:37:03 SessionPersister.TypeRole=AG
+2025-07-30 12:37:03 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:37:03 UserID=1Se Generan los listados de Menus
+2025-07-30 12:37:04 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:37:04 UserId=1
+2025-07-30 12:37:04 SessionPersister.TypeRole=AG
+2025-07-30 12:37:04 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:37:04 UserID=1Se Generan los listados de Menus
+2025-07-30 12:37:04 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:37:04 UserId=1
+2025-07-30 12:37:04 SessionPersister.TypeRole=AG
+2025-07-30 12:37:04 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:37:04 UserID=1Se Generan los listados de Menus
+2025-07-30 12:37:05 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:37:05 UserId=1
+2025-07-30 12:37:05 SessionPersister.TypeRole=AG
+2025-07-30 12:37:05 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:37:05 UserID=1Se Generan los listados de Menus
+2025-07-30 12:37:06 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:37:06 UserId=1
+2025-07-30 12:37:06 SessionPersister.TypeRole=AG
+2025-07-30 12:37:06 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:37:06 UserID=1Se Generan los listados de Menus
+2025-07-30 12:37:12 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:37:12 UserId=1
+2025-07-30 12:37:12 SessionPersister.TypeRole=AG
+2025-07-30 12:37:12 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:37:12 UserID=1Se Generan los listados de Menus
+2025-07-30 12:37:19 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:37:19 UserId=1
+2025-07-30 12:37:19 SessionPersister.TypeRole=AG
+2025-07-30 12:37:19 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:37:19 UserID=1Se Generan los listados de Menus
+2025-07-30 12:38:32 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:38:32 UserId=1
+2025-07-30 12:38:32 SessionPersister.TypeRole=AG
+2025-07-30 12:38:32 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:38:32 UserID=1Se Generan los listados de Menus
+2025-07-30 12:38:36 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:38:36 UserId=1
+2025-07-30 12:38:36 SessionPersister.TypeRole=AG
+2025-07-30 12:38:36 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:38:36 UserID=1Se Generan los listados de Menus
+2025-07-30 12:39:22 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:39:22 UserId=1
+2025-07-30 12:39:22 SessionPersister.TypeRole=AG
+2025-07-30 12:39:22 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:39:22 UserID=1Se Generan los listados de Menus
+2025-07-30 12:39:44 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:39:44 UserId=1
+2025-07-30 12:39:44 SessionPersister.TypeRole=AG
+2025-07-30 12:39:44 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:39:44 UserID=1Se Generan los listados de Menus
+2025-07-30 12:39:50 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 12:39:50 UserId=1
+2025-07-30 12:39:50 SessionPersister.TypeRole=AG
+2025-07-30 12:39:50 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 12:39:50 UserID=1Se Generan los listados de Menus
+2025-07-30 13:00:30 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 13:00:30 UserId=1
+2025-07-30 13:00:30 SessionPersister.TypeRole=AG
+2025-07-30 13:00:30 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 13:00:30 UserID=1Se Generan los listados de Menus
+2025-07-30 13:01:10 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 13:01:10 UserId=1
+2025-07-30 13:01:10 SessionPersister.TypeRole=AG
+2025-07-30 13:01:10 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 13:01:10 UserID=1Se Generan los listados de Menus
+2025-07-30 13:01:14 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 13:01:14 UserId=1
+2025-07-30 13:01:14 SessionPersister.TypeRole=AG
+2025-07-30 13:01:14 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 13:01:14 UserID=1Se Generan los listados de Menus
+2025-07-30 13:01:27 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 13:01:27 UserId=1
+2025-07-30 13:01:27 SessionPersister.TypeRole=AG
+2025-07-30 13:01:27 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 13:01:27 UserID=1Se Generan los listados de Menus
+2025-07-30 13:05:04 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 13:05:04 UserId=1
+2025-07-30 13:05:04 SessionPersister.TypeRole=AG
+2025-07-30 13:05:04 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 13:05:04 UserID=1Se Generan los listados de Menus
+2025-07-30 13:05:10 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 13:05:10 UserId=1
+2025-07-30 13:05:10 SessionPersister.TypeRole=AG
+2025-07-30 13:05:10 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 13:05:10 UserID=1Se Generan los listados de Menus
+2025-07-30 13:06:01 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 13:06:01 UserId=1
+2025-07-30 13:06:01 SessionPersister.TypeRole=AG
+2025-07-30 13:06:01 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 13:06:01 UserID=1Se Generan los listados de Menus
+2025-07-30 13:06:03 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 13:06:03 UserId=1
+2025-07-30 13:06:03 SessionPersister.TypeRole=AG
+2025-07-30 13:06:03 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 13:06:03 UserID=1Se Generan los listados de Menus
+2025-07-30 13:06:22 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 13:06:22 UserId=1
+2025-07-30 13:06:22 SessionPersister.TypeRole=AG
+2025-07-30 13:06:22 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 13:06:22 UserID=1Se Generan los listados de Menus
+2025-07-30 15:24:28 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 15:24:28 UserId=NULL
+2025-07-30 15:24:28 SessionPersister.TypeRole=NULL
+2025-07-30 15:24:28 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 15:24:28 Entra Controlador:CustomAuthorizeAttribute- (string.IsNullOrEmpty(SessionPersister.TypeRole):
+2025-07-30 15:24:37 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-07-30 15:24:37 1
+2025-07-30 15:24:37 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 15:24:37 UserId=1
+2025-07-30 15:24:37 SessionPersister.TypeRole=AG
+2025-07-30 15:24:37 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 15:24:37 UserID=1Se Generan los listados de Menus
+2025-07-30 15:24:39 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 15:24:39 UserId=1
+2025-07-30 15:24:39 SessionPersister.TypeRole=AG
+2025-07-30 15:24:39 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 15:24:39 UserID=1Se Generan los listados de Menus
+2025-07-30 15:24:40 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 15:24:40 UserId=1
+2025-07-30 15:24:40 SessionPersister.TypeRole=AG
+2025-07-30 15:24:40 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 15:24:40 UserID=1Se Generan los listados de Menus
+2025-07-30 15:24:42 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 15:24:42 UserId=1
+2025-07-30 15:24:42 SessionPersister.TypeRole=AG
+2025-07-30 15:24:42 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 15:24:42 UserID=1Se Generan los listados de Menus
+2025-07-30 15:24:43 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 15:24:43 UserId=1
+2025-07-30 15:24:43 SessionPersister.TypeRole=AG
+2025-07-30 15:24:43 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 15:24:43 UserID=1Se Generan los listados de Menus
+2025-07-30 15:24:44 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 15:24:44 UserId=1
+2025-07-30 15:24:44 SessionPersister.TypeRole=AG
+2025-07-30 15:24:44 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 15:24:44 UserID=1Se Generan los listados de Menus
+2025-07-30 15:24:44 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 15:24:44 UserId=1
+2025-07-30 15:24:44 SessionPersister.TypeRole=AG
+2025-07-30 15:24:44 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 15:24:44 UserID=1Se Generan los listados de Menus
+2025-07-30 15:24:45 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 15:24:45 UserId=1
+2025-07-30 15:24:45 SessionPersister.TypeRole=AG
+2025-07-30 15:24:45 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 15:24:45 UserID=1Se Generan los listados de Menus
+2025-07-30 15:24:53 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 15:24:53 UserId=1
+2025-07-30 15:24:53 SessionPersister.TypeRole=AG
+2025-07-30 15:24:53 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 15:24:53 UserID=1Se Generan los listados de Menus
+2025-07-30 15:25:36 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 15:25:36 UserId=1
+2025-07-30 15:25:36 SessionPersister.TypeRole=AG
+2025-07-30 15:25:36 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 15:25:36 UserID=1Se Generan los listados de Menus
+2025-07-30 15:33:01 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-07-30 15:33:01 1
+2025-07-30 15:33:01 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 15:33:02 UserId=1
+2025-07-30 15:33:02 SessionPersister.TypeRole=AG
+2025-07-30 15:33:02 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 15:33:02 UserID=1Se Generan los listados de Menus
+2025-07-30 15:33:11 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 15:33:11 UserId=1
+2025-07-30 15:33:11 SessionPersister.TypeRole=AG
+2025-07-30 15:33:11 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 15:33:11 UserID=1Se Generan los listados de Menus
+2025-07-30 15:33:13 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 15:33:13 UserId=1
+2025-07-30 15:33:13 SessionPersister.TypeRole=AG
+2025-07-30 15:33:13 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 15:33:13 UserID=1Se Generan los listados de Menus
+2025-07-30 15:33:15 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 15:33:15 UserId=1
+2025-07-30 15:33:15 SessionPersister.TypeRole=AG
+2025-07-30 15:33:15 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 15:33:15 UserID=1Se Generan los listados de Menus
+2025-07-30 15:33:18 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 15:33:18 UserId=1
+2025-07-30 15:33:18 SessionPersister.TypeRole=AG
+2025-07-30 15:33:18 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 15:33:18 UserID=1Se Generan los listados de Menus
+2025-07-30 15:33:18 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 15:33:18 UserId=1
+2025-07-30 15:33:18 SessionPersister.TypeRole=AG
+2025-07-30 15:33:18 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 15:33:18 UserID=1Se Generan los listados de Menus
+2025-07-30 15:33:19 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 15:33:19 UserId=1
+2025-07-30 15:33:19 SessionPersister.TypeRole=AG
+2025-07-30 15:33:19 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 15:33:19 UserID=1Se Generan los listados de Menus
+2025-07-30 15:33:19 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 15:33:19 UserId=1
+2025-07-30 15:33:19 SessionPersister.TypeRole=AG
+2025-07-30 15:33:19 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 15:33:19 UserID=1Se Generan los listados de Menus
+2025-07-30 15:33:25 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 15:33:25 UserId=1
+2025-07-30 15:33:25 SessionPersister.TypeRole=AG
+2025-07-30 15:33:25 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 15:33:25 UserID=1Se Generan los listados de Menus
+2025-07-30 15:33:46 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 15:33:46 UserId=1
+2025-07-30 15:33:46 SessionPersister.TypeRole=AG
+2025-07-30 15:33:46 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 15:33:46 UserID=1Se Generan los listados de Menus
+2025-07-30 15:35:29 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 15:35:29 UserId=1
+2025-07-30 15:35:29 SessionPersister.TypeRole=AG
+2025-07-30 15:35:29 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 15:35:29 UserID=1Se Generan los listados de Menus
+2025-07-30 15:35:34 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 15:35:34 UserId=1
+2025-07-30 15:35:34 SessionPersister.TypeRole=AG
+2025-07-30 15:35:34 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 15:35:34 UserID=1Se Generan los listados de Menus
+2025-07-30 15:36:29 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-07-30 15:36:29 UserId=1
+2025-07-30 15:36:29 SessionPersister.TypeRole=AG
+2025-07-30 15:36:29 Roles=AG, US, AF, LC, VL, AG2, AG3, AG4, TO
+2025-07-30 15:36:29 UserID=1Se Generan los listados de Menus

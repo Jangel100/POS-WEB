@@ -1,0 +1,67 @@
+﻿
+@{
+    Layout = null;
+}
+
+<html lang="es">
+<head>
+
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> @ViewBag.Title - Dormimundo</title>
+    <link rel="shortcut icon" href="~/images/sp.ico">
+    @Styles.Render("~/Content/css")
+    @Styles.Render("~/Content/fontawesome")
+    @Scripts.Render("~/bundles/modernizr")
+    <link href="~/Content/CSS/Login/style.css" rel="stylesheet" />    
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body class="col-md-12" style="background-color: #41adf5 " >
+
+<!-- Contenedor principal -->
+<div class="content">
+    <!-- Logo y textos -->
+    <div class="logo-container">
+        <img src="~/images/Login/DORMIMUNDO_LOGO.png" alt="Dormimundo - Especialistas del Descanso">
+    </div>
+
+    <!-- Formulario -->
+    <div class="form-container">
+        <form>
+            <div class="input-container">
+                <img id="loginIcon" src="~/images/Login/correo-icono.png" alt="Sobre">
+                <input type="text" placeholder="Usuario" id="txtUsername2" name="txtUsername2">
+            </div>
+            <div class="input-container">
+                <img src="~/images/Login/contrasena-icono.png" alt="Candado">
+                <input type="password" placeholder="Contraseña" id="txtPassword2" name="txtPassword2">
+            </div>
+            <button id="btnAceptar">Ingresar</button>
+        </form>
+    </div>
+    <div>
+        <!-- Footer con madera -->
+        <footer class="footer">
+            <img src="~/images/Login/pisoMadera.png" alt="Piso de madera" class="">
+        </footer>
+    </div>
+
+</div>
+
+<div id="PartialVistaPdidos"></div>
+
+</body>
+</html>
+
+
+<script src="~/Scripts/jquery-3.6.0.min.js"></script>
+
+<script src="~/Scripts/DataTables/jquery.dataTables.min.js"></script>
+<script src="~/Scripts/jquery-ui-1.14.1.min.js"></script>
+<script src="~/Scripts/jquery.validate.js"></script>
+<script src="~/Scripts/POS/login.js"></script>
+
+
+@Scripts.Render("~/bundles/jquery")
+@Scripts.Render("~/bundles/toast")

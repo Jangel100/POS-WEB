@@ -1,0 +1,36 @@
+2025-01-22 11:56:32 Entra Login-Login: no es vacio user
+2025-01-22 11:56:45 Entra Login-Login: no es vacio user
+2025-01-22 11:57:59 Entra Login-Login: no es vacio user
+2025-01-22 11:58:00 Entra Login-Login: no es null var Users = GetLogin(user);
+2025-01-22 11:58:46 Entra Controlador Login- Addsession:Entities.viewsModels.UsersView
+2025-01-22 11:58:46 1
+2025-01-22 11:58:46 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-01-22 11:58:46 UserID=1Se Generan los listados de Menus
+2025-01-22 11:58:52 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-01-22 11:58:52 UserID=1Se Generan los listados de Menus
+2025-01-22 11:58:55 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-01-22 11:58:55 UserID=1Se Generan los listados de Menus
+2025-01-22 11:58:57 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-01-22 11:58:57 UserID=1Se Generan los listados de Menus
+2025-01-22 11:58:59 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-01-22 11:58:59 UserID=1Se Generan los listados de Menus
+2025-01-22 11:59:00 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-01-22 11:59:00 UserID=1Se Generan los listados de Menus
+2025-01-22 11:59:02 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-01-22 11:59:02 UserID=1Se Generan los listados de Menus
+2025-01-22 11:59:07 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-01-22 11:59:07 UserID=1Se Generan los listados de Menus
+2025-01-22 11:59:52 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-01-22 11:59:52 UserID=1Se Generan los listados de Menus
+2025-01-22 11:59:53 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-01-22 11:59:53 UserID=1Se Generan los listados de Menus
+2025-01-22 12:00:43 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-01-22 12:00:43 UserID=1Se Generan los listados de Menus
+2025-01-22 12:00:44 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-01-22 12:00:44 UserID=1Se Generan los listados de Menus
+2025-01-22 12:18:59 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-01-22 12:18:59 UserID=1Se Generan los listados de Menus
+2025-01-22 12:19:07 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-01-22 12:19:07 UserID=1Se Generan los listados de Menus
+2025-01-22 12:19:08 Entra COntrolador:CustomAuthorizeAttribute- OnAuthorization:
+2025-01-22 12:19:08 UserID=1Se Generan los listados de Menus

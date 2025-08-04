@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "dgSpecHash": "qrH7Gdok914=",
+  "success": true,
+  "projectFilePath": "C:\\Desarrollos\\CODIGO POS PRODUCTIVO 2025\\WEB-POS\\Entities\\Entities.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\josea\\.nuget\\packages\\entityframework\\6.4.4\\entityframework.6.4.4.nupkg.sha512",
+    "C:\\Users\\josea\\.nuget\\packages\\jquery\\2.0.0\\jquery.2.0.0.nupkg.sha512",
+    "C:\\Users\\josea\\.nuget\\packages\\jquery.ui\\1.12.1.1\\jquery.ui.1.12.1.1.nupkg.sha512",
+    "C:\\Users\\josea\\.nuget\\packages\\jquery.ui.combined\\1.14.1\\jquery.ui.combined.1.14.1.nupkg.sha512",
+    "C:\\Users\\josea\\.nuget\\packages\\microsoft.netcore.platforms\\1.1.0\\microsoft.netcore.platforms.1.1.0.nupkg.sha512",
+    "C:\\Users\\josea\\.nuget\\packages\\microsoft.sqlserver.server\\1.0.0\\microsoft.sqlserver.server.1.0.0.nupkg.sha512",
+    "C:\\Users\\josea\\.nuget\\packages\\netstandard.library\\2.0.3\\netstandard.library.2.0.3.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1603",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "jQuery.UI.Combined 1.14.1 depende de jQuery (>= 1.14.1), pero no se encontró jQuery 1.14.1. Se resolvió una mejor coincidencia aproximada de jQuery 2.0.0.",
+      "libraryId": "jQuery",
+      "targetGraphs": [
+        ".NETStandard,Version=v2.0"
+      ]
+    }
+  ]
+}

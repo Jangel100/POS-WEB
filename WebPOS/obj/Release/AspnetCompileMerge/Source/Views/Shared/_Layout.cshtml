@@ -1,0 +1,870 @@
+﻿@using WebPOS.Security
+@using Entities.viewsModels;
+@{
+
+    List<ListMenuOption> List_Ve_Abo_Con = new List<ListMenuOption>();
+    List<ListMenuOption> List_Compras = new List<ListMenuOption>();
+    List<ListMenuOption> List_Reportes = new List<ListMenuOption>();
+    List<ListMenuOption> List_Modificaciones = new List<ListMenuOption>();
+    List<ListMenuOption> List_Configuracion = new List<ListMenuOption>();
+    List<ListMenuOption> List_Ve_Abo_Con_Franquicias = new List<ListMenuOption>();
+    List<ListMenuOption> List_Garantias = new List<ListMenuOption>();
+
+    if (ViewBag.Ve_Abo_Con != null)
+    {
+        var lista = ViewBag.Ve_Abo_Con;
+        try
+        {
+            if (lista.Count > 0)
+            {
+                List_Ve_Abo_Con = ((IGrouping<string, Entities.viewsModels.ListMenuOption>)ViewBag.Ve_Abo_Con).ToList();
+            }
+        }
+        catch (Exception)
+        {
+            List_Ve_Abo_Con = ((IGrouping<string, Entities.viewsModels.ListMenuOption>)ViewBag.Ve_Abo_Con).ToList();
+
+        }
+
+    }
+    if (ViewBag.Compras!=null)
+    {
+        try
+        {
+            var lista = ViewBag.Compras;
+            if (lista.Count > 0)
+            {
+                List_Compras = ((IGrouping<string, Entities.viewsModels.ListMenuOption>)ViewBag.Compras).ToList();
+            }
+        }
+        catch (Exception)
+        {
+
+            List_Compras = ((IGrouping<string, Entities.viewsModels.ListMenuOption>)ViewBag.Compras).ToList();
+        }
+
+
+    }
+    if (ViewBag.Reportes!=null)
+    {
+        try
+        {
+            var lista = ViewBag.Reportes;
+            if (lista.Count > 0)
+            {
+                List_Reportes = ((IGrouping<string, Entities.viewsModels.ListMenuOption>)ViewBag.Reportes).ToList();
+            }
+        }
+        catch (Exception)
+        {
+
+            List_Reportes = ((IGrouping<string, Entities.viewsModels.ListMenuOption>)ViewBag.Reportes).ToList();
+
+        }
+
+    }
+    if (ViewBag.Modificaciones!=null)
+    {
+        try
+        {
+            var lista = ViewBag.Modificaciones;
+            if (lista.Count > 0)
+            {
+                List_Modificaciones = ((IGrouping<string, Entities.viewsModels.ListMenuOption>)ViewBag.Modificaciones).ToList();
+
+            }
+        }
+        catch (Exception)
+        {
+
+            List_Modificaciones = ((IGrouping<string, Entities.viewsModels.ListMenuOption>)ViewBag.Modificaciones).ToList();
+
+        }
+
+    }
+    if (ViewBag.Configuracion!=null)
+    {
+        try
+        {
+            var lista = ViewBag.Configuracion;
+            if (lista.Count > 0)
+            {
+                List_Configuracion = ((IGrouping<string, Entities.viewsModels.ListMenuOption>)ViewBag.Configuracion).ToList();
+
+            }
+        }
+        catch (Exception)
+        {
+
+            List_Configuracion = ((IGrouping<string, Entities.viewsModels.ListMenuOption>)ViewBag.Configuracion).ToList();
+
+        }
+
+    }
+    if (ViewBag.Ve_Abo_Con_Franquicias!=null)
+    {
+        try
+        {
+            var lista = ViewBag.Ve_Abo_Con_Franquicias;
+            if (lista.Count > 0)
+            {
+                List_Ve_Abo_Con_Franquicias = ((IGrouping<string, Entities.viewsModels.ListMenuOption>)ViewBag.Ve_Abo_Con_Franquicias).ToList();
+
+            }
+        }
+        catch (Exception)
+        {
+
+            List_Ve_Abo_Con_Franquicias = ((IGrouping<string, Entities.viewsModels.ListMenuOption>)ViewBag.Ve_Abo_Con_Franquicias).ToList();
+
+        }
+
+    }
+    if (ViewBag.Garantias!=null)
+    {
+        try
+        {
+            var lista = ViewBag.Garantias;
+
+            if (lista.Count > 0)
+            {
+                List_Garantias = ((IGrouping<string, Entities.viewsModels.ListMenuOption>)ViewBag.Garantias).ToList();
+
+            }
+        }
+        catch (Exception)
+        {
+
+            List_Garantias = ((IGrouping<string, Entities.viewsModels.ListMenuOption>)ViewBag.Garantias).ToList();
+
+        }
+
+    }
+
+    string TypeRole = (HttpContext.Current.Session["TypeRole"] !=null)?HttpContext.Current.Session["TypeRole"].ToString() : "";
+    string Franquicia = (HttpContext.Current.Session["FRANQUICIA"]!= null) ? HttpContext.Current.Session["FRANQUICIA"].ToString():"";
+    string Title = (ViewBag.title != null) ? ViewBag.title : "";
+
+}
+
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>@ViewBag.Title - Dormimundo</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.1/dist/css/bootstrap.min.css" />
+    @Styles.Render("~/Content/css")
+    @Scripts.Render("~/bundles/modernizr")
+    <link rel="stylesheet" href="//code.jquery.com/ui/1.11.4/themes/smoothness/jquery-ui.css" />
+    <!-- <link href="~/Content/StylesPOS.css" rel="stylesheet" /> -->
+    <link href="https://cdn.jsdelivr.net/gh/gitbrent/bootstrap-switch-button@1.1.0/css/bootstrap-switch-button.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="https://unpkg.com/shepherd.js/dist/css/shepherd.css" />
+    <style>
+
+        /* Reset básico */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            height: 100%;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+        }
+
+        main {
+            flex-grow: 1;
+            margin-top: 170px;
+            margin-bottom: 50px;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+            margin: 0;
+        }
+
+        /* Header */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #008DEE;
+            padding: 10px 50px;
+            color: white;
+            font-weight: bold;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 10;
+        }
+
+        .header-left img {
+            height: 50px;
+        }
+
+        .header-center {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%); /* Centra el logo de POS */
+        }
+
+            .header-center img {
+                height: 50px;
+            }
+
+        .header-right {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: nowrap;
+            gap: 20px;
+            font-size: 20px;
+        }
+
+        .icon-text {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            white-space: nowrap;
+        }
+
+            .icon-text img {
+                height: 20px;
+                width: auto;
+            }
+
+        .hamburger-menu {
+            display: none;
+            cursor: pointer;
+            color: black;
+        }
+
+        /* Estilo del menú de usuario */
+        .user-menu {
+            position: relative;
+        }
+
+            .user-menu :hover {
+                cursor: pointer;
+            }
+
+        #TiendaSesion {
+            color: white;
+        }
+
+            #TiendaSesion:hover {
+                cursor: pointer;
+                text-decoration: underline white;
+            }
+
+        .dropdown-user {
+            display: none;
+            position: absolute;
+            top: 100%;
+            right: 0;
+            background-color: white;
+            border: 1px solid #ccc;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            z-index: 100;
+            min-width: 150px;
+            padding: 0;
+            list-style: none;
+        }
+
+            .dropdown-user a {
+                text-decoration: none;
+                color: black;
+                display: block;
+                padding: 10px;
+                font-size: smaller;
+                text-align: center;
+            }
+
+                .dropdown-user a:hover {
+                    background-color: #f0f0f0;
+                    text-decoration: underline red;
+                    font-weight: bold;
+                }
+
+        /* Mostrar el menú al hacer hover */
+        .user-menu:hover .dropdown-user {
+            display: block;
+            z-index: 100;
+        }
+
+        /* Navbar */
+        .nav-barLB {
+            background-color: #d9d9d9; /* Fondo gris claro */
+            padding: 10px 10px;
+            position: fixed;
+            top: 70px;
+            width: 100%;
+            z-index: 9;
+        }
+
+            .nav-barLB ul {
+                list-style: none;
+                margin: 0;
+                padding: 0;
+                display: flex;
+                justify-content: space-between;
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+
+            .nav-barLB li {
+                position: relative;
+                white-space: nowrap;
+            }
+
+            .nav-barLB a {
+                text-decoration: none;
+                color: black;
+                font-size: 16px;
+                padding: 5px 10px;
+                display: block;
+                white-space: nowrap; /* Evita que los textos se dividan en varias líneas */
+            }
+
+                .nav-barLB a:hover {
+                    text-decoration: underline red; /* Subrayado rojo */
+                    font-weight: bold; /* Negritas */
+                }
+
+            /* Quitar hover del menú principal con dropdownLB */
+            .nav-barLB li:has(> ul.dropdownLB) > a:hover {
+                text-decoration: none;
+                font-weight: normal;
+            }
+
+            /* Hover en elementos de los dropdownLBs */
+            .nav-barLB .dropdownLB a:hover {
+                text-decoration: underline red;
+                font-weight: bold;
+                background-color: #f0f0f0;
+            }
+
+            /* DropdownLB (menús desplegables) */
+            .nav-barLB .dropdownLB {
+                display: none; /* Oculta inicialmente los menús desplegables */
+                position: absolute; /* Posiciona el menú debajo del enlace principal */
+                top: 100%; /* Alinea el menú justo debajo del texto */
+                left: 0;
+                background-color: white;
+                border: 1px solid #ccc;
+                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+                z-index: 1; /* Asegura que esté encima de otros elementos */
+                padding: 0;
+                min-width: 200px; /* Ancho mínimo para el menú */
+            }
+
+            .nav-barLB li:hover > .dropdownLB {
+                display: block; /* Muestra el menú desplegable */
+            }
+
+            .nav-barLB .dropdownLB li {
+                width: 100%;
+            }
+
+            .nav-barLB .dropdownLB a {
+                padding: 10px; /* Espaciado interno */
+                color: black;
+                text-decoration: none;
+                display: block;
+            }
+
+            /* Flechitas en los elementos con dropdownLB */
+            .nav-barLB li:has(> ul.dropdownLB) > a::after {
+                content: "▼"; /* Flechita */
+                font-size: 10px;
+                margin-left: 5px;
+                color: black;
+                position: relative;
+                top: 0;
+            }
+
+            /* Evitar cambios de estilo en la flecha */
+            .nav-barLB li:hover > a::after {
+                color: black; /* Sin cambio de color */
+                text-decoration: none; /* Sin subrayado */
+            }
+
+        .footerLB {
+            width: 100%;
+            background-color: #008DEE;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+        }
+
+        @@media (max-width:768px) {
+            .header-center, .header-left, #UsuarioSesion {
+                display: none;
+            }
+
+            .header {
+                padding: 10px 20px;
+            }
+
+            .header-right {
+                width: 100%;
+            }
+
+            .menu-container {
+                background-color: #d9d9d9; /* Fondo gris claro */
+                padding: 10px 5px;
+                position: fixed;
+                top: 40px;
+                width: 100%;
+                z-index: 9;
+                height: 40px;
+            }
+
+            .hamburger-menu {
+                display: block;
+                position: absolute;
+                left: 20px;
+                font-size: 25px;
+            }
+            /* Ocultar el navbar por defecto */
+            .nav-barLB {
+                display: none;
+                left: 0;
+                top: 80px;
+                padding: 0;
+            }
+            /* Al hacer hover sobre el contenedor se muestra el navbar */
+            .menu-container:hover > .nav-barLB {
+                display: block;
+            }
+
+            .nav-barLB ul {
+                display: block;
+                border-bottom: 2px solid red;
+            }
+
+            .nav-barLB li {
+                background-color: #f0f0f0;
+                padding: 5px;
+                border-bottom: 1px solid #d9d9d9;
+            }
+
+            main {
+                margin-top: 100px;
+                max-width: 768px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-left">
+            <a href='@Url.Action("Index", "Home")'>
+                <img src="~/images/Header/headerDormimundo.png" alt="Dormimundo - Especialistas del Descanso">
+            </a>
+        </div>
+        <div class="header-center">
+            <img src="~/images/Header/pos.png" alt="POS">
+        </div>
+        <div class="header-right">
+            <div class="icon-text">
+                <img src="~/images/Header/tienda-icono.png" alt="Tienda">
+                <a href='@Url.Action("Index","Home")'><span id="TiendaSesion"></span></a>
+            </div>
+            <div class="icon-text user-menu">
+                <img src="~/images/Header/usuario-icono.png" alt="Usuario">
+                <span id="UsuarioSesion">Usuario<span style="font-size: small;"> ▼</span></span>
+                <ul class="dropdown-user">
+                    <li><a href='@Url.Action("Logout","Login")'>Cerrar sesión</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <div class="menu-container">
+        <span class="hamburger-menu">&#9776;</span>
+        <nav class="nav-barLB">
+            <ul>
+                @* Si la vista no es "EntregaPedido", mostramos Ventas / Abonos / Consultas *@
+                @if (Title != null && Title != "EntregaPedido")
+                {
+                    @* Aquí cada opción es primer nivel y un link directo *@
+                    if (List_Ve_Abo_Con != null && Enumerable.Any(List_Ve_Abo_Con))
+                    {
+                        foreach (var admin in List_Ve_Abo_Con)
+                        {
+                            if (admin.OptionName == "Ventas")
+                            {
+                                <li data-tour-step="ventas">
+                                    <a href='@Url.Action("Index","Ventas")'>Ventas</a>
+                                </li>
+                            }
+                            if (admin.OptionName == "Abonos")
+                            {
+                                <li data-tour-step="abonos">
+                                    <a href='@Url.Action("Index","Abonos")'>Abonos</a>
+                                </li>
+                            }
+                            if (admin.OptionName == "Facturación y Comprobantes")
+                            {
+                                <li data-tour-step="consultas">
+                                    <a href='@Url.Action("Index","VentasConsultas")'>Consultas</a>
+                                </li>
+                            }
+                        }
+                    }
+                }
+
+                @* Menú Franquicias (para manager) *@
+                @if (TypeRole != null && TypeRole == "AG")
+                {
+
+                    <li data-tour-step="franquicias">
+                        <a href="#">Ventas Franquicias</a>
+                        <ul class="dropdownLB">
+                            @if (ViewBag.Ve_Abo_Con_Franquicias != null && Enumerable.Any(ViewBag.Ve_Abo_Con_Franquicias))
+                            {
+                                foreach (var adminFrMa in ViewBag.Ve_Abo_Con_Franquicias)
+                                {
+                                    if (adminFrMa.OptionName == "Ventas")
+                                    {
+                                        <li><a href='@Url.Action("Index","VentasFranquicias")'>Ventas</a></li>
+                                    }
+                                    if (adminFrMa.OptionName == "Abonos")
+                                    {
+                                        <li><a href='@Url.Action("Index","AbonosFranquicias")'>Abonos</a></li>
+                                    }
+                                    if (adminFrMa.OptionName == "Re-Impresion de Comprobantes")
+                                    {
+                                        <li><a href='@Url.Action("Index","VentasConsultasFranquicias")'>Consultas</a></li>
+                                    }
+                                }
+                            }
+
+                        </ul>
+                    </li>
+                }
+                else
+                {
+                    @* Si NO es AG, mostramos las opciones Franquicias como links directos (cada uno es primer nivel) *@
+                    if (List_Ve_Abo_Con_Franquicias != null && Enumerable.Any(List_Ve_Abo_Con_Franquicias))
+                    {
+                        foreach (var adminFr in List_Ve_Abo_Con_Franquicias)
+                        {
+                            if (adminFr.OptionName == "Ventas")
+                            {
+                                <li data-tour-step="franquicias">
+                                    <a href='@Url.Action("Index","VentasFranquicias")'>Ventas</a>
+                                </li>
+                            }
+                            if (adminFr.OptionName == "Abonos")
+                            {
+                                <li data-tour-step="franquicias">
+                                    <a href='@Url.Action("Index","AbonosFranquicias")'>Abonos</a>
+                                </li>
+                            }
+                            if (adminFr.OptionName == "Re-Impresion de Comprobantes")
+                            {
+                                <li data-tour-step="franquicias">
+                                    <a href='@Url.Action("Index","VentasConsultasFranquicias")'>Consultas</a>
+                                </li>
+                            }
+                        }
+                    }
+                }
+
+                @* Compras *@
+                @if (List_Compras != null && Enumerable.Any(List_Compras))
+                {
+                    <li data-tour-step="compras">
+                        <a href="#">Compras</a>
+                        <ul class="dropdownLB">
+                            @foreach (var co in List_Compras)
+                            {
+                                if (co.OptionName == "Compras")
+                                {
+                                    <li><a href='@Url.Action("Index","Compras")'>Compras</a></li>
+                                }
+                                if (co.OptionName == "Reimpresion Compras")
+                                {
+                                    <li><a href='@Url.Action("ReimpresionCompras","Compras")'>Reimpresion Compras</a></li>
+                                }
+                            }
+                        </ul>
+                    </li>
+                }
+
+                @* Reportes *@
+                @if (List_Reportes != null && Enumerable.Any(List_Reportes))
+                {
+                    <li data-tour-step="reportes">
+                        <a href="#">Reportes</a>
+                        <ul class="dropdownLB">
+                            @foreach (var Re in List_Reportes)
+                            {
+                                if (Re.OptionName == "Ventas" && !Re.add)
+                                {
+                                    Re.add = true;
+                                    <li><a href='@Url.Action("VentasReports","Reportes")'>Ventas</a></li>
+                                }
+                                if (Re.OptionName == "Facturacion" && !Re.add)
+                                {
+                                    Re.add = true;
+                                    <li><a href='@Url.Action("FacturacionReports","Reportes")'>Facturación</a></li>
+                                }
+                                if (Re.OptionName == "Cliente Avisa" && !Re.add)
+                                {
+                                    Re.add = true;
+                                    <li><a href='@Url.Action("ClienteAvisaReports","Reportes")'>Cliente Avisa</a></li>
+                                }
+                                if (Re.OptionName == "Total de Ventas" && !Re.add)
+                                {
+                                    Re.add = true;
+                                    <li><a href='@Url.Action("TotalVentasReports","Reportes")'>Total Ventas</a></li>
+                                }
+                                if (Re.OptionName == "Ventas x Articulo" && !Re.add)
+                                {
+                                    Re.add = true;
+                                    <li><a href='@Url.Action("VentasxArticuloReports","Reportes")'>Ventas x Artículo</a></li>
+                                }
+                                if (Re.OptionName == "Ingresos" && !Re.add)
+                                {
+                                    Re.add = true;
+                                    <li><a href='@Url.Action("IngresosReports","Reportes")'>Ingresos</a></li>
+                                }
+                                if (Re.OptionName == "V.T. por Tienda" && !Re.add)
+                                {
+                                    <li><a href='@Url.Action("VTxTiendaReports","Reportes")'>V.T. por Tienda</a></li>
+                                }
+                                if (Re.OptionName == "V.T. por Vendedor" && !Re.add)
+                                {
+                                    Re.add = true;
+                                    <li><a href='@Url.Action("VTxVendedorReports","Reportes")'>V.T. por Vendedor</a></li>
+                                }
+                                if (Re.OptionName == "Compras" && !Re.add)
+                                {
+                                    Re.add = true;
+                                    <li><a href='@Url.Action("ComprasReports","Reportes")'>Compras</a></li>
+                                }
+                                if (Re.OptionName == "Kardex" && !Re.add)
+                                {
+                                    Re.add = true;
+                                    <li><a href='@Url.Action("KardexReports","Reportes")'>Kardex</a></li>
+                                }
+                                if (Re.OptionName == "Push Money" && !Re.add)
+                                {
+                                    Re.add = true;
+                                    <li><a href='@Url.Action("PushMoneyReports","Reportes")'>Push Money</a></li>
+                                }
+                                if (Re.OptionName == "Facturación Pagos" && !Re.add)
+                                {
+                                    Re.add = true;
+                                    <li><a href='@Url.Action("FactPagosReports","Reportes")'>Facturación Pagos</a></li>
+                                }
+                                if (Re.OptionName == "Nómina" && !Re.add)
+                                {
+                                    <li><a href='@Url.Action("NominaReports","Reportes")'>Nómina</a></li>
+                                }
+                                if (Re.OptionName == "Transferencias" && !Re.add)
+                                {
+                                    <li><a href='@Url.Action("TransferenciaReports","Reportes")'>Transferencias</a></li>
+                                }
+                                if (Re.OptionName == "Reporte Payback" && !Re.add)
+                                {
+                                    <li><a href='@Url.Action("GetFiltersPayback","Reportes")'>Payback</a></li>
+                                }
+                                if (Re.OptionName == "Descuentos" && !Re.add)
+                                {
+                                    <li><a href='@Url.Action("GetFiltersDesc","Reportes")'>Descuentos</a></li>
+                                }
+                                if (Re.OptionName == "Facturacion de Franquiciatarios" && !Re.add)
+                                {
+                                    <li><a href='@Url.Action("GetFacturacionFranquictariosView","Reportes")'>Facturación Franquiciatarios</a></li>
+                                }
+                                if (Re.OptionName == "Articulos Facturados" && !Re.add)
+                                {
+                                    <li><a href='@Url.Action("GetArticulosFacturadosView","Reportes")'>Artículos Facturados</a></li>
+                                }
+                                if (Re.OptionName == "Reporte Cotizaciones" && !Re.add)
+                                {
+                                    <li><a href='@Url.Action("Index","Cotizacion")'>Reporte Cotizaciones</a></li>
+                                }
+                            }
+                        </ul>
+                    </li>
+                }
+
+                @* Modificaciones *@
+                @if (List_Modificaciones != null && Enumerable.Any(List_Modificaciones))
+                {
+                    <li data-tour-step="modificaciones">
+                        <a href="#">Modificaciones</a>
+                        <ul class="dropdownLB">
+                            @foreach (var Mod in List_Modificaciones)
+                            {
+                                if (Mod.OptionName == "Actualizar Fecha Entrega")
+                                {
+                                    <li><a href='@Url.Action("Updatedatein","Ventas")'>Actualizar Fecha Entrega</a></li>
+                                }
+                                if (Mod.OptionName == "Actualizar Estatus Venta")
+                                {
+                                    <li><a href='@Url.Action("ModificacionesStatusVenta","Modificaciones")'>Actualizar Estatus Venta</a></li>
+                                }
+                                if (Mod.OptionName == "Preguntas Ventum")
+                                {
+                                    <li><a href='@Url.Action("Index","PreguntasVentum")'>Preguntas Ventum</a></li>
+                                }
+                                if (Mod.OptionName == "Aceptar Usuarios")
+                                {
+                                    <li><a href='@Url.Action("AceptarUsuario","Modificaciones")'>Activación de Usuarios</a></li>
+                                }
+                            }
+                        </ul>
+                    </li>
+                }
+
+                @* Configuración *@
+                @if (List_Configuracion != null && Enumerable.Any(List_Configuracion))
+                {
+                    <li data-tour-step="configuracion">
+                        <a href="#">Configuración</a>
+                        <ul class="dropdownLB">
+                            @foreach (var Config in List_Configuracion)
+                            {
+                                if (Config.OptionName == "Usuarios")
+                                {
+                                    <li><a href='@Url.Action("Index","Usuarios", new { area = "" })'>Usuarios</a></li>
+                                }
+                                if (Config.OptionName == "Tiendas General")
+                                {
+                                    <li><a href='@Url.Action("Index","TiendaGeneral", new { area = "" })'>Tiendas General</a></li>
+                                }
+                                if (Config.OptionName == "Mensaje Inicio")
+                                {
+                                    <li><a href='@Url.Action("Mensaje","TiendaGeneral", new { area = "" })'>Mensaje de Inicio</a></li>
+                                }
+                                if (Config.OptionName == "Roles")
+                                {
+                                    <li><a href='@Url.Action("AdminRole","AdminRole")'>Roles</a></li>
+                                }
+                                if (Config.OptionName == "Autorizaciòn de descuento")
+                                {
+                                    <li><a href='@Url.Action("AprobDesc","TiendaGeneral", new { area = "" })'>Aprobaciones descuento</a></li>
+                                }
+                            }
+                        </ul>
+                    </li>
+                }
+
+                @* Garantías *@
+                @if (List_Garantias != null && Enumerable.Any(List_Garantias))
+                {
+                    <li data-tour-step="garantias">
+                        <a href="#">Garantías</a>
+                        <ul class="dropdownLB">
+                            @foreach (var Gara in List_Garantias)
+                            {
+                                if (Gara.OptionName == "Estatus de Garantías")
+                                {
+                                    <li><a href='@Url.Action("Index","Garantias")'>Estatus de Garantías</a></li>
+                                }
+                                if (Gara.OptionName == "Garantías - Ventas")
+                                {
+                                    <li><a href='@Url.Action("ApruebaGarantia","Garantias")'>Garantías Ventas</a></li>
+                                }
+                                if (Gara.OptionName == "Solicitud de Garantías")
+                                {
+                                    <li><a href='@Url.Action("SolicitudGarantia","Garantias")'>Solicitud de Garantías</a></li>
+                                }
+                            }
+                        </ul>
+                    </li>
+                }
+
+                @* Procedimientos (si aplica) *@
+                @if (Franquicia != null && Franquicia == "C1011")
+                {
+                    <li data-tour-step="procedimientos">
+                        <a href="#">Procedimientos</a>
+                        <ul class="dropdownLB">
+                            <li>
+                                <a href="~/Content/Procedimientos/PROCEDIMIENTO DE VENTAS EN POS SMU (PRO-VEN-GAO-003).pdf"
+                                   target="_blank">Procedimiento de Ventas</a>
+                            </li>
+                            <li>
+                                <a href="~/Content/Procedimientos/PROCEDIMIENTO DE SOLICITUD DE CANCELACIONES SMU (PRO-CAN-AIPP-002).pdf"
+                                   target="_blank">Procedimiento de Cancelación</a>
+                            </li>
+                            <li>
+                                <a href="~/Content/Procedimientos/PROCEDIMIENTO DE COMPRAS (PRO-COM-AIPP-002).pdf"
+                                   target="_blank">Procedimiento de Compras</a>
+                            </li>
+                            <li>
+                                <a href="~/Content/Procedimientos/PROCEDIMIENTO DE TRASPASO DE MERCANCIA ENTRE TIENDAS (PRO-TRA-AIPP-001).pdf"
+                                   target="_blank">Procedimiento de Transferencia</a>
+                            </li>
+                        </ul>
+                    </li>
+                }
+
+                @* Cotizaciones y Agenda *@
+                <li data-tour-step="cotizaciones">
+                    <a href='@Url.Action("Index","Cotizacion")'>Reporte Cotizaciones</a>
+                </li>
+                <li data-tour-step="agenda">
+                    <a href='@Url.Action("AgendaVendedor","Agendas")'>Agenda</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- Contenido principal -->
+    <main>
+        @RenderBody()
+    </main>
+    <br />
+    <footer class="footer footerLB">
+        © Franquicias Dormimundo S.A. de C.V. Todos los derechos reservados. 2025
+    </footer>
+</body>
+</html>
+
+<!-- Scripts -->
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ho+j7jyWK8fNQe+A12Hb8AhRq26LrZ/JpcUGGOn+Y7RsweNrtN/tE3MoK7ZeZDyx" crossorigin="anonymous"></script>
+
+<script src="~/Scripts/jquery-3.6.0.js"></script>
+<script src="~/Scripts/jquery-3.6.0.min.js"></script>
+<script src="~/Scripts/DataTables/jquery.dataTables.min.js"></script>
+<script src="~/Scripts/bootstrap.js"></script>
+<script src="~/Scripts/bootstrap.min.js"></script>
+<script src="~/Scripts/jquery.validate.min.js"></script>
+<script src="~/Scripts/DataTables/jquery.dataTables.js"></script>
+<script src="~/Scripts/DataTables/dataTables.rowReorder.min.js"></script>
+<script src="~/Scripts/DataTables/dataTables.responsive.min.js"></script>
+<script src="~/Scripts/DataTables/responsive.bootstrap4.min.js"></script>
+<script src="~/Scripts/DataTables/dataTables.fixedHeader.min.js"></script>
+<script src="~/Scripts/DataTables/dataTables.fixedColumns.min.js"></script>
+<script src="~/Scripts/DataTables/responsive.bootstrap4.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.css" integrity="sha512-3pIirOrwegjM6erE5gPSwkUzO+3cTjpnV9lexlNZqvupR64iZBnOOTiiLPb9M36zpMScbmUNIcHUqKD47M719g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+@Scripts.Render("~/bundles/jquery")
+@Scripts.Render("~/bundles/bootstrap")
+@Scripts.Render("~/bundles/DataTablesJs")
+@Scripts.Render("~/bundles/scripts")
+@Scripts.Render("~/bundles/toast")
+@Scripts.Render("~/bundles/JqueryUI")
+@RenderSection("scripts", required: false)
+
+<script src="https://cdn.jsdelivr.net/gh/gitbrent/bootstrap-switch-button@1.1.0/dist/bootstrap-switch-button.min.js"></script>
+<script src="//cdn.jsdelivr.net/npm/sweetalert2@10"></script>
+<script src="https://cdn.jsdelivr.net/npm/shepherd.js/dist/js/shepherd.min.js"></script>

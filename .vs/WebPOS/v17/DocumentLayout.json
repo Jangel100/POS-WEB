@@ -1,0 +1,182 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Desarrollos\\CODIGO POS PRODUCTIVO 2025\\WEB-POS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{57C1F385-AEAC-4064-844B-53A6A21B937E}|WebPOS\\WebPOS.csproj|c:\\desarrollos\\codigo pos productivo 2025\\web-pos\\webpos\\controllers\\enviosqrs\\enviosqrcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57C1F385-AEAC-4064-844B-53A6A21B937E}|WebPOS\\WebPOS.csproj|solutionrelative:webpos\\controllers\\enviosqrs\\enviosqrcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57C1F385-AEAC-4064-844B-53A6A21B937E}|WebPOS\\WebPOS.csproj|C:\\Desarrollos\\CODIGO POS PRODUCTIVO 2025\\WEB-POS\\webpos\\scripts\\pos\\reportes\\reporteventasfranquicias.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{57C1F385-AEAC-4064-844B-53A6A21B937E}|WebPOS\\WebPOS.csproj|solutionrelative:webpos\\scripts\\pos\\reportes\\reporteventasfranquicias.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57C1F385-AEAC-4064-844B-53A6A21B937E}|WebPOS\\WebPOS.csproj|C:\\Desarrollos\\CODIGO POS PRODUCTIVO 2025\\WEB-POS\\webpos\\scripts\\pos\\ventas.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{57C1F385-AEAC-4064-844B-53A6A21B937E}|WebPOS\\WebPOS.csproj|solutionrelative:webpos\\scripts\\pos\\ventas.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57C1F385-AEAC-4064-844B-53A6A21B937E}|WebPOS\\WebPOS.csproj|C:\\Desarrollos\\CODIGO POS PRODUCTIVO 2025\\WEB-POS\\webpos\\scripts\\pos\\home\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{57C1F385-AEAC-4064-844B-53A6A21B937E}|WebPOS\\WebPOS.csproj|solutionrelative:webpos\\scripts\\pos\\home\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57C1F385-AEAC-4064-844B-53A6A21B937E}|WebPOS\\WebPOS.csproj|C:\\Desarrollos\\CODIGO POS PRODUCTIVO 2025\\WEB-POS\\webpos\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{57C1F385-AEAC-4064-844B-53A6A21B937E}|WebPOS\\WebPOS.csproj|solutionrelative:webpos\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57C1F385-AEAC-4064-844B-53A6A21B937E}|WebPOS\\WebPOS.csproj|C:\\Desarrollos\\CODIGO POS PRODUCTIVO 2025\\WEB-POS\\webpos\\views\\reportes\\reportevetasfranquicias.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{57C1F385-AEAC-4064-844B-53A6A21B937E}|WebPOS\\WebPOS.csproj|solutionrelative:webpos\\views\\reportes\\reportevetasfranquicias.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57C1F385-AEAC-4064-844B-53A6A21B937E}|WebPOS\\WebPOS.csproj|C:\\Desarrollos\\CODIGO POS PRODUCTIVO 2025\\WEB-POS\\webpos\\controllers\\reportes\\reportescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57C1F385-AEAC-4064-844B-53A6A21B937E}|WebPOS\\WebPOS.csproj|solutionrelative:webpos\\controllers\\reportes\\reportescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57C1F385-AEAC-4064-844B-53A6A21B937E}|WebPOS\\WebPOS.csproj|C:\\Desarrollos\\CODIGO POS PRODUCTIVO 2025\\WEB-POS\\webpos\\views\\reportes\\ventasreports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{57C1F385-AEAC-4064-844B-53A6A21B937E}|WebPOS\\WebPOS.csproj|solutionrelative:webpos\\views\\reportes\\ventasreports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57C1F385-AEAC-4064-844B-53A6A21B937E}|WebPOS\\WebPOS.csproj|C:\\Desarrollos\\CODIGO POS PRODUCTIVO 2025\\WEB-POS\\webpos\\scripts\\pos\\reportes.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{57C1F385-AEAC-4064-844B-53A6A21B937E}|WebPOS\\WebPOS.csproj|solutionrelative:webpos\\scripts\\pos\\reportes.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57C1F385-AEAC-4064-844B-53A6A21B937E}|WebPOS\\WebPOS.csproj|C:\\Desarrollos\\CODIGO POS PRODUCTIVO 2025\\WEB-POS\\webpos\\controllers\\tienda\\tiendacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57C1F385-AEAC-4064-844B-53A6A21B937E}|WebPOS\\WebPOS.csproj|solutionrelative:webpos\\controllers\\tienda\\tiendacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EnviosQRController.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\CODIGO POS PRODUCTIVO 2025\\WEB-POS\\WebPOS\\Controllers\\EnviosQRs\\EnviosQRController.cs",
+              "RelativeDocumentMoniker": "WebPOS\\Controllers\\EnviosQRs\\EnviosQRController.cs",
+              "ToolTip": "C:\\Desarrollos\\CODIGO POS PRODUCTIVO 2025\\WEB-POS\\WebPOS\\Controllers\\EnviosQRs\\EnviosQRController.cs",
+              "RelativeToolTip": "WebPOS\\Controllers\\EnviosQRs\\EnviosQRController.cs",
+              "ViewState": "AQIAABwAAAAAAAAAAAAQwCgAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:50:35.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Ventas.js",
+              "DocumentMoniker": "C:\\Desarrollos\\CODIGO POS PRODUCTIVO 2025\\WEB-POS\\WebPOS\\Scripts\\POS\\Ventas.js",
+              "RelativeDocumentMoniker": "WebPOS\\Scripts\\POS\\Ventas.js",
+              "ToolTip": "C:\\Desarrollos\\CODIGO POS PRODUCTIVO 2025\\WEB-POS\\WebPOS\\Scripts\\POS\\Ventas.js",
+              "RelativeToolTip": "WebPOS\\Scripts\\POS\\Ventas.js",
+              "ViewState": "AQIAANsCAAAAAAAAAAAewPQCAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-07-31T17:27:05.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Desarrollos\\CODIGO POS PRODUCTIVO 2025\\WEB-POS\\WebPOS\\Web.config",
+              "RelativeDocumentMoniker": "WebPOS\\Web.config",
+              "ToolTip": "C:\\Desarrollos\\CODIGO POS PRODUCTIVO 2025\\WEB-POS\\WebPOS\\Web.config",
+              "RelativeToolTip": "WebPOS\\Web.config",
+              "ViewState": "AQIAAEgAAAAAAAAAAAAAAGQAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-07-30T22:51:37.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ReporteVetasFranquicias.cshtml",
+              "DocumentMoniker": "C:\\Desarrollos\\CODIGO POS PRODUCTIVO 2025\\WEB-POS\\WebPOS\\Views\\Reportes\\ReporteVetasFranquicias.cshtml",
+              "RelativeDocumentMoniker": "WebPOS\\Views\\Reportes\\ReporteVetasFranquicias.cshtml",
+              "ToolTip": "C:\\Desarrollos\\CODIGO POS PRODUCTIVO 2025\\WEB-POS\\WebPOS\\Views\\Reportes\\ReporteVetasFranquicias.cshtml",
+              "RelativeToolTip": "WebPOS\\Views\\Reportes\\ReporteVetasFranquicias.cshtml",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAYwB8AAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-29T23:28:51.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VentasReports.cshtml",
+              "DocumentMoniker": "C:\\Desarrollos\\CODIGO POS PRODUCTIVO 2025\\WEB-POS\\WebPOS\\Views\\Reportes\\VentasReports.cshtml",
+              "RelativeDocumentMoniker": "WebPOS\\Views\\Reportes\\VentasReports.cshtml",
+              "ToolTip": "C:\\Desarrollos\\CODIGO POS PRODUCTIVO 2025\\WEB-POS\\WebPOS\\Views\\Reportes\\VentasReports.cshtml",
+              "RelativeToolTip": "WebPOS\\Views\\Reportes\\VentasReports.cshtml",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAACAAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-30T21:21:17.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ReporteVentasFranquicias.js",
+              "DocumentMoniker": "C:\\Desarrollos\\CODIGO POS PRODUCTIVO 2025\\WEB-POS\\WebPOS\\Scripts\\POS\\Reportes\\ReporteVentasFranquicias.js",
+              "RelativeDocumentMoniker": "WebPOS\\Scripts\\POS\\Reportes\\ReporteVentasFranquicias.js",
+              "ToolTip": "C:\\Desarrollos\\CODIGO POS PRODUCTIVO 2025\\WEB-POS\\WebPOS\\Scripts\\POS\\Reportes\\ReporteVentasFranquicias.js",
+              "RelativeToolTip": "WebPOS\\Scripts\\POS\\Reportes\\ReporteVentasFranquicias.js",
+              "ViewState": "AQIAABIAAAAAAAAAAAAAAMkAAAA5AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-07-30T17:37:18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Reportes.js",
+              "DocumentMoniker": "C:\\Desarrollos\\CODIGO POS PRODUCTIVO 2025\\WEB-POS\\WebPOS\\Scripts\\POS\\Reportes.js",
+              "RelativeDocumentMoniker": "WebPOS\\Scripts\\POS\\Reportes.js",
+              "ToolTip": "C:\\Desarrollos\\CODIGO POS PRODUCTIVO 2025\\WEB-POS\\WebPOS\\Scripts\\POS\\Reportes.js",
+              "RelativeToolTip": "WebPOS\\Scripts\\POS\\Reportes.js",
+              "ViewState": "AQIAADIAAAAAAAAAAAAiwAMBAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-07-30T17:23:41.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TiendaController.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\CODIGO POS PRODUCTIVO 2025\\WEB-POS\\WebPOS\\Controllers\\Tienda\\TiendaController.cs",
+              "RelativeDocumentMoniker": "WebPOS\\Controllers\\Tienda\\TiendaController.cs",
+              "ToolTip": "C:\\Desarrollos\\CODIGO POS PRODUCTIVO 2025\\WEB-POS\\WebPOS\\Controllers\\Tienda\\TiendaController.cs",
+              "RelativeToolTip": "WebPOS\\Controllers\\Tienda\\TiendaController.cs",
+              "ViewState": "AQIAAJsAAAAAAAAAAAAiwKYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T23:43:57.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.js",
+              "DocumentMoniker": "C:\\Desarrollos\\CODIGO POS PRODUCTIVO 2025\\WEB-POS\\WebPOS\\Scripts\\POS\\Home\\Index.js",
+              "RelativeDocumentMoniker": "WebPOS\\Scripts\\POS\\Home\\Index.js",
+              "ToolTip": "C:\\Desarrollos\\CODIGO POS PRODUCTIVO 2025\\WEB-POS\\WebPOS\\Scripts\\POS\\Home\\Index.js",
+              "RelativeToolTip": "WebPOS\\Scripts\\POS\\Home\\Index.js",
+              "ViewState": "AQIAAEEAAAAAAAAAAAAMwEsAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-07-29T23:43:15.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ReportesController.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\CODIGO POS PRODUCTIVO 2025\\WEB-POS\\WebPOS\\Controllers\\Reportes\\ReportesController.cs",
+              "RelativeDocumentMoniker": "WebPOS\\Controllers\\Reportes\\ReportesController.cs",
+              "ToolTip": "C:\\Desarrollos\\CODIGO POS PRODUCTIVO 2025\\WEB-POS\\WebPOS\\Controllers\\Reportes\\ReportesController.cs",
+              "RelativeToolTip": "WebPOS\\Controllers\\Reportes\\ReportesController.cs",
+              "ViewState": "AQIAAHUFAAAAAAAAAAAIwIoFAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T00:28:26.769Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
